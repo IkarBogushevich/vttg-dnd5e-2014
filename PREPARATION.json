@@ -1,21 +1,25 @@
 {
-  "created": "2026-12-28T17:07:13.864844",
+  "systemId": "dnd5e-2014-ikarushka",
+  "version": "0.1.9",
   "files": {
     ".gitignore": "011eea6f0771d472e2919df009f4cd635759738d87673201a62ed1ab4800e066",
     "ATTRIBUTION.md": "238bc2058693b8af1094149a034240c591f639b0acc7a4b7986a16e3767bd5b0",
-    "auto-imports.d.ts": "c8fedf5f7bb7916776a23f57edae8e56d33b4727eb2ee818ac6a4aeab424151a",
+    "auto-imports.d.ts": "152c68ecc1f92a7b860be42448b16ca5ac9e30508bc47f93e2baeb82625ef506",
+    "CHANGELOG.md": "20614acd64eea8fa0e121bc989571de3bffe5783c26c219e7879c4d5eb1b002c",
     "CONTRIBUTING.md": "51554958771dfeca9cd9a23e6a172bbd4a9a8769082d12bb4d9b3a5f605268c3",
     "eslint.config.js": "edb9c56ee2d2e28822df82ac95b44b0fdfcfaffd70400d1669d8a18c0bd81bf8",
-    "LICENSE-ADAPTATION.md": "3adc0cbfc4d9a042ae1d41c250292de7e7e1d536ad26c91086b353efbf6c0c27",
-    "package-lock.json": "c037f9e558b3573693e0a83fadf61fab41f49dce76963b28ef8bd43e09df33cd",
-    "package.json": "b065f61ea3750dc864498528a2514b71bed186d553718ee73865cc6e926a990f",
-    "PROJECT.json": "6edb8cd9ca5319ebb21fba96c4819c91699fecc36c4da7db202f6fcc1bec3afd",
-    "PUBLISHING.md": "367328f3cf7e817cf78a87e265b8101df8c7dd58ec8d5711f6fb43c8c67740d0",
+    "LICENSE": "5d6e44dff7f88f64563960e9a7075b27159d1a52edb47431ad5ae4b9680bf22a",
+    "LICENSE-ADAPTATION.md": "c00581db8fbee034ff0cde57acfe73873c2fae68b3d32d656d5a4464e2f7d879",
+    "LICENSE-UPSTREAM": "2e6965d93d4ca9f22a61049a6c5969072fa4a31e898cdf25e12b98cfcca70469",
+    "package-lock.json": "a4ef3eec54b4433dea87545b007d7773030187924578c69ca2e65b0ce72ed62c",
+    "package.json": "a512c1c43a1dd9613c9c34849bd0ff4f2be908d02fb65e098e36c7d07796d51f",
+    "PROJECT.json": "75398a914bb1e5dea61f544b7f9c68d563723e59e7ae07ad0e6ed96d4533a2d4",
+    "PUBLISHING.md": "a545d0ab5c1f2dff65dc455bbd7c3fe3c7314c056237d0f10ad25160572428ce",
     "README-UPSTREAM.md": "67a6e9b9f39c9598c2e4a3c0be55f5cb79857b65966658072d697b1114c3db11",
-    "README.md": "0fcdf45c303d59133088055d2b7218f93ba71167bb799b2f1a033a479431bf7f",
-    "system.json": "3883e81a2a2bed9f6f70313d9213d1bad0a1288151efeb72d3e4cbf710a27e28",
+    "README.md": "62892967e52815875d4b53cdf37903f58aee4f3a60af6981103bd9cba2156f3c",
+    "system.json": "b57e88bd5c09f381e8ad758be124c29507f297325576f0422bbd96b62bf7688d",
     "tsconfig.json": "acd55449f91761b70227a09ff5142993818769002c929870e804f40a988b950f",
-    "UPSTREAM.md": "1dbb8d3db13c648f8a393d84bd230df07d9d6b882798672f95677b8f8452918b",
+    "UPSTREAM.md": "6026d69b59b70bc3f55f6adc4609f373a5cb3aa0a4c007007867382862dbda09",
     "vite.config.ts": "af2a9b09e3954d11be75b3044f041947ca5104a8554339ed623a0d4d6f9fe2d0",
     "scripts/build-server.mjs": "28d92fae5f8113fff910d1f3009bb17914bc2f7ec7316b5c2df2f78dcc41674b",
     "scripts/build.mjs": "ec609bff0a4101ca2a80cc21be6386eb593ea658a185057a9c8d95d38163b997",
@@ -795,6 +799,8 @@
     "scripts/lib/hostContract.mjs": "848b3bc291b3c8843670ed84d74d24f0d85cffd79fdd1f47e56793cc850964d1",
     "scripts/lib/installSystem.mjs": "b56267c3cdf94f213649b01d4784bede8f89bdd683ae11cc418c17f8a4264ff8",
     "scripts/lib/serverBuildOptions.mjs": "d77359690b9fd69465e73825e57b09db7eacc45245716f28c6ca03152dfdec78",
-    "scripts/lib/version.mjs": "17508698812df24750f61b6321f27230a3f907165fdde02d5a7ad0913560c4bb"
-  }
+    "scripts/lib/version.mjs": "17508698812df24750f61b6321f27230a3f907165fdde02d5a7ad0913560c4bb",
+    ".github/workflows/release.yml": "69f4a97e32c3be8347945aa79bc787b19f1bca0de7788cc8509a9beb17623e52"
+  },
+  "archiveSha256": "b1c9aee14ed378e47ea19240258758036f2d3050bbf02526f6917b700c8df79a"
 }
