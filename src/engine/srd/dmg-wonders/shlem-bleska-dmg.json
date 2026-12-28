@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "shlem-bleska-dmg",
+  "name": "Шлем блеска",
+  "sourceKey": "dmg",
+  "sourcePage": 211,
+  "srcUrl": "shlem-bleska-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Камни шлема расходуются на заклинания света, огня и преград. Пока в нём остаются соответствующие самоцветы, доступны защита от огня, подсветка нежити и пламя на оружии. При огненном уроне проверь риск разрушения шлема."
+}

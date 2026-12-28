@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kolokolchik-otkryvaniya-dmg",
+  "name": "Колокольчик открывания",
+  "sourceKey": "dmg",
+  "sourcePage": 172,
+  "srcUrl": "kolokolchik-otkryvaniya-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием укажи на преграду в 120 футах и позвони. Сработает отпирание одного замка, засова или сходного препятствия. После десятого применения колокольчик трескается."
+}

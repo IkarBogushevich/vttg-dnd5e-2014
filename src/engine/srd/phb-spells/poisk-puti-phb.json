@@ -1,0 +1,35 @@
+{
+  "id": "poisk-puti-phb",
+  "type": "spell",
+  "name": "Поиск пути",
+  "level": 6,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "предмет из места назначения и принадлежности для гадания на 100 зм",
+    "materialCost": 100
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "day",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Find the Path",
+  "description": "Вы магическим образом чувствуете самый прямой физический путь к названному вами месту. Вы должны быть знакомы с этим местом. Заклинание не сработает, если вы укажете местом назначения другуой план, движущееся место (например, передвижную крепость) или неопределённое место (например, логово зелёного дракона). \nВ течение длительности заклинания, пока вы находитесь на том же плане, что и место назначения, вы знаете, на каком расстоянии оно находится и в каком направлении лежит. Каждый раз, когда перед вами будет выбор пути, вы будете знать, какой из них является самым прямым."
+}

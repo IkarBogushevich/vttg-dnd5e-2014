@@ -1,0 +1,10 @@
+{
+  "id": "phb-species",
+  "name": "Расы и подрасы",
+  "icon": "tabler:book",
+  "dataKind": "species",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

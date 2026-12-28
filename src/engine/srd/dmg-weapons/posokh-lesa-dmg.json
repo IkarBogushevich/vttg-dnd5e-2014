@@ -1,0 +1,60 @@
+{
+  "id": "posokh-lesa-dmg",
+  "name": "Посох леса",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 193,
+  "srcUrl": "posokh-lesa-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 2,
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+4"
+  },
+  "activeEffects": [
+    {
+      "id": "posokh-lesa-dmg-fx1",
+      "name": "Посох леса",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "attack.spell",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Посох +2 добавляет 2 и к атакам заклинаниями. Бесплатно доступно «Бесследное передвижение». Дружба или разговор с животными и превращение посоха в дерево стоят по 1 заряду, дубовая кора и поиск животных или растений — по 2, разговор с растениями — 3, пробуждение разума — 5, терновая стена — 6."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "palitsa-plus-3-dmg",
+  "name": "Палица +3",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 10.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatclub",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "palitsa-plus-3-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +3 и к броску атаки, и к урону. Урон 1к8 (дробящий). Свойства — двуручное."
+}

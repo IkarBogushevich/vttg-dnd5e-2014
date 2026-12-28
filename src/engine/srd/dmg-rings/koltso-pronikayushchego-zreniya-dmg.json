@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-pronikayushchego-zreniya-dmg",
+  "name": "Кольцо проникающего зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-pronikayushchego-zreniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием включи зрение сквозь преграды на 1 минуту с дальностью 30 футов. Пределы — 1 фут камня, 1 дюйм обычного металла, 3 фута дерева или земли. Свинец полностью закрывает обзор. Повторное включение до отдыха грозит истощением."
+}

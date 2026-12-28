@@ -1,0 +1,18 @@
+{
+  "id": "dmg-artifact-weapons",
+  "name": "Оружие-артефакты",
+  "icon": "tabler:sword",
+  "dataKind": "weapon",
+  "view": {
+    "layout": "filtered",
+    "filters": [
+      {
+        "id": "rarity",
+        "label": "Редкость",
+        "type": "enum",
+        "path": "rarity",
+        "style": "list"
+      }
+    ]
+  }
+}

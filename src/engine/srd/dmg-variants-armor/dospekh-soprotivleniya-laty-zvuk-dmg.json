@@ -1,0 +1,41 @@
+{
+  "id": "dospekh-soprotivleniya-laty-zvuk-dmg",
+  "name": "Доспех сопротивления — латы, звук",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 65,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "plate",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 18,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 15,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-laty-zvuk-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-laty-zvuk-dmg-fx1",
+      "name": "Доспех сопротивления — латы, звук",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.thunder"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (звук). Делите такой урон пополам с округлением вниз. КД 18 без поправки за Ловкость. Надеть можно за 10 минут, снять за 5 минут. При Силе ниже 15 скорость снижается на 10 футов, если у персонажа нет подходящего исключения. Проверки Скрытности в этом доспехе идут с помехой."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ubiytsa-drakonov-skimitar-dmg",
+  "name": "Убийца драконов — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    },
+    {
+      "formula": "3к6@dmg.slashing@target.type.dragon"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-drakonov-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. Попадание по любому существу типа «дракон» наносит ещё 3к6 урона того же вида, что и у оружия."
+}

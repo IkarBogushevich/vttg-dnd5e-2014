@@ -1,0 +1,30 @@
+{
+  "id": "mayak-nadezhdy-phb",
+  "type": "spell",
+  "name": "Маяк надежды",
+  "level": 3,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Beacon of Hope",
+  "description": "Выберите любое количество существ в пределах досягаемости. На время действия заклинания каждое выбранное существо получает преимущество на спасброски Мудрости и спасброски от смерти, а также восстанавливает максимально возможное количество хитов от любого лечения."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "sedlo-kavalerista-dmg",
+  "name": "Седло кавалериста",
+  "sourceKey": "dmg",
+  "sourcePage": 200,
+  "srcUrl": "sedlo-kavalerista-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Пока всадник в сознании, его нельзя сбросить против воли. По его скакуну совершают атаки с помехой."
+}

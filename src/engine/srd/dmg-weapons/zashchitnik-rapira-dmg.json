@@ -1,0 +1,31 @@
+{
+  "id": "zashchitnik-rapira-dmg",
+  "name": "Защитник — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 164,
+  "srcUrl": "zashchitnik-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "При первой атаке мечом в каждом своём ходу можно перенести до 3 единиц его бонуса +3 из атаки и урона в КД. До начала следующего хода держи меч в руке и применяй оставшийся бонус к ударам."
+}

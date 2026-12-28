@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-youn-stoykost-dmg",
+  "name": "Камень Йоун — Стойкость",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kamen-youn-stoykost-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "kamen-youn-stoykost-dmg-fx1",
+      "name": "Камень Йоун — Стойкость",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.constitution",
+          "value": "max(0, min(2, 20 - @con))",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Телосложение растёт на 2, максимум до 20. При изменении модификатора пересчитай хиты. Действием пусти камень по орбите вокруг головы. Если его снять или захватить, свойство перестаёт действовать."
+}

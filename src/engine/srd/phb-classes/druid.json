@@ -1,0 +1,506 @@
+{
+  "id": "druid",
+  "key": "druid",
+  "type": "class",
+  "name": "Друид",
+  "nameEn": "Druid",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 8,
+  "primaryAbilities": [
+    "wisdom"
+  ],
+  "armorProficiencies": [
+    "light",
+    "medium",
+    "shield"
+  ],
+  "weaponProficiencies": [
+    "club",
+    "dagger",
+    "dart",
+    "javelin",
+    "mace",
+    "quarterstaff",
+    "scimitar",
+    "sickle",
+    "sling",
+    "spear"
+  ],
+  "toolProficiencies": [
+    "herbalism-kit"
+  ],
+  "savingThrowProficiencies": [
+    "intelligence",
+    "wisdom"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "from": [
+      "arcana",
+      "animalHandling",
+      "insight",
+      "medicine",
+      "nature",
+      "perception",
+      "religion",
+      "survival"
+    ]
+  },
+  "spellcasting": {
+    "type": "full",
+    "ability": "wisdom",
+    "startLevel": 1
+  },
+  "subclassLevel": 2,
+  "subclassLabel": "Круг друидов",
+  "subclasses": [
+    {
+      "key": "land",
+      "name": "Круг земли",
+      "nameEn": "Circle of the Land",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "land-2-0",
+          "name": "Дополнительный заговор",
+          "level": 2,
+          "subclassKey": "land",
+          "sourcePage": 68,
+          "automationStatus": "manual",
+          "description": "Добавь один заговор друида сверх обычного предела."
+        },
+        {
+          "key": "land-2-1",
+          "name": "Естественное восстановление",
+          "level": 2,
+          "subclassKey": "land",
+          "sourcePage": 68,
+          "automationStatus": "manual",
+          "description": "Раз за продолжительный отдых во время короткого верни ячейки суммарно до половины уровня друида вверх. Ячейки 6-го уровня и старше не восстанавливаются."
+        },
+        {
+          "key": "land-3-0",
+          "name": "Заклинания круга",
+          "level": 3,
+          "subclassKey": "land",
+          "sourcePage": 68,
+          "automationStatus": "manual",
+          "description": "Выбери местность. Её заклинания на уровнях друида 3, 5, 7 и 9 подготовлены постоянно сверх лимита."
+        },
+        {
+          "key": "land-6-0",
+          "name": "Тропа земли",
+          "level": 6,
+          "subclassKey": "land",
+          "sourcePage": 68,
+          "automationStatus": "manual",
+          "description": "Обычная трудная местность и немагические растения не замедляют. Против магических растений, мешающих движению, спасайся с преимуществом."
+        },
+        {
+          "key": "land-10-0",
+          "name": "Защита природы",
+          "level": 10,
+          "subclassKey": "land",
+          "sourcePage": 68,
+          "automationStatus": "manual",
+          "description": "Иммунитет к болезням и яду. Феи и элементали не могут тебя очаровать или испугать."
+        },
+        {
+          "key": "land-14-0",
+          "name": "Природное убежище",
+          "level": 14,
+          "subclassKey": "land",
+          "sourcePage": 68,
+          "automationStatus": "manual",
+          "description": "Зверям и растениям для атаки по тебе нужен успешный спасбросок Мудрости, иначе они должны сменить цель или промахнуться."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 67,
+      "description": "Умения по уровням — Дополнительный заговор, Естественное восстановление, Заклинания круга, Тропа земли, Защита природы, Природное убежище."
+    },
+    {
+      "key": "moon",
+      "name": "Круг луны",
+      "nameEn": "Circle of the Moon",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "moon-2-0",
+          "name": "Боевой дикий облик",
+          "level": 2,
+          "subclassKey": "moon",
+          "sourcePage": 69,
+          "automationStatus": "manual",
+          "description": "Меняй форму бонусным действием. В зверином облике бонусным действием трать ячейку на лечение 1к8 за каждый её уровень."
+        },
+        {
+          "key": "moon-2-1",
+          "name": "Формы круга",
+          "level": 2,
+          "subclassKey": "moon",
+          "sourcePage": 69,
+          "automationStatus": "manual",
+          "description": "Со 2-го уровня доступны звери ПО 1, с 6-го предел равен трети уровня друида вниз. Ограничения на полёт и плавание остаются."
+        },
+        {
+          "key": "moon-6-0",
+          "name": "Первобытный удар",
+          "level": 6,
+          "subclassKey": "moon",
+          "sourcePage": 69,
+          "automationStatus": "manual",
+          "description": "Атаки звериной формы считаются магическими при проверке сопротивления и иммунитета."
+        },
+        {
+          "key": "moon-10-0",
+          "name": "Стихийный дикий облик",
+          "level": 10,
+          "subclassKey": "moon",
+          "sourcePage": 69,
+          "automationStatus": "manual",
+          "description": "Две траты дикого облика одновременно позволяют стать элементалем воздуха, воды, земли или огня."
+        },
+        {
+          "key": "moon-14-0",
+          "name": "Тысяча форм",
+          "level": 14,
+          "subclassKey": "moon",
+          "sourcePage": 69,
+          "automationStatus": "manual",
+          "description": "Применяй «Смену обличья» без ограничения числа раз."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 69,
+      "description": "Умения по уровням — Боевой дикий облик, Формы круга, Первобытный удар, Стихийный дикий облик, Тысяча форм."
+    }
+  ],
+  "features": [
+    {
+      "key": "druid-1-0",
+      "name": "Друидический язык",
+      "level": 1,
+      "sourcePage": 65,
+      "featData": {
+        "type": "feat",
+        "languages": [
+          "Друидический"
+        ]
+      },
+      "automationStatus": "partial",
+      "description": "Вы знаете друидический — тайный язык друидов. Вы можете говорить на нём и оставлять скрытые послания: вы и знающие этот язык автоматически замечают такие послания, остальные находят их только при успешной проверке Мудрости (Восприятие) Сл 15 и всё равно не могут прочесть без магии."
+    },
+    {
+      "key": "druid-1-1",
+      "name": "Использование заклинаний",
+      "level": 1,
+      "sourcePage": 66,
+      "automationStatus": "partial",
+      "grantedClassSpells": [
+        {
+          "classKeys": [
+            "druid"
+          ],
+          "classPackId": "phb-2014",
+          "spellPackIds": [
+            "phb-2014"
+          ],
+          "fromSlots": true,
+          "alwaysPrepared": false
+        }
+      ],
+      "description": "Черпая божественную сущность самой природы, вы можете сотворять заклинания.\n\nВы готовите список заклинаний друида, выбирая из списка класса количество заклинаний, равное модификатору Мудрости + ваш уровень друида (минимум одно). Список меняется по завершении продолжительного отдыха.\n\nБазовая характеристика — Мудрость. Сл спасброска = 8 + бонус мастерства + модификатор Мудрости; бонус атаки заклинанием = бонус мастерства + модификатор Мудрости. Вы можете использовать друидическую фокусировку."
+    },
+    {
+      "key": "druid-2-0",
+      "name": "Дикий облик",
+      "level": 2,
+      "sourcePage": 66,
+      "activeEffects": [
+        {
+          "id": "wild-shape",
+          "name": "Дикий облик",
+          "icon": "tabler:sparkles",
+          "disabled": true,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "special"
+          },
+          "changes": [],
+          "flags": [],
+          "activation": {
+            "mode": "toggle",
+            "cost": "action",
+            "counter": "wild-shape"
+          }
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Начиная со 2 уровня вы можете действием магически принять облик зверя, которого видели раньше. Вы можете использовать это умение дважды, восстанавливая использования после короткого или продолжительного отдыха.\n\nУровень друида определяет, каких зверей можно принимать:\n\n| Уровень | Макс. ПО | Ограничения |\n|---|---|---|\n| 2 | 1/4 | без скорости плавания и полёта |\n| 4 | 1/2 | без скорости полёта |\n| 8 | 1 | — |\n\nВы можете оставаться в облике зверя количество часов, равное половине уровня друида (округляя вниз). После этого вы возвращаетесь в свой облик, если не потратите ещё одно использование умения.\n\nВ облике зверя вы сохраняете значения Интеллекта, Мудрости и Харизмы, а также владения спасбросками и навыками — используя значения зверя, если они выше. Вы не можете сотворять заклинания, но можете концентрироваться на уже сотворённых."
+    },
+    {
+      "key": "druid-4-0",
+      "name": "Улучшение дикого облика",
+      "level": 4,
+      "sourcePage": 66,
+      "automationStatus": "manual",
+      "description": "Доступны звери с плаванием и показателем опасности до 1/2. Полёт пока недоступен."
+    },
+    {
+      "key": "druid-8-0",
+      "name": "Улучшение дикого облика",
+      "level": 8,
+      "sourcePage": 66,
+      "automationStatus": "manual",
+      "description": "Теперь разрешены летающие звери. Базовый предел показателя опасности — 1. Для круга Луны используй его шкалу."
+    },
+    {
+      "key": "druid-18-0",
+      "name": "Безвременное тело",
+      "level": 18,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "За каждые десять лет жизни твоё тело стареет всего на один год."
+    },
+    {
+      "key": "druid-18-1",
+      "name": "Заклинания зверя",
+      "level": 18,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "Начиная с 18 уровня вы можете сотворять заклинания друида, находясь в облике зверя. Вы можете выполнять вербальные и соматические компоненты, но не можете предоставлять материальные."
+    },
+    {
+      "key": "druid-20-0",
+      "name": "Архидруид",
+      "level": 20,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "На 20 уровне вы можете использовать Дикий облик неограниченное количество раз.\n\nКроме того, вы можете игнорировать вербальные и соматические компоненты заклинаний друида, а также материальные компоненты без указанной стоимости и не расходуемые заклинанием. Это работает и в облике зверя."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 67,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "druid-1-0",
+        "druid-1-1"
+      ],
+      "newCantrips": 2,
+      "cantripsKnown": 2
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "druid-2-0"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 2
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 2
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "druid-4-0",
+        "asi-4"
+      ],
+      "newCantrips": 1,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "druid-8-0",
+        "asi-8"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 1,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "druid-18-0",
+        "druid-18-1"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "druid-20-0"
+      ],
+      "newCantrips": 0,
+      "cantripsKnown": 4
+    }
+  ],
+  "counters": [
+    {
+      "key": "wild-shape",
+      "name": "Дикий облик",
+      "startLevel": 2,
+      "recovery": "short",
+      "formula": "2"
+    }
+  ],
+  "preparationRule": "level-plus-ability",
+  "sourcePage": 64,
+  "description": "Кость хитов — к8. Выбор подкласса на уровне 2. Варианты — Круг земли, Круг луны."
+}

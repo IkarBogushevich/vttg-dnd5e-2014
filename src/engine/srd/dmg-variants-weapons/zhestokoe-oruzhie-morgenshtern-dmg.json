@@ -1,0 +1,28 @@
+{
+  "id": "zhestokoe-oruzhie-morgenshtern-dmg",
+  "name": "Жестокое оружие — моргенштерн",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "morningstar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-morgenshtern-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к8 (колющий)."
+}

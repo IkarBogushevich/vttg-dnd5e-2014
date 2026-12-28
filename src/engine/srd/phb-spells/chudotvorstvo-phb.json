@@ -1,0 +1,31 @@
+{
+  "id": "chudotvorstvo-phb",
+  "type": "spell",
+  "name": "Чудотворство",
+  "level": 0,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 288,
+  "nameEn": "Thaumaturgy",
+  "description": "Меняйте голос, пламя, вид глаз или издавайте звуки. Можно удерживать три немгновенных проявления сразу."
+}

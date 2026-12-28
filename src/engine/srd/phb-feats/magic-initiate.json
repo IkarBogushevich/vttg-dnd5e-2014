@@ -1,0 +1,18 @@
+{
+  "id": "magic-initiate",
+  "name": "Посвящённый в магию",
+  "nameEn": "Magic Initiate",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Выбери класс из барда, волшебника, друида, жреца, колдуна или чародея. Выучи два заговора и одно заклинание 1-го уровня этого класса. Черта позволяет применить заклинание один раз за продолжительный отдых."
+}

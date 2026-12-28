@@ -1,0 +1,32 @@
+{
+  "id": "nanesenie-ran-phb",
+  "type": "spell",
+  "name": "Нанесение ран",
+  "level": 1,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Inflict Wounds",
+  "description": "Существо, к которому вы прикасаетесь, совершает спасбросок Телосложения. При провале оно получает 2к10 урона некротической энергией, а при успешном спасброске — половину этого урона.",
+  "higherLevelDescription": "Урон увеличивается на 1к10 за каждый уровень ячейки выше 1."
+}

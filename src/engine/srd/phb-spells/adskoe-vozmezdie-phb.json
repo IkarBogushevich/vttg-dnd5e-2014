@@ -1,0 +1,32 @@
+{
+  "id": "adskoe-vozmezdie-phb",
+  "type": "spell",
+  "name": "Адское возмездие",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "reaction",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Hellish Rebuke",
+  "description": "Существо, наносящее вам урон, на мгновение оказывается окружено зелёными огнями. Оно должно совершить спасбросок Ловкости, получая 2к10 урона огнём при провале или половину этого урона при успехе.",
+  "higherLevelDescription": "Урон увеличивается на 1к10 за каждый уровень ячейки заклинаний выше 1.",
+  "reactionTrigger": "Видимый противник в 60 футах нанёс вам урон"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "zhestokoe-oruzhie-korotkiy-luk-dmg",
+  "name": "Жестокое оружие — короткий лук",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shortbow",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 80,
+    "long": 320
+  },
+  "ammunitionType": "arrows",
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-korotkiy-luk-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к6 (колющий). Обычная дистанция 80 футов, с помехой — до 320 футов. Свойства — боеприпас, двуручное."
+}

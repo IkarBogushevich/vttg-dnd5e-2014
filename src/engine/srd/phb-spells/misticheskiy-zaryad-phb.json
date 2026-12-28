@@ -1,0 +1,53 @@
+{
+  "id": "misticheskiy-zaryad-phb",
+  "type": "spell",
+  "name": "Мистический заряд",
+  "level": 0,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "ranged",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "sourcePage": 239,
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.force"
+    }
+  ],
+  "projectiles": {
+    "count": 1,
+    "countByCharacterLevel": [
+      {
+        "level": 5,
+        "count": 2
+      },
+      {
+        "level": 11,
+        "count": 3
+      },
+      {
+        "level": 17,
+        "count": 4
+      }
+    ]
+  },
+  "nameEn": "Eldritch Blast",
+  "description": "За каждый луч бросьте отдельную дальнюю атаку с уроном силовым полем 1к10. На уровнях 5, 11 и 17 число лучей растёт до двух, трёх и четырёх."
+}

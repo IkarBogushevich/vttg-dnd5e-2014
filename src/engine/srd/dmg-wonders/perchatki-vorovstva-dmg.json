@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "perchatki-vorovstva-dmg",
+  "name": "Перчатки воровства",
+  "sourceKey": "dmg",
+  "sourcePage": 189,
+  "srcUrl": "perchatki-vorovstva-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "perchatki-vorovstva-dmg-fx1",
+      "name": "Перчатки воровства",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "skill.sleightOfHand",
+          "value": "5",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Надетые перчатки невидимы. Добавляй 5 к Ловкости рук и к проверкам Ловкости при вскрытии замков."
+}

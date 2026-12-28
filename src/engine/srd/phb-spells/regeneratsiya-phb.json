@@ -1,0 +1,34 @@
+{
+  "id": "regeneratsiya-phb",
+  "type": "spell",
+  "name": "Регенерация",
+  "level": 7,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "молитвенный барабан и святая вода"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Regenerate",
+  "description": "Существо, которого вы касаетесь, восстанавливает 4к8 + 15 хитов. На протяжении действия заклинания цель восстанавливает 1 хит в начале каждого своего хода и любые отрубленные части тела отрастают через 2 минуты."
+}

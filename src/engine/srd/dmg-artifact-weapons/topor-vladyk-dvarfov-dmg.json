@@ -1,0 +1,103 @@
+{
+  "id": "topor-vladyk-dvarfov-dmg",
+  "name": "Топор Владык Дварфов",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "battleaxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    }
+  ],
+  "sourcePage": 226,
+  "srcUrl": "topor-vladyk-dvarfov-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "activeEffects": [
+    {
+      "id": "topor-vladyk-dvarfov-dmg-fx1",
+      "name": "Топор Владык Дварфов",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.constitution",
+          "value": "max(0, min(2, 20 - @con))",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "topor-vladyk-dvarfov-dmg-fx2",
+      "name": "Пояс дварфов — защита для других народов",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "sense.darkvision",
+          "value": "60",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [
+        "resistance.poison",
+        "save.advantage.vsPoisoned"
+      ],
+      "rollCondition": "self.species !== \"dwarf, hill-dwarf, mountain-dwarf, дварф, холмовой дварф, горный дварф\""
+    },
+    {
+      "id": "topor-vladyk-dvarfov-dmg-fx3",
+      "name": "Благословение Морадина",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "sense.darkvision",
+          "value": "60",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": [
+        "immunity.poison"
+      ],
+      "rollCondition": "self.species === \"dwarf, hill-dwarf, mountain-dwarf, дварф, холмовой дварф, горный дварф\""
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Боевой топор +3 сочетает свойства дварфского метателя, меча остроты и пояса дварфов. Для владельца-дварфа дополнительно действуют благословение Морадина, призыв земляного элементаля, перемещение под землёй и работа с дварфскими рунами. Для другого владельца Мастер определяет последствия проклятия."
+}

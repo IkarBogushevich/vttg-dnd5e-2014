@@ -1,0 +1,34 @@
+{
+  "id": "padenie-pyoryshkom-phb",
+  "type": "spell",
+  "name": "Падение пёрышком",
+  "level": 1,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "reaction",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": true,
+    "materialDescription": "небольшое перо или фрагмент пуха"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Feather Fall",
+  "description": "Выберите до 5 существ, находящихся в падении и в пределах досягаемости. Скорость падения выбранного существа замедляется до 60 футов в раунд, пока заклинание не закончится. Если существо приземлится до окончания действия заклинания, то оно не получает урона от падения, и заклинание заканчивается для этого существа.",
+  "reactionTrigger": "В пределах дистанции начинается падение"
+}

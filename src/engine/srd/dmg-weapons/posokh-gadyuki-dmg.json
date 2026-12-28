@@ -1,0 +1,31 @@
+{
+  "id": "posokh-gadyuki-dmg",
+  "name": "Посох гадюки",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 192,
+  "srcUrl": "posokh-gadyuki-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Бонусным действием оживи навершие на минуту. Укус в 5 футах наносит 1к6 колющего урона и при провале Телосложения Сл 15 ещё 3к6 ядом. У головы КД 15 и 20 хитов. При уничтожении головы ломается посох."
+}

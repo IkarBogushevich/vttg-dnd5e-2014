@@ -1,0 +1,54 @@
+{
+  "id": "posokh-ognya-dmg",
+  "name": "Посох огня",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 194,
+  "srcUrl": "posokh-ognya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+4"
+  },
+  "activeEffects": [
+    {
+      "id": "posokh-ognya-dmg-fx1",
+      "name": "Посох огня",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "В руке даёт сопротивление огню. Действием расходуй 1 заряд на «Огненные ладони», 3 на «Огненный шар» или 4 на «Огненную стену». Используй свою Сл заклинаний."
+}

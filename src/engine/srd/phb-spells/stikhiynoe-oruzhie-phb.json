@@ -1,0 +1,30 @@
+{
+  "id": "stikhiynoe-oruzhie-phb",
+  "type": "spell",
+  "name": "Стихийное оружие",
+  "level": 3,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Обычное оружие становится магическим и получает бонус к атакам и дополнительный урон выбранного вида."
+}

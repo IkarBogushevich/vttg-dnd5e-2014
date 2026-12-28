@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "medalon-zatyagivayushchikhsya-ran-dmg",
+  "name": "Медальон затягивающихся ран",
+  "sourceKey": "dmg",
+  "sourcePage": 182,
+  "srcUrl": "medalon-zatyagivayushchikhsya-ran-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Если начинаешь ход с 0 хитами, ты стабилизируешься. При расходовании Кости Хитов удвой число восстановленных хитов."
+}

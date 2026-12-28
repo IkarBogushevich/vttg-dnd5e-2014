@@ -1,0 +1,29 @@
+{
+  "id": "bulava-plus-2-dmg",
+  "name": "Булава +2",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "mace",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "bulava-plus-2-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +2 и к броску атаки, и к урону. Урон 1к6 (дробящий)."
+}

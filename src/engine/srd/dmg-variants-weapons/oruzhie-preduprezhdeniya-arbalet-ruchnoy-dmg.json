@@ -1,0 +1,54 @@
+{
+  "id": "oruzhie-preduprezhdeniya-arbalet-ruchnoy-dmg",
+  "name": "Оружие предупреждения — арбалет ручной",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "hand-crossbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "light",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-arbalet-ruchnoy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-arbalet-ruchnoy-dmg-fx1",
+      "name": "Оружие предупреждения — арбалет ручной",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — боеприпас, лёгкое, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

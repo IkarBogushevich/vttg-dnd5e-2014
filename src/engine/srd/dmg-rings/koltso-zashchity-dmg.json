@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-zashchity-dmg",
+  "name": "Кольцо защиты",
+  "sourceKey": "dmg",
+  "sourcePage": 172,
+  "srcUrl": "koltso-zashchity-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "koltso-zashchity-dmg-fx1",
+      "name": "Кольцо защиты",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока кольцо надето и настроено, КД и каждый спасбросок увеличиваются на 1."
+}

@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-vliyaniya-na-zhivotnykh-dmg",
+  "name": "Кольцо влияния на животных",
+  "sourceKey": "dmg",
+  "sourcePage": 172,
+  "srcUrl": "koltso-vliyaniya-na-zhivotnykh-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Три заряда. За один можно применить «Дружбу с животными», «Ужас» только против зверей либо «Разговор с животными». Сл 13, на рассвете верни 1к3 заряда."
+}

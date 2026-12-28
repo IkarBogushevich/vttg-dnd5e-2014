@@ -1,0 +1,41 @@
+{
+  "id": "adamantinovyy-dospekh-polulaty-dmg",
+  "name": "Адамантиновый доспех — полулаты",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 40,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "half-plate",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 15,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 150,
+  "srcUrl": "adamantinovyy-dospekh-polulaty-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "isAdamantine": true,
+  "activeEffects": [
+    {
+      "id": "adamantinovyy-dospekh-polulaty-dmg-fx1",
+      "name": "Адамантиновый доспех — полулаты",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "defense.critImmunity"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока ты в этом доспехе, критическое попадание по тебе становится обычным. Применяй это до броска дополнительных костей за критический удар."
+}

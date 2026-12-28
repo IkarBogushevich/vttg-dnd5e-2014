@@ -1,0 +1,38 @@
+{
+  "id": "posokh-issusheniya-dmg",
+  "name": "Посох иссушения",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 192,
+  "srcUrl": "posokh-issusheniya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "При попадании в ближнем бою потрать заряд на дополнительные 2к10 некротического урона. Провал спасброска Телосложения Сл 15 даёт цели на час помеху на связанные с Силой или Телосложением проверки и спасброски."
+}

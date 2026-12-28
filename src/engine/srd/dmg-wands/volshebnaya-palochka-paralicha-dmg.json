@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-paralicha-dmg",
+  "name": "Волшебная палочка паралича",
+  "sourceKey": "dmg",
+  "sourcePage": 154,
+  "srcUrl": "volshebnaya-palochka-paralicha-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "Действие и 1 заряд. Цель в 60 футах совершает спасбросок Телосложения Сл 15. При неудаче парализована до минуты, в конце каждого хода можно повторить спасбросок."
+}

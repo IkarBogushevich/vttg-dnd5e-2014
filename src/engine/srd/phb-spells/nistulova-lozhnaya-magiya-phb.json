@@ -1,0 +1,32 @@
+{
+  "id": "nistulova-lozhnaya-magiya-phb",
+  "type": "spell",
+  "name": "Нистулова ложная магия",
+  "level": 2,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "небольшой лоскут шёлка"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Arcanist's Magic Aura",
+  "description": "Подмените сведения о магической ауре предмета или о природе существа для обнаруживающих заклинаний."
+}

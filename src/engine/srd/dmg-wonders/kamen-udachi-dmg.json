@@ -1,0 +1,48 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-udachi-dmg",
+  "name": "Камень удачи",
+  "sourceKey": "dmg",
+  "sourcePage": 168,
+  "srcUrl": "kamen-udachi-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "kamen-udachi-dmg-fx1",
+      "name": "Камень удачи",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "abilityCheck",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Носи настроенный камень при себе. Добавляй 1 ко всем проверкам характеристик и спасброскам, включая проверку инициативы."
+}

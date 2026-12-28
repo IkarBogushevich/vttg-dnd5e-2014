@@ -1,0 +1,31 @@
+{
+  "id": "zhestokoe-oruzhie-sekira-dmg",
+  "name": "Жестокое оружие — секира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 7.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greataxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.slashing"
+    }
+  ],
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-sekira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к12 (рубящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

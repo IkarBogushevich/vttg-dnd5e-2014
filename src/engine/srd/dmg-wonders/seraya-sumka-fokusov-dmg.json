@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "seraya-sumka-fokusov-dmg",
+  "name": "Серая сумка фокусов",
+  "sourceKey": "dmg",
+  "sourcePage": 205,
+  "srcUrl": "seraya-sumka-fokusov-dmg",
+  "quantity": 1,
+  "weight": 0.5,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием брось комочек в пределах 20 футов. Брось к8 по серому набору зверей. Призванным зверем командуй бонусным действием. Доступно три комочка между рассветами.\n\n| к8 | Призванный зверь |\n|---|---|\n| 1 | Куница |\n| 2 | Гигантская крыса |\n| 3 | Барсук |\n| 4 | Кабан |\n| 5 | Пантера |\n| 6 | Гигантский барсук |\n| 7 | Лютый волк |\n| 8 | Гигантский лось |"
+}

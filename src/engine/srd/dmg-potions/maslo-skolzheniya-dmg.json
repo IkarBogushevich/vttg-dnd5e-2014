@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "maslo-skolzheniya-dmg",
+  "name": "Масло скольжения",
+  "sourceKey": "dmg",
+  "sourcePage": 182,
+  "srcUrl": "maslo-skolzheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "За 10 минут покрой тело и снаряжение существа не крупнее Среднего — оно получает «Свободу перемещения» на 8 часов. Другой вариант — действием вылить масло на квадрат 10 × 10 футов и создать «Скольжение» на 8 часов."
+}

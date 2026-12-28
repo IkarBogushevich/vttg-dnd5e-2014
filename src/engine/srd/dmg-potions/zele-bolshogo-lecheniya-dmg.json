@@ -1,0 +1,61 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-bolshogo-lecheniya-dmg",
+  "name": "Зелье большого лечения",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-bolshogo-lecheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-bolshogo-lecheniya-dmg-fx1",
+      "name": "Зелье большого лечения",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      },
+      "triggers": [
+        {
+          "id": "apply",
+          "event": "applied",
+          "actions": [
+            {
+              "type": "damage",
+              "parts": [
+                {
+                  "formula": "4к4@heal"
+                },
+                {
+                  "formula": "4@heal"
+                }
+              ]
+            },
+            {
+              "type": "removeSelf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Выпивший восстанавливает 4к4 + 4 хита. Максимум хитов не меняется."
+}

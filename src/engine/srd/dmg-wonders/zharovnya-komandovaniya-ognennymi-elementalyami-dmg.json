@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "zharovnya-komandovaniya-ognennymi-elementalyami-dmg",
+  "name": "Жаровня командования огненными элементалями",
+  "sourceKey": "dmg",
+  "sourcePage": 159,
+  "srcUrl": "zharovnya-komandovaniya-ognennymi-elementalyami-dmg",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Разожги огонь в жаровне. Действием произнеси команду, чтобы вызвать огненного элементаля по правилам «Призыва элементаля». Восстановление на рассвете."
+}

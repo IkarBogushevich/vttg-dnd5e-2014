@@ -1,0 +1,36 @@
+{
+  "id": "neobnaruzhimost-phb",
+  "type": "spell",
+  "name": "Необнаружимость",
+  "level": 3,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "алмазная пыль на 25 зм",
+    "materialCost": 25,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Nondetection",
+  "description": "На время действия вы скрываете цель, которой касаетесь, от заклинаний школы прорицания. Целью может быть согласное существо, место или предмет размером не более 10 футов в любом измерении. Цель не может быть целью любых заклинаний школы прорицания и не может быть воспринята с помощью магических чувств."
+}

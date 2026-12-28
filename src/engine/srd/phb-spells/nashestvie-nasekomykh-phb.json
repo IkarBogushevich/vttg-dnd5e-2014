@@ -1,0 +1,34 @@
+{
+  "id": "nashestvie-nasekomykh-phb",
+  "type": "spell",
+  "name": "Нашествие насекомых",
+  "level": 5,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "несколько крупинок сахара, немного зёрнышек и капля жира"
+  },
+  "range": 300,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Insect Plague",
+  "description": "Рой саранчи заполняет сферу радиусом 20 футов с центром в точке, которую вы выбираете в пределах дистанции. Сфера остаётся на время длительности заклинания, и её область становится слабо заслонённой и труднопроходимой местностью. \nКогда рой появляется, то каждое существо в его пределах совершает спасбросок Телосложения, получая 4к10 колющего урона при неудачном спасброске или половину этого урона при успешном. Существо также совершает этот спасбросок, когда впервые за ход входит в область действия заклинания или заканчивает там свой ход. Существо совершает этот спасбросок только 1 раз за ход.",
+  "higherLevelDescription": "Урон увеличивается на 1к10 за каждый уровень ячейки выше 5."
+}

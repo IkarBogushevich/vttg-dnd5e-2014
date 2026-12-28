@@ -1,0 +1,38 @@
+{
+  "id": "posokh-roya-nasekomykh-dmg",
+  "name": "Посох роя насекомых",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 195,
+  "srcUrl": "posokh-roya-nasekomykh-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+4"
+  },
+  "automationStatus": "partial",
+  "description": "За 4 заряда призови гигантских насекомых, за 5 создай нашествие насекомых. За 1 заряд окружи себя непроглядным для других роем в радиусе 30 футов на срок до 10 минут. Сильный ветер разгоняет рой."
+}

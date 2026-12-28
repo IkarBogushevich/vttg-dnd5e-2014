@@ -1,0 +1,56 @@
+{
+  "id": "shchit-very-phb",
+  "type": "spell",
+  "name": "Щит веры",
+  "level": 1,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "небольшой пергамент со святыми письменами"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "activeEffects": [
+    {
+      "id": "shield-faith",
+      "name": "Щит веры",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "minutes",
+        "value": 10
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "sourcePage": 288,
+  "nameEn": "Shield of Faith",
+  "description": "Мерцающее поле окружает существо на ваш выбор в пределах дистанции, предоставляя ему бонус +2 к КД на время длительности."
+}

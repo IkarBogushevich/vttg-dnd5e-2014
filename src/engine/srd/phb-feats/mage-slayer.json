@@ -1,0 +1,18 @@
+{
+  "id": "mage-slayer",
+  "name": "Убийца магов",
+  "nameEn": "Mage Slayer",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Когда в пределах 5 футов накладывают заклинание, можно реакцией атаковать заклинателя вблизи. На спасброски от таких заклинаний получаешь преимущество. После твоего урона проверки концентрации идут с помехой."
+}

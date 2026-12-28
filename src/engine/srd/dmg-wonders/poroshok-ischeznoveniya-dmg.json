@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "poroshok-ischeznoveniya-dmg",
+  "name": "Порошок исчезновения",
+  "sourceKey": "dmg",
+  "sourcePage": 191,
+  "srcUrl": "poroshok-ischeznoveniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Рассыпь порошок действием. Существа и предметы в 10 футах становятся невидимыми на 2к4 минуты. Для атакующего или наложившего заклинание существа невидимость заканчивается отдельно."
+}

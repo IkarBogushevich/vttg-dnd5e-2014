@@ -1,0 +1,37 @@
+{
+  "id": "zhestokoe-oruzhie-arbalet-ruchnoy-dmg",
+  "name": "Жестокое оружие — арбалет ручной",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "hand-crossbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "light",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-arbalet-ruchnoy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — боеприпас, лёгкое, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

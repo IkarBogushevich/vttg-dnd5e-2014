@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-tryokh-zhelaniy-dmg",
+  "name": "Кольцо трёх желаний",
+  "sourceKey": "dmg",
+  "sourcePage": 177,
+  "srcUrl": "koltso-tryokh-zhelaniy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием потрать один из трёх невосполняемых зарядов на «Исполнение желаний». После третьего кольцо теряет магию. Согласуй с Мастером последствия нестандартного желания."
+}

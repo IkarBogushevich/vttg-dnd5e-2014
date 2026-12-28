@@ -1,0 +1,19 @@
+{
+  "id": "dar-bessmertiya-dmg",
+  "name": "Дар бессмертия",
+  "sourceKey": "dmg",
+  "sourcePage": 231,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Старение останавливается. Возраст больше не может стать причиной твоей смерти, в том числе при магическом состаривании."
+}

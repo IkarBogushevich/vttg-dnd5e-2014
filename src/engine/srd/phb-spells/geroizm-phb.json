@@ -1,0 +1,33 @@
+{
+  "id": "geroizm-phb",
+  "type": "spell",
+  "name": "Героизм",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Heroism",
+  "description": "Существо по вашему выбору, которого вы касаетесь, наполняется смелостью. Пока заклинание действует, существо становится невосприимчивым к состоянию испуганный и получает временные хиты, равные вашему модификатору заклинательной характеристики, в начале каждого своего хода.",
+  "higherLevelDescription": "Вы можете выбрать одно дополнительное существо за каждый уровень ячейки заклинаний выше 1."
+}

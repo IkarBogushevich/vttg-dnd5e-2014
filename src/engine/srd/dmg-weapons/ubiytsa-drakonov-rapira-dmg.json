@@ -1,0 +1,34 @@
+{
+  "id": "ubiytsa-drakonov-rapira-dmg",
+  "name": "Убийца драконов — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    },
+    {
+      "formula": "3к6@dmg.piercing@target.type.dragon"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-drakonov-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. Попадание по любому существу типа «дракон» наносит ещё 3к6 урона того же вида, что и у оружия."
+}

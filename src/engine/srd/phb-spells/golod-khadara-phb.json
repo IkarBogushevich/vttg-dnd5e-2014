@@ -1,0 +1,30 @@
+{
+  "id": "golod-khadara-phb",
+  "type": "spell",
+  "name": "Голод хадара",
+  "level": 3,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "маринованное щупальце осьминога"
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Создайте сферу непроглядной тьмы с труднопроходимой местностью. Начало хода внутри причиняет урон холодом, конец хода грозит кислотой."
+}

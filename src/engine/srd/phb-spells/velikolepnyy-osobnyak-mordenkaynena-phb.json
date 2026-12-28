@@ -1,0 +1,33 @@
+{
+  "id": "velikolepnyy-osobnyak-mordenkaynena-phb",
+  "type": "spell",
+  "name": "Великолепный особняк морденкайнена",
+  "level": 7,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "маленькая дверь из слоновой кости, полированный мрамор и серебряная ложечка, каждый предмет от 5 зм",
+    "materialCost": 15
+  },
+  "range": 300,
+  "rangeUnit": "ft",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Magnificent Mansion",
+  "description": "Создайте временное убежище в отдельном пространстве с пищей и обслуживанием. Вход доступен приглашённым."
+}

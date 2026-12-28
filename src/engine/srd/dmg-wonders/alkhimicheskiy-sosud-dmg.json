@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "alkhimicheskiy-sosud-dmg",
+  "name": "Алхимический сосуд",
+  "sourceKey": "dmg",
+  "sourcePage": 150,
+  "srcUrl": "alkhimicheskiy-sosud-dmg",
+  "quantity": 1,
+  "weight": 12,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выбери жидкость при первом использовании за день. До рассвета сосуд даёт только её. Суточный предел для воды — 8 галлонов пресной или 12 солёной, для пива 4 галлона, для вина 1 галлон. Для яда, кислоты, масла и прочего применяй их отдельные лимиты."
+}

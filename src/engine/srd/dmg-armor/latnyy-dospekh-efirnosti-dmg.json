@@ -1,0 +1,31 @@
+{
+  "id": "latnyy-dospekh-efirnosti-dmg",
+  "name": "Латный доспех эфирности",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 65,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "plate",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 18,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 15,
+  "sourcePage": 179,
+  "srcUrl": "latnyy-dospekh-efirnosti-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием произнеси команду и перейди на Эфирный план на срок до 10 минут. Закончить раньше можно действием. После применения дождись следующего рассвета."
+}

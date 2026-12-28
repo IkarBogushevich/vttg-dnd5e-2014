@@ -1,0 +1,18 @@
+{
+  "id": "ritual-caster",
+  "name": "Ритуальный заклинатель",
+  "nameEn": "Ritual Caster",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Интеллект или Мудрость от 13. Выбери класс заклинателя и внеси в книгу два его ритуала 1-го уровня. Найденные письменные ритуалы того же класса можно переписать, если уровень не выше половины твоего с округлением вверх. Каждый уровень стоит 50 зм и 2 часа."
+}

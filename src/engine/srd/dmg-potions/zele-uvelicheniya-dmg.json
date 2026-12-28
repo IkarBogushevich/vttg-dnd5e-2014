@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-uvelicheniya-dmg",
+  "name": "Зелье увеличения",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-uvelicheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "На 1к4 часа действуют преимущества увеличивающей версии «Увеличения/уменьшения» без концентрации. Учти рост размера, преимущество на Силу и дополнительные 1к4 урона увеличенным оружием."
+}

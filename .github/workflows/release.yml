@@ -16,14 +16,16 @@ jobs:
       - run: npm ci
       - run: node scripts/stamp-manifest.mjs "${{ github.ref_name }}" "${{ github.repository }}"
       - run: npm run build
+      - run: node scripts/check-bundle.mjs dist/data/srd
       - name: Include authorship and terms
-        run: cp ATTRIBUTION.md LICENSE LICENSE-UPSTREAM LICENSE-ADAPTATION.md dist/
+        run: cp README.md PUBLISHING.md UPSTREAM.md CHANGELOG.md ATTRIBUTION.md LICENSE LICENSE-UPSTREAM LICENSE-ADAPTATION.md dist/
       - name: Package
         run: |
           test -f dist/system.json
           test -f dist/client.js
           test -f dist/index.js
-          test -d dist/data
+          test -f dist/client.css
+          test -f dist/data/srd/manifest.json
           ARCHIVE="$(node -p "require('./system.json').id").zip"
           echo "ARCHIVE=$ARCHIVE" >> "$GITHUB_ENV"
           cd dist

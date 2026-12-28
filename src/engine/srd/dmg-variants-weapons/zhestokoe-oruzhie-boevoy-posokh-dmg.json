@@ -1,0 +1,31 @@
+{
+  "id": "zhestokoe-oruzhie-boevoy-posokh-dmg",
+  "name": "Жестокое оружие — боевой посох",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-boevoy-posokh-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к6 или 1к8 при хвате двумя руками (дробящий). Свойства — универсальное."
+}

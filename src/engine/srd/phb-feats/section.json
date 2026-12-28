@@ -1,0 +1,10 @@
+{
+  "id": "phb-feats",
+  "name": "Черты",
+  "icon": "tabler:star",
+  "dataKind": "feat",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vechnyy-ogon-phb",
+  "type": "spell",
+  "name": "Вечный огонь",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "порошок рубина на 50 зм, расходуется",
+    "materialCost": 50,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "until-dispelled",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Continual Flame",
+  "description": "Пламя вспыхивает из объекта, которого вы касаетесь. Эффект излучает яркий свет в радиусе 20 футов и тусклый свет на дополнительные 20 футов. Оно выглядит как обычное пламя, но не излучает тепла и не потребляет топливо. Пламя можно накрыть или спрятать, но нельзя потушить или загасить."
+}

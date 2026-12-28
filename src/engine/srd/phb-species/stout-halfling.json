@@ -1,0 +1,42 @@
+{
+  "id": "stout-halfling",
+  "key": "stout-halfling",
+  "type": "species",
+  "name": "Коренастый полурослик",
+  "nameEn": "Stout Halfling",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "small"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "constitution": 1
+      }
+    },
+    "damageDefenses": [
+      {
+        "damageType": "poison",
+        "kind": "resistance"
+      }
+    ]
+  },
+  "features": [
+    {
+      "key": "resilience",
+      "name": "Устойчивость коренастых",
+      "sourcePage": 28,
+      "description": "Сопротивление урону ядом и преимущество на спасброски против яда."
+    }
+  ],
+  "parentKey": "halfling",
+  "sourcePage": 28,
+  "description": "Подраса полуросликов. Телосложение +1. Яды менее опасны и при единственном воздействии, и при повторных спасбросках."
+}

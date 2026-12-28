@@ -1,0 +1,35 @@
+{
+  "id": "obnaruzhenie-bolezney-i-yada-phb",
+  "type": "spell",
+  "name": "Обнаружение болезней и яда",
+  "level": 1,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "лист тиса"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric",
+    "paladin",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Detect Poison and Disease",
+  "description": "На время длительности заклинания вы ощущаете местонахождение ядов, ядовитых существ и магических заражений в пределах 30 футов от вас. Вы определяете вид яда, существа или заражения в каждом случае. Заклинание блокируется 1 футом камня, земли или дерева; 1 дюймом металла или тонким листом свинца."
+}

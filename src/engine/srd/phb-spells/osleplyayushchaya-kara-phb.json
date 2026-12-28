@@ -1,0 +1,30 @@
+{
+  "id": "osleplyayushchaya-kara-phb",
+  "type": "spell",
+  "name": "Ослепляющая кара",
+  "level": 3,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Попадание рукопашным оружием добавляет 3к8 урона излучением и может ослепить цель при провале Телосложения."
+}

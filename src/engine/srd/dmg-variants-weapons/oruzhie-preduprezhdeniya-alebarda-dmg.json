@@ -1,0 +1,50 @@
+{
+  "id": "oruzhie-preduprezhdeniya-alebarda-dmg",
+  "name": "Оружие предупреждения — алебарда",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "halberd",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "reach",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.slashing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-alebarda-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-alebarda-dmg-fx1",
+      "name": "Оружие предупреждения — алебарда",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к10 (рубящий). Свойства — двуручное, досягаемость, тяжёлое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов. Существо Маленького размера атакует с помехой."
+}

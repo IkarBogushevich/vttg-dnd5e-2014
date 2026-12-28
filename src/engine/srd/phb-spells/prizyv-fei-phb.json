@@ -1,0 +1,31 @@
+{
+  "id": "prizyv-fei-phb",
+  "type": "spell",
+  "name": "Призыв феи",
+  "level": 6,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Conjure Fey",
+  "description": "Призовите фею с ПО до 6 либо духа в форме зверя. Потеря концентрации снимает контроль."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "magicheskoe-oruzhie-phb",
+  "type": "spell",
+  "name": "Магическое оружие",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Magic Weapon",
+  "description": "Вы касаетесь немагического оружия. Пока заклинание активно, это оружие становится магическим и получает бонус +1 к броскам атаки и урону. Заклинание заканчивается досрочно, если вы накладываете его снова.",
+  "higherLevelDescription": "Бонус увеличивается до +2 при использовании ячейки 3-5 уровня. Бонус увеличивается до +3 при использовании ячейки 6 уровня и выше."
+}

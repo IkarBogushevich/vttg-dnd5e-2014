@@ -1,0 +1,52 @@
+{
+  "id": "volshebnaya-ruka-phb",
+  "type": "spell",
+  "name": "Волшебная рука",
+  "level": 0,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "point",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 215,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "volshebnaya-ruka",
+      "name": "Волшебная рука",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbvolshebnayaruka"
+    }
+  ],
+  "nameEn": "Mage Hand",
+  "description": "Управляйте призрачной рукой на расстоянии. Она перемещает до 10 фунтов, не атакует и не активирует волшебные предметы."
+}

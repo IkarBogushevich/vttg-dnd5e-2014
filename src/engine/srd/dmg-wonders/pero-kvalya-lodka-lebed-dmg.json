@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "pero-kvalya-lodka-lebed-dmg",
+  "name": "Перо Кваля — Лодка-лебедь",
+  "sourceKey": "dmg",
+  "sourcePage": 188,
+  "srcUrl": "pero-kvalya-lodka-lebed-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Брось перо на подходящую поверхность воды. На 24 часа появляется лодка для 32 Средних или меньших существ. Командой можно убрать её раньше. Повторно перо не используется."
+}

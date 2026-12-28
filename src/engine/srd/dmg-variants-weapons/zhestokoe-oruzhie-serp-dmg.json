@@ -1,0 +1,30 @@
+{
+  "id": "zhestokoe-oruzhie-serp-dmg",
+  "name": "Жестокое оружие — серп",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "sickle",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.slashing"
+    }
+  ],
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-serp-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к4 (рубящий). Свойства — лёгкое."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "skimitar-plus-1-dmg",
+  "name": "Скимитар +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "skimitar-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 1к6 (рубящий). Свойства — лёгкое, фехтовальное. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

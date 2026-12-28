@@ -1,0 +1,53 @@
+{
+  "id": "oruzhie-preduprezhdeniya-dukhovaya-trubka-dmg",
+  "name": "Оружие предупреждения — духовая трубка",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 1.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "blowgun",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 25,
+    "long": 100
+  },
+  "ammunitionType": "blowgun-needles",
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-dukhovaya-trubka-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-dukhovaya-trubka-dmg-fx1",
+      "name": "Оружие предупреждения — духовая трубка",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1 (колющий). Обычная дистанция 25 футов, с помехой — до 100 футов. Свойства — боеприпас, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

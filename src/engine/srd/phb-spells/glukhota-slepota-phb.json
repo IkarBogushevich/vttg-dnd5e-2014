@@ -1,0 +1,33 @@
+{
+  "id": "glukhota-slepota-phb",
+  "type": "spell",
+  "name": "Глухота/слепота",
+  "level": 2,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Blindness/Deafness",
+  "description": "При провале Телосложения существо временно лишается зрения или слуха. В конце каждого хода оно повторяет спасбросок."
+}

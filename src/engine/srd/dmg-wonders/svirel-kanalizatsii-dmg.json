@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "svirel-kanalizatsii-dmg",
+  "name": "Свирель канализации",
+  "sourceKey": "dmg",
+  "sourcePage": 198,
+  "srcUrl": "svirel-kanalizatsii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Владение духовыми инструментами позволяет созывать стаи крыс, расходуя до трёх зарядов за игру. Учитывай наличие крыс поблизости. Для управления стаями нужны последующие действия и проверка Харизмы."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "grad-phb",
+  "type": "spell",
+  "name": "Град",
+  "level": 4,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного пыли и несколько капель воды"
+  },
+  "range": 300,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Ice Storm",
+  "description": "Цилиндр радиусом 20 и высотой 40 футов. Ловкость против 2к8 дробящего и 4к6 урона холодом. Успех оставляет половину. До конца твоего следующего хода поверхность труднопроходима. За каждый уровень ячейки сверх 4-го добавь 1к8 дробящего."
+}

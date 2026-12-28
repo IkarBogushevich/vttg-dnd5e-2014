@@ -1,0 +1,535 @@
+{
+  "id": "warlock",
+  "key": "warlock",
+  "type": "class",
+  "name": "Колдун",
+  "nameEn": "Warlock",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 8,
+  "primaryAbilities": [
+    "charisma"
+  ],
+  "armorProficiencies": [
+    "light"
+  ],
+  "weaponProficiencies": [
+    "simple"
+  ],
+  "toolProficiencies": [],
+  "savingThrowProficiencies": [
+    "wisdom",
+    "charisma"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "from": [
+      "arcana",
+      "deception",
+      "history",
+      "intimidation",
+      "investigation",
+      "nature",
+      "religion"
+    ]
+  },
+  "spellcasting": {
+    "type": "pact",
+    "ability": "charisma",
+    "startLevel": 1
+  },
+  "subclassLevel": 1,
+  "subclassLabel": "Потусторонний покровитель",
+  "subclasses": [
+    {
+      "key": "archfey",
+      "name": "Архифея",
+      "nameEn": "The Archfey",
+      "unlockLevel": 1,
+      "features": [
+        {
+          "key": "archfey-1-0",
+          "name": "Расширенный список заклинаний",
+          "level": 1,
+          "subclassKey": "archfey",
+          "sourcePage": 108,
+          "automationStatus": "manual",
+          "description": "В список для изучения добавляются заклинания покровителя. Они занимают места известных заклинаний."
+        },
+        {
+          "key": "archfey-1-1",
+          "name": "Присутствие феи",
+          "level": 1,
+          "subclassKey": "archfey",
+          "sourcePage": 108,
+          "automationStatus": "manual",
+          "description": "Действием очаруй или испугай существ в 10-футовом кубе при провале Мудрости до конца следующего хода."
+        },
+        {
+          "key": "archfey-6-0",
+          "name": "Туманный побег",
+          "level": 6,
+          "subclassKey": "archfey",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "При уроне реакцией стань невидимым и телепортируйся на 60 футов. Невидимость ограничена следующим ходом, атакой или магией."
+        },
+        {
+          "key": "archfey-10-0",
+          "name": "Чарующая защита",
+          "level": 10,
+          "subclassKey": "archfey",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "Иммунитет к очарованию. При попытке очаровать тебя можно реакцией обратить эффект на источник через спасбросок Мудрости."
+        },
+        {
+          "key": "archfey-14-0",
+          "name": "Тёмный бред",
+          "level": 14,
+          "subclassKey": "archfey",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "Запри восприятие цели в иллюзии. При провале Мудрости она очарована или испугана на срок до минуты с концентрацией."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 108,
+      "description": "Умения по уровням — Расширенный список заклинаний, Присутствие феи, Туманный побег, Чарующая защита, Тёмный бред."
+    },
+    {
+      "key": "fiend",
+      "name": "Исчадие",
+      "nameEn": "The Fiend",
+      "unlockLevel": 1,
+      "features": [
+        {
+          "key": "fiend-1-0",
+          "name": "Расширенный список заклинаний",
+          "level": 1,
+          "subclassKey": "fiend",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "Дополнительные заклинания покровителя доступны при обычном выборе известных заклинаний колдуна."
+        },
+        {
+          "key": "fiend-1-1",
+          "name": "Благословение тёмного",
+          "level": 1,
+          "subclassKey": "fiend",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "Когда снижаешь хиты врага до нуля, получи временные хиты в размере уровня колдуна + модификатор Харизмы, минимум 1."
+        },
+        {
+          "key": "fiend-6-0",
+          "name": "Удача тёмного",
+          "level": 6,
+          "subclassKey": "fiend",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "Раз за отдых добавь 1к10 к спасброску или проверке характеристики до объявления исхода."
+        },
+        {
+          "key": "fiend-10-0",
+          "name": "Устойчивость исчадия",
+          "level": 10,
+          "subclassKey": "fiend",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "При завершении отдыха выбери вид урона для сопротивления. Магическое и серебряное оружие обходят эту защиту."
+        },
+        {
+          "key": "fiend-14-0",
+          "name": "Бросок в ад",
+          "level": 14,
+          "subclassKey": "fiend",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "После попадания отправь противника в преисподнюю до конца своего следующего хода. Цель, кроме исчадия, при возврате получает 10к10 психического урона. Раз за продолжительный отдых."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 109,
+      "description": "Умения по уровням — Расширенный список заклинаний, Благословение тёмного, Удача тёмного, Устойчивость исчадия, Бросок в ад."
+    },
+    {
+      "key": "great-old-one",
+      "name": "Великий древний",
+      "nameEn": "The Great Old One",
+      "unlockLevel": 1,
+      "features": [
+        {
+          "key": "great-old-one-1-0",
+          "name": "Расширенный список заклинаний",
+          "level": 1,
+          "subclassKey": "great-old-one",
+          "sourcePage": 109,
+          "automationStatus": "manual",
+          "description": "Расширенный перечень доступен для изучения по обычным правилам заклинаний колдуна."
+        },
+        {
+          "key": "great-old-one-1-1",
+          "name": "Пробуждённый разум",
+          "level": 1,
+          "subclassKey": "great-old-one",
+          "sourcePage": 110,
+          "automationStatus": "manual",
+          "description": "Мысленно обращайся к видимому существу в 30 футах. Для понимания достаточно знать хотя бы один язык."
+        },
+        {
+          "key": "great-old-one-6-0",
+          "name": "Энтропическая защита",
+          "level": 6,
+          "subclassKey": "great-old-one",
+          "sourcePage": 110,
+          "automationStatus": "manual",
+          "description": "Реакцией помешай атаке по тебе. При промахе получи преимущество на свою следующую атаку по этому противнику до конца следующего хода."
+        },
+        {
+          "key": "great-old-one-10-0",
+          "name": "Щит мыслей",
+          "level": 10,
+          "subclassKey": "great-old-one",
+          "sourcePage": 110,
+          "automationStatus": "manual",
+          "description": "Сопротивление психическому урону и защита мыслей от чтения без согласия. Источник психического урона получает столько же, сколько ты."
+        },
+        {
+          "key": "great-old-one-14-0",
+          "name": "Создание раба",
+          "level": 14,
+          "subclassKey": "great-old-one",
+          "sourcePage": 110,
+          "automationStatus": "manual",
+          "description": "Коснись недееспособного гуманоида, чтобы очаровать его до снятия эффекта или выбора нового слуги. На одном плане возможна телепатия."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 109,
+      "description": "Умения по уровням — Расширенный список заклинаний, Пробуждённый разум, Энтропическая защита, Щит мыслей, Создание раба."
+    }
+  ],
+  "features": [
+    {
+      "key": "warlock-1-0",
+      "name": "Магия договора",
+      "level": 1,
+      "sourcePage": 107,
+      "automationStatus": "manual",
+      "description": "Ваши изыскания и магия покровителя даровали вам умение сотворять заклинания.\n\nМагия договора устроена иначе, чем обычное заклинательство: все ваши ячейки одного круга, их мало, и **все они восстанавливаются после короткого или продолжительного отдыха**. Круг ячеек растёт по таблице до 5.\n\nВы знаете заговоры и заклинания колдуна в количестве, указанном в таблице. При получении уровня вы можете заменить одно известное заклинание другим.\n\nБазовая характеристика — Харизма. Сл спасброска = 8 + бонус мастерства + модификатор Харизмы; бонус атаки заклинанием = бонус мастерства + модификатор Харизмы."
+    },
+    {
+      "key": "warlock-2-0",
+      "name": "Таинственные воззвания",
+      "level": 2,
+      "sourcePage": 107,
+      "automationStatus": "manual",
+      "description": "Начиная со 2 уровня вы постигаете обрывки запретных знаний, наделяющие вас способностями.\n\nВы получаете воззвания в количестве, указанном в таблице. При получении уровня колдуна вы можете заменить одно известное воззвание другим, требованиям которого вы соответствуете."
+    },
+    {
+      "key": "warlock-3-0",
+      "name": "Предмет договора",
+      "level": 3,
+      "sourcePage": 107,
+      "automationStatus": "manual",
+      "description": "Выбери дар покровителя. Цепь даёт особого фамильяра, Клинок позволяет призывать оружие, Книга добавляет три заговора из любых классов."
+    },
+    {
+      "key": "warlock-11-0",
+      "name": "Таинственный арканум (6)",
+      "level": 11,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Выбери одно заклинание колдуна 6-го уровня. Раз за продолжительный отдых накладывай его без ячейки. Каждый арканум отслеживается отдельно."
+    },
+    {
+      "key": "warlock-13-0",
+      "name": "Таинственный арканум (7)",
+      "level": 13,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Выбери одно заклинание колдуна 7-го уровня. Раз за продолжительный отдых накладывай его без ячейки. Каждый арканум отслеживается отдельно."
+    },
+    {
+      "key": "warlock-15-0",
+      "name": "Таинственный арканум (8)",
+      "level": 15,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Выбери одно заклинание колдуна 8-го уровня. Раз за продолжительный отдых накладывай его без ячейки. Каждый арканум отслеживается отдельно."
+    },
+    {
+      "key": "warlock-17-0",
+      "name": "Таинственный арканум (9)",
+      "level": 17,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Выбери одно заклинание колдуна 9-го уровня. Раз за продолжительный отдых накладывай его без ячейки. Каждый арканум отслеживается отдельно."
+    },
+    {
+      "key": "warlock-20-0",
+      "name": "Таинственный мастер",
+      "level": 20,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "На 20 уровне вы можете обратиться к покровителю за силой: потратив 1 минуту на мольбу, вы восстанавливаете все потраченные ячейки магии договора.\n\nИспользовать это умение снова можно после продолжительного отдыха."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 108,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "warlock-1-0"
+      ],
+      "newCantrips": 2,
+      "newSpells": 2,
+      "cantripsKnown": 2,
+      "preparedSpells": 2
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "warlock-2-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 2,
+      "preparedSpells": 3
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "warlock-3-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 2,
+      "preparedSpells": 4
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ],
+      "newCantrips": 1,
+      "newSpells": 1,
+      "cantripsKnown": 3,
+      "preparedSpells": 5
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 3,
+      "preparedSpells": 6
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 3,
+      "preparedSpells": 7
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 3,
+      "preparedSpells": 8
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-8"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 3,
+      "preparedSpells": 9
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 3,
+      "preparedSpells": 10
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 1,
+      "newSpells": 0,
+      "cantripsKnown": 4,
+      "preparedSpells": 10
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "warlock-11-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 4,
+      "preparedSpells": 11
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ],
+      "newCantrips": 0,
+      "newSpells": 0,
+      "cantripsKnown": 4,
+      "preparedSpells": 11
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "warlock-13-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 4,
+      "preparedSpells": 12
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 0,
+      "cantripsKnown": 4,
+      "preparedSpells": 12
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "warlock-15-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 4,
+      "preparedSpells": 13
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ],
+      "newCantrips": 0,
+      "newSpells": 0,
+      "cantripsKnown": 4,
+      "preparedSpells": 13
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "warlock-17-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 4,
+      "preparedSpells": 14
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 0,
+      "cantripsKnown": 4,
+      "preparedSpells": 14
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ],
+      "newCantrips": 0,
+      "newSpells": 1,
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "warlock-20-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 0,
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    }
+  ],
+  "counters": [],
+  "sourcePage": 105,
+  "description": "Кость хитов — к8. Выбор подкласса на уровне 1. Варианты — Архифея, Исчадие, Великий древний."
+}

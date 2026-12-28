@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "medalon-zashchity-ot-yada-dmg",
+  "name": "Медальон защиты от яда",
+  "sourceKey": "dmg",
+  "sourcePage": 183,
+  "srcUrl": "medalon-zashchity-ot-yada-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "medalon-zashchity-ot-yada-dmg-fx1",
+      "name": "Медальон защиты от яда",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "immunity.poison"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока медальон надет, яд не причиняет урона и не вызывает состояние отравления."
+}

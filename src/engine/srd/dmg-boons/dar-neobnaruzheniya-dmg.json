@@ -1,0 +1,40 @@
+{
+  "id": "dar-neobnaruzheniya-dmg",
+  "name": "Дар необнаружения",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-neobnaruzheniya-dmg-fx1",
+      "name": "Дар необнаружения",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "skill.stealth",
+          "value": "10",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Получи +10 к проверкам Скрытности. Тебя нельзя выбрать целью магии прорицания или заметить через созданный ею магический сенсор."
+}

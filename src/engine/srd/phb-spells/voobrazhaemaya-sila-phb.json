@@ -1,0 +1,32 @@
+{
+  "id": "voobrazhaemaya-sila-phb",
+  "type": "spell",
+  "name": "Воображаемая сила",
+  "level": 2,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "кусок овечьей шерсти"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "При провале Интеллекта цель принимает созданную иллюзию за реальность. Опасная иллюзия способна причинять психический урон."
+}

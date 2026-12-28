@@ -1,0 +1,42 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-soprotivleniya-ogon-dmg",
+  "name": "Зелье сопротивления — Огонь",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-soprotivleniya-ogon-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-soprotivleniya-ogon-dmg-fx1",
+      "name": "Зелье сопротивления — Огонь",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На 1 час получи сопротивление указанному в названии виду урона. Деление урона пополам выполняй после остальных модификаторов с округлением вниз."
+}

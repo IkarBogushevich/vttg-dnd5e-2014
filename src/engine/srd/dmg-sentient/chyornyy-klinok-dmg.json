@@ -1,0 +1,32 @@
+{
+  "id": "chyornyy-klinok-dmg",
+  "name": "Чёрный клинок",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 218,
+  "srcUrl": "chyornyy-klinok-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Разумный двуручный меч +3 чувствует живых существ поблизости. Когда клинок сводит хиты подходящего существа к нулю, он может поглотить душу и дать владельцу временные хиты на сутки. Против нежити действует обратный эффект. Отслеживай голод клинка отдельно от обычного урона."
+}

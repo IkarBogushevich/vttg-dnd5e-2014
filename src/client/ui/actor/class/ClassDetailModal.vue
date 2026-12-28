@@ -994,7 +994,7 @@
                 >
               </div>
 
-              <ItemDescriptionRenderer :content="feature.description" />
+              <ItemDescriptionRenderer :content="feature.description ?? ''" />
 
               <!-- Варианты умения: манёвры, воззвания, боевые стили. Свёрнуты:
                 развёрнутыми они закрыли бы собой весь класс -->
@@ -1104,7 +1104,7 @@
                 class="border-t border-default/50 p-3"
               >
                 <ItemDescriptionRenderer
-                  :content="subclass.description"
+                  :content="subclass.description ?? ''"
                   class="text-muted"
                 />
 
@@ -1133,9 +1133,9 @@
                     </div>
 
                     <ItemDescriptionRenderer
-                      :content="feature.description"
+                      :content="feature.description ?? ''"
                       class="mt-1 line-clamp-3 text-sm text-muted"
-                      :title="stripDiceRollMarkers(feature.description)"
+                      :title="stripDiceRollMarkers(feature.description ?? '')"
                     />
 
                     <ClassFeatureChoicesView

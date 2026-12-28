@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ochki-orlinogo-zreniya-dmg",
+  "name": "Очки орлиного зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 187,
+  "srcUrl": "ochki-orlinogo-zreniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Преимущество на проверки Мудрости (Восприятие) со зрением. В хорошей видимости можно различить мелкие детали очень удалённых существ и предметов."
+}

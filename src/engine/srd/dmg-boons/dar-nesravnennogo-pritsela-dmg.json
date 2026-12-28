@@ -1,0 +1,19 @@
+{
+  "id": "dar-nesravnennogo-pritsela-dmg",
+  "name": "Дар несравненного прицела",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "К броску дальнобойной атаки можно добавить +20. После использования восстанови дар коротким или продолжительным отдыхом."
+}

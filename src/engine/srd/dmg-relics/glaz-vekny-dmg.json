@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "glaz-vekny-dmg",
+  "name": "Глаз Векны",
+  "sourceKey": "dmg",
+  "sourcePage": 221,
+  "srcUrl": "glaz-vekny-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 8,
+    "current": 8,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+4"
+  },
+  "automationStatus": "partial",
+  "description": "После замены собственного глаза артефактом носитель получает истинное зрение и способ видеть сквозь преграды. Потрать заряды на магию наблюдения, подчинения и разрушения, Сл 18. Каждое применение заклинания несёт 5% риска утраты души. Извлечение глаза смертельно. Вместе с рукой открывает дополнительные силы."
+}

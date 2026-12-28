@@ -1,0 +1,53 @@
+{
+  "id": "malaya-illyuziya-phb",
+  "type": "spell",
+  "name": "Малая иллюзия",
+  "level": 0,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "кусок овечьей шерсти"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "point",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 237,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "malaya-illyuziya",
+      "name": "Малая иллюзия",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbmalayaillyuziya"
+    }
+  ],
+  "nameEn": "Minor Illusion",
+  "description": "Создайте звук либо видимость предмета в пределах куба со стороной 5 футов. Физический контакт выдаёт зрительную иллюзию."
+}

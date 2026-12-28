@@ -1,0 +1,47 @@
+{
+  "id": "oruzhie-preduprezhdeniya-set-dmg",
+  "name": "Оружие предупреждения — сеть",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "net",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "thrown",
+    "special"
+  ],
+  "range": {
+    "normal": 5,
+    "long": 15
+  },
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-set-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-set-dmg-fx1",
+      "name": "Оружие предупреждения — сеть",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Попадание опутывает существо не крупнее Большого, если оно не бесформенно. Чтобы освободиться, нужно действие и проверка Силы Сл 10 либо 5 рубящего урона по сети с КД 10. Независимо от числа доступных атак за действие, бонусное действие или реакцию возможен только один бросок сети. Обычная дистанция 5 футов, с помехой — до 15 футов. Свойства — метательное, особое."
+}

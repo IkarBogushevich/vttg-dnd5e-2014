@@ -1,0 +1,53 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-zreniya-dmg",
+  "name": "Камень зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kamen-zreniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "activeEffects": [
+    {
+      "id": "kamen-zreniya-dmg-fx1",
+      "name": "Камень зрения",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "minutes",
+        "value": 10
+      },
+      "changes": [
+        {
+          "key": "sense.truesight",
+          "value": "120",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Глядя через кристалл, получаешь истинное зрение в 120 футах на срок до 10 минут. Из трёх зарядов расходуется один, эффект требует концентрации."
+}

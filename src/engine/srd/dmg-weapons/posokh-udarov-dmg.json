@@ -1,0 +1,39 @@
+{
+  "id": "posokh-udarov-dmg",
+  "name": "Посох ударов",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 196,
+  "srcUrl": "posokh-udarov-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+4"
+  },
+  "automationStatus": "partial",
+  "description": "Посох +3. После попадания рукопашной атакой потрать до трёх зарядов. Каждый добавит 1к6 силового урона только к этому удару."
+}

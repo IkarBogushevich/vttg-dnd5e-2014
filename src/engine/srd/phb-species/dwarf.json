@@ -1,0 +1,68 @@
+{
+  "id": "dwarf",
+  "key": "dwarf",
+  "type": "species",
+  "name": "Дварф",
+  "nameEn": "Dwarf",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий",
+        "Дварфийский"
+      ]
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "constitution": 2
+      }
+    },
+    "weaponProficiencies": [
+      "battleaxe",
+      "handaxe",
+      "light-hammer",
+      "warhammer"
+    ],
+    "damageDefenses": [
+      {
+        "damageType": "poison",
+        "kind": "resistance"
+      }
+    ],
+    "darkvision": 60
+  },
+  "features": [
+    {
+      "key": "resilience",
+      "name": "Дварфская устойчивость",
+      "sourcePage": 20,
+      "description": "Ты сопротивляешься урону ядом и совершаешь спасброски против яда с преимуществом."
+    },
+    {
+      "key": "stonecunning",
+      "name": "Знание камня",
+      "sourcePage": 20,
+      "description": "Когда по кладке выясняешь происхождение каменного сооружения, считай, что владеешь Историей, и удвой бонус мастерства для этой проверки."
+    },
+    {
+      "key": "dwarf-tools",
+      "name": "Владение инструментами",
+      "sourcePage": 20,
+      "description": "Выбери один комплект — инструменты кузнеца, каменщика или пивовара."
+    }
+  ],
+  "sourcePage": 18,
+  "description": "Телосложение +2. Скорость 25 футов сохраняется и в тяжёлом доспехе. Тёмное зрение 60 футов. Из оружия освоены боевой и ручной топоры, лёгкий и боевой молоты. Выбери холмовую или горную подрасу."
+}

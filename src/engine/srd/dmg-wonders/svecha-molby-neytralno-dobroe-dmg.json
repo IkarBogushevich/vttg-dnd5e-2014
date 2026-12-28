@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "svecha-molby-neytralno-dobroe-dmg",
+  "name": "Свеча мольбы — нейтрально-доброе",
+  "sourceKey": "dmg",
+  "sourcePage": 198,
+  "srcUrl": "svecha-molby-neytralno-dobroe-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 240,
+    "current": 240,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Всего свеча горит 4 часа с учётом уже потраченного времени. В радиусе 30 футов существа указанного мировоззрения получают преимущество на атаки, спасброски и проверки. Жрецы и друиды того же мировоззрения могут применять подготовленные заклинания 1-го уровня без ячеек. Одно применение «Врат» сжигает свечу целиком."
+}

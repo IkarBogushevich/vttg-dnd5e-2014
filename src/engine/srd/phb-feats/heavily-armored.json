@@ -1,0 +1,32 @@
+{
+  "id": "heavily-armored",
+  "name": "Знаток тяжёлых доспехов",
+  "nameEn": "Heavily Armored",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "armorProficiencies": [
+      "heavy"
+    ],
+    "abilityScoreIncrease": {
+      "fixed": {
+        "strength": 1
+      },
+      "maximum": 20
+    },
+    "prerequisite": {
+      "armorProficiency": [
+        "medium"
+      ]
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Требуется владение средними доспехами. Сила повышается на 1, к владениям добавляются тяжёлые доспехи."
+}

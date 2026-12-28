@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "sumka-s-bobami-dmg",
+  "name": "Сумка с бобами",
+  "sourceKey": "dmg",
+  "sourcePage": 204,
+  "srcUrl": "sumka-s-bobami-dmg",
+  "quantity": 1,
+  "weight": 0.5,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Можно высыпать содержимое действием и вызвать взрыв либо посадить один боб и полить. Через минуту Мастер определяет случайное последствие по к100. Учитывай, сколько бобов осталось."
+}

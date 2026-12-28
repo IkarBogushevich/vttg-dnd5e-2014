@@ -1,0 +1,23 @@
+{
+  "id": "zmeinyy-yad-dmg",
+  "srcUrl": "zmeinyy-yad-dmg",
+  "name": "Змеиный яд",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 200,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Через рану. Спасбросок Телосложения Сл 11 против 3к6 урона ядом. Успех вдвое уменьшает урон."
+}

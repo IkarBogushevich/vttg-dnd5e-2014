@@ -1,0 +1,23 @@
+{
+  "ammunitionType": "arrows",
+  "consumable": true,
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "id": "strela-plus-1-dmg",
+  "name": "Стрела +1",
+  "sourceKey": "dmg",
+  "sourcePage": 151,
+  "srcUrl": "strela-plus-1-dmg",
+  "quantity": 1,
+  "weight": 0.05,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "При выстреле этим боеприпасом получаешь +1 к попаданию и +1 к урону. После попадания магия боеприпаса иссякает."
+}

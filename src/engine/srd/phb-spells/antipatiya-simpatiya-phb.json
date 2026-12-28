@@ -1,0 +1,32 @@
+{
+  "id": "antipatiya-simpatiya-phb",
+  "type": "spell",
+  "name": "Антипатия/симпатия",
+  "level": 8,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "hour",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "антипатия — квасцы с уксусом, симпатия — немного мёда"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "day",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Antipathy/Sympathy",
+  "description": "Выберите вид разумных существ. Зачарованный объект или область будет отталкивать либо притягивать их при провале спасброска Мудрости."
+}

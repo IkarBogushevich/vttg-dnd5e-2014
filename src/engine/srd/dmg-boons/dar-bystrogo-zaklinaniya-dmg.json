@@ -1,0 +1,19 @@
+{
+  "id": "dar-bystrogo-zaklinaniya-dmg",
+  "name": "Дар быстрого заклинания",
+  "sourceKey": "dmg",
+  "sourcePage": 231,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Выбери одно доступное заклинание 1–3-го уровня, обычно требующее действия. Теперь его можно накладывать бонусным действием. Учитывай ограничение на другие заклинания в этот ход."
+}

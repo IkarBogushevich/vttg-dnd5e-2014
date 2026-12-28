@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "paryashchaya-sfera-dmg",
+  "name": "Парящая сфера",
+  "sourceKey": "dmg",
+  "sourcePage": 187,
+  "srcUrl": "paryashchaya-sfera-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "В пределах 60 футов команда включает «Свет» или раз до рассвета «Дневной свет». Второй командой можно заставить сферу парить и следовать за тобой. Учитывай препятствия на пути сферы."
+}

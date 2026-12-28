@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-youn-pogloshchenie-dmg",
+  "name": "Камень Йоун — Поглощение",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kamen-youn-pogloshchenie-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Реакцией отмени направленное только на тебя заклинание видимого заклинателя до 4-го уровня включительно. Камень выдерживает всего 20 уровней, без частичного поглощения. Действием пусти камень по орбите вокруг головы. Если его снять или захватить, свойство перестаёт действовать."
+}

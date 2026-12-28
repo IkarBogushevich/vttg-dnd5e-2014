@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-sily-kholmovogo-velikana-dmg",
+  "name": "Зелье силы холмового великана",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-sily-kholmovogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-sily-kholmovogo-velikana-dmg-fx1",
+      "name": "Зелье силы холмового великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "21",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На час значение Силы становится 21. Если Сила уже 21 или выше, зелье ничего не изменяет."
+}

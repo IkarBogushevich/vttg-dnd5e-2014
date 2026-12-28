@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-youn-rezerv-dmg",
+  "name": "Камень Йоун — Резерв",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kamen-youn-rezerv-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Хранит заклинания 1–3-го уровня суммарно до трёх уровней. Заполни при касании, а при применении сохрани Сл и бонус атаки исходного заклинателя. После использования запись освобождает место. Действием пусти камень по орбите вокруг головы. Если его снять или захватить, свойство перестаёт действовать."
+}

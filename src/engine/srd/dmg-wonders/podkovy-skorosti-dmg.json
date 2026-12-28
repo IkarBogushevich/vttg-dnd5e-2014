@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "podkovy-skorosti-dmg",
+  "name": "Подковы скорости",
+  "sourceKey": "dmg",
+  "sourcePage": 191,
+  "srcUrl": "podkovy-skorosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "podkovy-skorosti-dmg-fx1",
+      "name": "Подковы скорости",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "movement.walk",
+          "value": "30",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Подкуй животное полным комплектом из четырёх подков. Его скорость ходьбы увеличится на 30 футов."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gromovaya-kara-phb",
+  "type": "spell",
+  "name": "Громовая кара",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Следующее попадание рукопашным оружием добавляет 2к6 звукового урона. При провале Силы цель отлетает на 10 футов и падает."
+}

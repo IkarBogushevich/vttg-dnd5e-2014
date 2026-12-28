@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mantiya-siyayushchikh-tsvetov-dmg",
+  "name": "Мантия сияющих цветов",
+  "sourceKey": "dmg",
+  "sourcePage": 181,
+  "srcUrl": "mantiya-siyayushchikh-tsvetov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Действием потрать заряд на яркий узор до конца следующего хода. Атаки по тебе идут с помехой, видящие узор в 30 футах проверяют Мудрость Сл 15 против ошеломления."
+}

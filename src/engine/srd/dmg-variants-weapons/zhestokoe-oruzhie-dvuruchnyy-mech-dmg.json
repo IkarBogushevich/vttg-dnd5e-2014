@@ -1,0 +1,31 @@
+{
+  "id": "zhestokoe-oruzhie-dvuruchnyy-mech-dmg",
+  "name": "Жестокое оружие — двуручный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-dvuruchnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 2к6 (рубящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,64 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "poyas-dvarfov-dmg",
+  "name": "Пояс дварфов",
+  "sourceKey": "dmg",
+  "sourcePage": 196,
+  "srcUrl": "poyas-dvarfov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "poyas-dvarfov-dmg-fx1",
+      "name": "Пояс дварфов",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.constitution",
+          "value": "max(0, min(2, 20 - @con))",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "poyas-dvarfov-dmg-fx2",
+      "name": "Пояс дварфов — защита для других народов",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "sense.darkvision",
+          "value": "60",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [
+        "resistance.poison",
+        "save.advantage.vsPoisoned"
+      ],
+      "rollCondition": "self.species !== \"dwarf, hill-dwarf, mountain-dwarf, дварф, холмовой дварф, горный дварф\""
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Телосложение +2 до 20, преимущество на взаимодействие с дварфами через Харизму. Для носителя иной расы добавляются дварфский язык, тёмное зрение 60 футов, сопротивление яду и преимущество на спасброски от него."
+}

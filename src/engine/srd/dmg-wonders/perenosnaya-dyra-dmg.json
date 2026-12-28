@@ -1,0 +1,23 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "perenosnaya-dyra-dmg",
+  "name": "Переносная дыра",
+  "sourceKey": "dmg",
+  "sourcePage": 187,
+  "srcUrl": "perenosnaya-dyra-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "container": {
+    "weightless": true
+  },
+  "automationStatus": "manual",
+  "description": "Действием расстели круг на твёрдой поверхности. Он открывает внепространственный колодец глубиной 10 футов. В свёрнутом виде запас воздуха ограничен 10 минутами. Изнутри можно прорваться Силой Сл 10. Совмещение с другим подобным хранилищем опасно разрывом в Астрал."
+}

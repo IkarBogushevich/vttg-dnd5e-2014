@@ -1,0 +1,42 @@
+{
+  "id": "adamantinovyy-dospekh-laty-dmg",
+  "name": "Адамантиновый доспех — латы",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 65,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "plate",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 18,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 15,
+  "sourcePage": 150,
+  "srcUrl": "adamantinovyy-dospekh-laty-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "isAdamantine": true,
+  "activeEffects": [
+    {
+      "id": "adamantinovyy-dospekh-laty-dmg-fx1",
+      "name": "Адамантиновый доспех — латы",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "defense.critImmunity"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока ты в этом доспехе, критическое попадание по тебе становится обычным. Применяй это до броска дополнительных костей за критический удар."
+}

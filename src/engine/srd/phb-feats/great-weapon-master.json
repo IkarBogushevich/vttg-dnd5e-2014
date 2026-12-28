@@ -1,0 +1,18 @@
+{
+  "id": "great-weapon-master",
+  "name": "Мастер большого оружия",
+  "nameEn": "Great Weapon Master",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Критическое попадание рукопашным оружием или снижение им цели до 0 хитов в свой ход открывает бонусную рукопашную атаку. При ударе освоенным тяжёлым оружием можно заранее взять −5 к атаке ради +10 к урону."
+}

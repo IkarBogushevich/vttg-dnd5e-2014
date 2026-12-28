@@ -1,0 +1,23 @@
+{
+  "id": "blednaya-nastoyka-dmg",
+  "srcUrl": "blednaya-nastoyka-dmg",
+  "name": "Бледная настойка",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 250,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "При проглатывании спасбросок Телосложения Сл 16. Провал даёт 1к6 урона ядом и отравление. Повторяй спасбросок каждые сутки, получая ещё 1к6 при неудаче. До выздоровления этот урон не лечится. Семь успешных спасбросков прекращают действие."
+}

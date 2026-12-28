@@ -1,0 +1,24 @@
+{
+  "id": "actor",
+  "name": "Артистичный",
+  "nameEn": "Actor",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "charisma": 1
+      },
+      "maximum": 20
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Харизма +1. При попытке выдать себя за другого получаешь преимущество на Обман и Выступление. После минуты прослушивания можешь имитировать голос или звук. Распознать подделку помогает встречная Проницательность."
+}

@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-dolgoletiya-dmg",
+  "name": "Зелье долголетия",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-dolgoletiya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Если тебе хотя бы 13 лет, возраст уменьшается на 1к6 + 6 лет, минимум до 13. Начиная со второй дозы каждый новый приём добавляет 10% риска вместо омоложения состариться на столько же."
+}

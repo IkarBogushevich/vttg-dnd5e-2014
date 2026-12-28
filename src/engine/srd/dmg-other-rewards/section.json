@@ -1,0 +1,10 @@
+{
+  "id": "dmg-other-rewards",
+  "name": "Прочие награды",
+  "icon": "tabler:book",
+  "dataKind": "glossary",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

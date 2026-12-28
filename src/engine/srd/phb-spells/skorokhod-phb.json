@@ -1,0 +1,36 @@
+{
+  "id": "skorokhod-phb",
+  "type": "spell",
+  "name": "Скороход",
+  "level": 1,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного земли"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Longstrider",
+  "description": "Вы касаетесь существа. Скорость цели увеличивается на 10 футов до окончания длительности заклинания.",
+  "higherLevelDescription": "Вы можете выбрать одну дополнительную цель за каждый уровень ячейки заклинаний выше 1."
+}

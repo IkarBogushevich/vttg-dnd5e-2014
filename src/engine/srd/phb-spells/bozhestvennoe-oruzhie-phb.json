@@ -1,0 +1,30 @@
+{
+  "id": "bozhestvennoe-oruzhie-phb",
+  "type": "spell",
+  "name": "Божественное оружие",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Spiritual Weapon",
+  "description": "Бонусным действием призови призрачное оружие и соверши рукопашную атаку заклинанием по цели в 5 футах от него. Попадание наносит 1к8 силового урона + модификатор базовой характеристики. Следующим бонусным действием передвинь оружие на 20 футов и повтори атаку. Прибавляй 1к8 за каждые два уровня ячейки сверх 2-го. Концентрация не нужна."
+}

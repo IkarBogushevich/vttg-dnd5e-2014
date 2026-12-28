@@ -1,0 +1,54 @@
+{
+  "id": "klinok-udachi-skimitar-dmg",
+  "name": "Клинок удачи — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 169,
+  "srcUrl": "klinok-udachi-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "klinok-udachi-skimitar-dmg-fx1",
+      "name": "Клинок удачи — скимитар",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Меч +1 добавляет 1 и к спасброскам, пока ты его носишь. Раз до следующего рассвета можно перебросить атаку, проверку или спасбросок и принять новый результат. Отдельно запиши запас желаний 1к4 − 1. Он не пополняется."
+}

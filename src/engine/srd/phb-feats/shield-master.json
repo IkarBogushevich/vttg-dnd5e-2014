@@ -1,0 +1,18 @@
+{
+  "id": "shield-master",
+  "name": "Мастер щитов",
+  "nameEn": "Shield Master",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "В свой ход с действием Атака можно бонусным действием оттолкнуть щитом цель в 5 футах. Против нацеленного лишь на тебя эффекта добавь КД щита к спасброску Ловкости, если дееспособен. При успехе с половиной урона реакция позволяет избежать его целиком."
+}

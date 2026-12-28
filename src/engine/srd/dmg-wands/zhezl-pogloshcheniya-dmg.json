@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-pogloshcheniya-dmg",
+  "name": "Жезл поглощения",
+  "sourceKey": "dmg",
+  "sourcePage": 161,
+  "srcUrl": "zhezl-pogloshcheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Реакцией поглоти нацеленное только на тебя заклинание без области и запиши его уровень как запас энергии. За весь срок службы жезл принимает до 50 уровней. Расходуй энергию вместо ячеек до 5-го уровня, если такая ячейка тебе доступна."
+}

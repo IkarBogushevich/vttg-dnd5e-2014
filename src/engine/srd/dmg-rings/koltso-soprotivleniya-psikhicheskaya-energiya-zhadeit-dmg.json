@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-soprotivleniya-psikhicheskaya-energiya-zhadeit-dmg",
+  "name": "Кольцо сопротивления — Психическая энергия (жадеит)",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-soprotivleniya-psikhicheskaya-energiya-zhadeit-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "koltso-soprotivleniya-psikhicheskaya-energiya-zhadeit-dmg-fx1",
+      "name": "Кольцо сопротивления — Психическая энергия (жадеит)",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.psychic"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки кольцо даёт сопротивление виду урона из названия. Деление выполняется один раз, даже если на персонаже несколько источников такого же сопротивления."
+}

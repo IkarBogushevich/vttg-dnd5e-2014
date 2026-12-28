@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mantiya-poleznykh-predmetov-dmg",
+  "name": "Мантия полезных предметов",
+  "sourceKey": "dmg",
+  "sourcePage": 180,
+  "srcUrl": "mantiya-poleznykh-predmetov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием оторви одну нашивку. Она становится изображённым предметом либо создаёт показанный проход или объект. Сразу вычеркни использованную нашивку из перечня на копии мантии."
+}

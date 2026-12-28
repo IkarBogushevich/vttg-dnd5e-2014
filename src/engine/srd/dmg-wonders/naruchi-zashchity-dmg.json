@@ -1,0 +1,42 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "naruchi-zashchity-dmg",
+  "name": "Наручи защиты",
+  "sourceKey": "dmg",
+  "sourcePage": 185,
+  "srcUrl": "naruchi-zashchity-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "naruchi-zashchity-dmg-fx1",
+      "name": "Наручи защиты",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "2",
+          "mode": "add",
+          "priority": 20,
+          "condition": "self.armor === \"none\" && self.armor === \"noShield\""
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Добавь 2 к КД, пока на тебе нет доспеха и ты не используешь щит."
+}

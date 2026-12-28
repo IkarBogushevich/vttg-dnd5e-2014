@@ -1,0 +1,53 @@
+{
+  "id": "metkiy-udar-phb",
+  "type": "spell",
+  "name": "Меткий удар",
+  "level": 0,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "round",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 239,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "metkiy-udar",
+      "name": "Меткий удар",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "turn",
+        "turnAnchor": "carrier",
+        "turnTiming": "end"
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbmetkiyudar"
+    }
+  ],
+  "nameEn": "True Strike",
+  "description": "При сохранении концентрации на следующем ходу первая атака по отмеченной цели совершается с преимуществом."
+}

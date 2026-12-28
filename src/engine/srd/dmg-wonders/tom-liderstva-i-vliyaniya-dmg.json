@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "tom-liderstva-i-vliyaniya-dmg",
+  "name": "Том лидерства и влияния",
+  "sourceKey": "dmg",
+  "sourcePage": 208,
+  "srcUrl": "tom-liderstva-i-vliyaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "За 48 часов занятий в пределах 6 дней подними Харизму и её предел на 2. Новое применение возможно через столетие."
+}

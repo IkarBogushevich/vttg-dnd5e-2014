@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-cheshuychatyy-dospekh-silovoe-pole-dmg",
+  "name": "Доспех сопротивления — чешуйчатый доспех, силовое поле",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 45,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scale-mail",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-cheshuychatyy-dospekh-silovoe-pole-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-cheshuychatyy-dospekh-silovoe-pole-dmg-fx1",
+      "name": "Доспех сопротивления — чешуйчатый доспех, силовое поле",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.force"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (силовое поле). Делите такой урон пополам с округлением вниз. КД 14 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

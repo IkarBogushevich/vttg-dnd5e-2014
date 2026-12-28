@@ -1,0 +1,36 @@
+{
+  "id": "prashcha-plus-3-dmg",
+  "name": "Праща +3",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 0.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "sling",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "ammunitionType": "sling-bullets",
+  "sourcePage": 186,
+  "srcUrl": "prashcha-plus-3-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +3 и к броску атаки, и к урону. Урон 1к4 (дробящий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — боеприпас."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rapier-phb",
+  "name": "Рапира",
+  "nameEn": "Rapier",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "25 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 (колющий). Свойства — фехтовальное. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

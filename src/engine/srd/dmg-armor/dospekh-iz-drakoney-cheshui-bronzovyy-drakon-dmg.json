@@ -1,0 +1,47 @@
+{
+  "id": "dospekh-iz-drakoney-cheshui-bronzovyy-drakon-dmg",
+  "name": "Доспех из драконьей чешуи — Бронзовый дракон",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 45,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scale-mail",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 158,
+  "srcUrl": "dospekh-iz-drakoney-cheshui-bronzovyy-drakon-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-iz-drakoney-cheshui-bronzovyy-drakon-dmg-fx1",
+      "name": "Доспех из драконьей чешуи — Бронзовый дракон",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.lightning"
+      ]
+    }
+  ],
+  "magicBonus": 1,
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Чешуйчатый доспех даёт +1 к КД, сопротивление стихии выбранного дракона и преимущество на спасброски против устрашающего присутствия драконов и их дыхания. Действием можно узнать направление и расстояние до ближайшего дракона этого вида в 30 милях. Поиск восстанавливается на рассвете."
+}

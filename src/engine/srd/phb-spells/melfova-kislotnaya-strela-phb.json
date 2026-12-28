@@ -1,0 +1,31 @@
+{
+  "id": "melfova-kislotnaya-strela-phb",
+  "type": "spell",
+  "name": "Мельфова кислотная стрела",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "порошок из листьев ревеня и желудок гадюки"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Acid Arrow",
+  "description": "Попадание даёт 4к4 урона кислотой и ещё 2к4 в конце следующего хода цели. Промах даёт лишь половину первого урона."
+}

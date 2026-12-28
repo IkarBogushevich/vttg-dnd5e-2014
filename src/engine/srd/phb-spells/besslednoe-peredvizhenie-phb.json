@@ -1,0 +1,33 @@
+{
+  "id": "besslednoe-peredvizhenie-phb",
+  "type": "spell",
+  "name": "Бесследное передвижение",
+  "level": 2,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "пепел от сожжённого листа омелы и еловая ветка"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Pass Without Trace",
+  "description": "Ты и выбранные существа в 30 футах получаете +10 к Скрытности. Отряд не оставляет обычных следов, и выслеживать его можно только магией. Сохраняй концентрацию."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "gadanie-phb",
+  "type": "spell",
+  "name": "Гадание",
+  "level": 2,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "меченые гадальные палочки, кости или фигурки от 25 зм",
+    "materialCost": 25
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Augury",
+  "description": "Вы получаете знамение от иномировой сущности о результатах определённого курса действий, которые вы планируете совершить в течение следующих 30 минут. Мастер выбирает знамение из таблицы «Знамения».\nЭто заклинание не принимает в расчёт обстоятельства, такие как другиезаклинания, способные изменить исход.\nЕсли вы накладываете это заклинание более одного раза до завершения продолжительного отдыха, существует накопительный шанс 25% за каждое использование после первого, что вы не получите ответ."
+}

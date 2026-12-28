@@ -1,0 +1,32 @@
+{
+  "id": "boevoy-topor-plus-1-dmg",
+  "name": "Боевой топор +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "battleaxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "boevoy-topor-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 1к8 или 1к10 при хвате двумя руками (рубящий). Свойства — универсальное."
+}

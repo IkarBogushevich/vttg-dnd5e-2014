@@ -1,0 +1,36 @@
+{
+  "id": "ozhivlenie-phb",
+  "type": "spell",
+  "name": "Оживление",
+  "level": 5,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "hour",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "алмаз от 500 зм",
+    "materialCost": 500,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Raise Dead",
+  "description": "Вы касаетесь мёртвого существа, которое умерло не более 10 дней назад и не являлось нежитью в момент смерти. \nСущество возвращается к жизни с 1 хитом. Это заклинание также нейтрализует любые яды, воздействовавшие на существо в момент его смерти. \nЭто заклинание закрывает все смертельные раны, но не восстанавливает недостающие части тела. Если у существа отсутствуют части тела или органы, необходимые для выживания (например, голова), то заклинание автоматически проваливается. \nВозвращение из мёртвых — тяжёлое испытание. Цель получает штраф -4 ко всем Тестам к20. Каждый раз, когда цель завершает продолжительный отдых, то штраф уменьшается на 1, пока не станет равен 0."
+}

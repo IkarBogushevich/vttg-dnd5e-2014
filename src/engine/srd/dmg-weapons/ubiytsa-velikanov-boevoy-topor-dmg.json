@@ -1,0 +1,35 @@
+{
+  "id": "ubiytsa-velikanov-boevoy-topor-dmg",
+  "name": "Убийца великанов — боевой топор",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "battleaxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    },
+    {
+      "formula": "2к6@dmg.slashing@target.type.giant"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-velikanov-boevoy-topor-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. При попадании по великану добавь 2к6 урона оружия. Цель должна пройти спасбросок Силы Сл 15, иначе падает ничком."
+}

@@ -1,0 +1,45 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "plashch-skata-dmg",
+  "name": "Плащ ската",
+  "sourceKey": "dmg",
+  "sourcePage": 190,
+  "srcUrl": "plashch-skata-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "plashch-skata-dmg-fx1",
+      "name": "Капюшон",
+      "origin": "item",
+      "disabled": true,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "movement.swim",
+          "value": "60",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "toggle",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "С поднятым капюшоном можно дышать под водой и плавать со скоростью 60 футов. Капюшон поднимается или опускается действием."
+}

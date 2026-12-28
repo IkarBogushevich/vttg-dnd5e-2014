@@ -1,0 +1,32 @@
+{
+  "id": "zashchitnik-dvuruchnyy-mech-dmg",
+  "name": "Защитник — двуручный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 164,
+  "srcUrl": "zashchitnik-dvuruchnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "При первой атаке мечом в каждом своём ходу можно перенести до 3 единиц его бонуса +3 из атаки и урона в КД. До начала следующего хода держи меч в руке и применяй оставшийся бонус к ударам."
+}

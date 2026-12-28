@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kniga-merzkoy-tmy-dmg",
+  "name": "Книга Мерзкой Тьмы",
+  "sourceKey": "dmg",
+  "sourcePage": 223,
+  "srcUrl": "kniga-merzkoy-tmy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Изучение требует 80 часов за 10 дней. После него разрешите спасбросок Харизмы Сл 17 для незлого читателя, повышение одной характеристики на 2 до 24 и снижение другой на 2 до минимума 3. Мастер назначает метку, случайные свойства и последствия использования тёмных знаний."
+}

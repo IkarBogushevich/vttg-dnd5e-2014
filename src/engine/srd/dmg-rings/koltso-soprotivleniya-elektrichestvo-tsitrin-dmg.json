@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-soprotivleniya-elektrichestvo-tsitrin-dmg",
+  "name": "Кольцо сопротивления — Электричество (цитрин)",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-soprotivleniya-elektrichestvo-tsitrin-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "koltso-soprotivleniya-elektrichestvo-tsitrin-dmg-fx1",
+      "name": "Кольцо сопротивления — Электричество (цитрин)",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.lightning"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки кольцо даёт сопротивление виду урона из названия. Деление выполняется один раз, даже если на персонаже несколько источников такого же сопротивления."
+}

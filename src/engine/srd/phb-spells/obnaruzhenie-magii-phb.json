@@ -1,0 +1,37 @@
+{
+  "id": "obnaruzhenie-magii-phb",
+  "type": "spell",
+  "name": "Обнаружение магии",
+  "level": 1,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "cleric",
+    "paladin",
+    "ranger",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Detect Magic",
+  "description": "На протяжении действия заклинания вы чувствуете присутствие магических эффектов в пределах 30 футов от вас. Если вы ощущаете такие эффекты, то вы можете выполнить действие магия, чтобы увидеть слабое свечение вокруг любого видимого существа или предмета в этой области, на которые наложена магия, и если эффект был создан заклинанием, то вы узнаёте школу магии этого заклинания. \nЗаклинание блокируется 1 футом камня, земли или дерева; 1 дюймом металла или тонким листом свинца."
+}

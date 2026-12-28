@@ -1,0 +1,35 @@
+{
+  "id": "predvidenie-phb",
+  "type": "spell",
+  "name": "Предвидение",
+  "level": 9,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "перо колибри"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Foresight",
+  "description": "Вы касаетесь согласного существа и наделяете его ограниченной способностью заглядывать в ближайшее будущее. На время действия заклинания цель получает преимущество на Тест к20, а другие существа получают помеху на броски атаки против неё. Заклинание заканчивается досрочно, если вы наложите его снова."
+}

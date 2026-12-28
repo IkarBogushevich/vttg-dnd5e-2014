@@ -1,0 +1,787 @@
+{
+  "id": "rogue",
+  "key": "rogue",
+  "type": "class",
+  "name": "Плут",
+  "nameEn": "Rogue",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 8,
+  "primaryAbilities": [
+    "dexterity"
+  ],
+  "armorProficiencies": [
+    "light"
+  ],
+  "weaponProficiencies": [
+    "simple",
+    "hand-crossbow",
+    "longsword",
+    "rapier",
+    "shortsword"
+  ],
+  "toolProficiencies": [
+    "thieves-tools"
+  ],
+  "savingThrowProficiencies": [
+    "dexterity",
+    "intelligence"
+  ],
+  "skillChoices": {
+    "count": 4,
+    "from": [
+      "acrobatics",
+      "athletics",
+      "deception",
+      "insight",
+      "intimidation",
+      "investigation",
+      "perception",
+      "performance",
+      "persuasion",
+      "sleightOfHand",
+      "stealth"
+    ]
+  },
+  "spellcasting": null,
+  "subclassLevel": 3,
+  "subclassLabel": "Архетип плута",
+  "subclasses": [
+    {
+      "key": "thief",
+      "name": "Вор",
+      "nameEn": "Thief",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "thief-3-0",
+          "name": "Быстрые руки",
+          "level": 3,
+          "subclassKey": "thief",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "Хитрым действием можно применить Ловкость рук, воровские инструменты для замка или ловушки либо действие Использование предмета."
+        },
+        {
+          "key": "thief-3-1",
+          "name": "Лазание по вторым этажам",
+          "level": 3,
+          "subclassKey": "thief",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "При лазании не трать лишнее движение. Для прыжка с разбега прибавь модификатор Ловкости в футах."
+        },
+        {
+          "key": "thief-9-0",
+          "name": "Высшая скрытность",
+          "level": 9,
+          "subclassKey": "thief",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "Преимущество на Скрытность при перемещении не больше половины скорости в этот ход."
+        },
+        {
+          "key": "thief-13-0",
+          "name": "Использование магических предметов",
+          "level": 13,
+          "subclassKey": "thief",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "Для использования магических вещей игнорируй требования класса, расы и уровня."
+        },
+        {
+          "key": "thief-17-0",
+          "name": "Рефлексы вора",
+          "level": 17,
+          "subclassKey": "thief",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "В первом раунде получи второй ход на инициативе на 10 меньше своей, если тебя не застали врасплох."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 97,
+      "description": "Умения по уровням — Быстрые руки, Лазание по вторым этажам, Высшая скрытность, Использование магических предметов, Рефлексы вора."
+    },
+    {
+      "key": "assassin",
+      "name": "Убийца",
+      "nameEn": "Assassin",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "assassin-3-0",
+          "name": "Дополнительные владения",
+          "level": 3,
+          "subclassKey": "assassin",
+          "sourcePage": 97,
+          "featData": {
+            "type": "feat",
+            "toolProficiencies": [
+              "disguise-kit",
+              "poisoner-kit"
+            ]
+          },
+          "automationStatus": "partial",
+          "description": "Получи владение набором отравителя и набором для грима."
+        },
+        {
+          "key": "assassin-3-1",
+          "name": "Убийство",
+          "level": 3,
+          "subclassKey": "assassin",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "Преимущество против ещё не ходивших противников. Попадание по застигнутой врасплох цели критическое."
+        },
+        {
+          "key": "assassin-9-0",
+          "name": "Мастер проникновения",
+          "level": 9,
+          "subclassKey": "assassin",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "За 7 дней и 25 зм создай документы и прикрытие для новой личности другой профессии."
+        },
+        {
+          "key": "assassin-13-0",
+          "name": "Самозванец",
+          "level": 13,
+          "subclassKey": "assassin",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "За 3 часа наблюдения изучи речь, почерк и повадки. Если возникнут подозрения, Обман для сохранения роли идёт с преимуществом."
+        },
+        {
+          "key": "assassin-17-0",
+          "name": "Смертельный удар",
+          "level": 17,
+          "subclassKey": "assassin",
+          "sourcePage": 97,
+          "automationStatus": "manual",
+          "description": "При попадании по застигнутой врасплох цели проверь её Телосложение против 8 + мастерство + модификатор Ловкости. Провал удваивает урон атаки."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 97,
+      "description": "Умения по уровням — Дополнительные владения, Убийство, Мастер проникновения, Самозванец, Смертельный удар."
+    },
+    {
+      "key": "arcane-trickster",
+      "name": "Мистический ловкач",
+      "nameEn": "Arcane Trickster",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "arcane-trickster-3-0",
+          "name": "Использование заклинаний",
+          "level": 3,
+          "subclassKey": "arcane-trickster",
+          "sourcePage": 98,
+          "automationStatus": "manual",
+          "description": "Используй Интеллект и список волшебника, в основном школы Очарования и Иллюзии. Получи «Волшебную руку» и ещё два заговора."
+        },
+        {
+          "key": "arcane-trickster-3-1",
+          "name": "Ловкость волшебной руки",
+          "level": 3,
+          "subclassKey": "arcane-trickster",
+          "sourcePage": 98,
+          "automationStatus": "manual",
+          "description": "Рука может быть невидимой, работать с чужими вещами, замками и ловушками. Управлять ею можно бонусным действием."
+        },
+        {
+          "key": "arcane-trickster-9-0",
+          "name": "Магическая засада",
+          "level": 9,
+          "subclassKey": "arcane-trickster",
+          "sourcePage": 98,
+          "automationStatus": "manual",
+          "description": "Если при наложении заклинания ты скрыт от цели, в этот ход она с помехой совершает спасброски от него."
+        },
+        {
+          "key": "arcane-trickster-13-0",
+          "name": "Универсальный ловкач",
+          "level": 13,
+          "subclassKey": "arcane-trickster",
+          "sourcePage": 98,
+          "automationStatus": "manual",
+          "description": "Бонусным действием отвлеки цель в 5 футах от руки, чтобы получить преимущество атак по ней до конца хода."
+        },
+        {
+          "key": "arcane-trickster-17-0",
+          "name": "Вор заклинаний",
+          "level": 17,
+          "subclassKey": "arcane-trickster",
+          "sourcePage": 98,
+          "automationStatus": "manual",
+          "description": "Реакцией попытайся перехватить применённое против тебя заклинание. При провале спасброска заклинатель теряет доступ к нему на 8 часов. Изучение ограничено доступным тебе уровнем."
+        }
+      ],
+      "sourceKey": "phb",
+      "spellcasting": {
+        "type": "third",
+        "ability": "intelligence",
+        "startLevel": 3
+      },
+      "levelTable": [
+        {
+          "level": 1,
+          "proficiencyBonus": 2,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 0,
+          "preparedSpells": 0
+        },
+        {
+          "level": 2,
+          "proficiencyBonus": 2,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 0,
+          "preparedSpells": 0
+        },
+        {
+          "level": 3,
+          "proficiencyBonus": 2,
+          "featureKeys": [
+            "arcane-trickster-3-0",
+            "arcane-trickster-3-1"
+          ],
+          "newSpells": 3,
+          "newCantrips": 3,
+          "cantripsKnown": 3,
+          "preparedSpells": 3
+        },
+        {
+          "level": 4,
+          "proficiencyBonus": 2,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 4
+        },
+        {
+          "level": 5,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 4
+        },
+        {
+          "level": 6,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 4
+        },
+        {
+          "level": 7,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 5
+        },
+        {
+          "level": 8,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 6
+        },
+        {
+          "level": 9,
+          "proficiencyBonus": 4,
+          "featureKeys": [
+            "arcane-trickster-9-0"
+          ],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 6
+        },
+        {
+          "level": 10,
+          "proficiencyBonus": 4,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 1,
+          "cantripsKnown": 4,
+          "preparedSpells": 7
+        },
+        {
+          "level": 11,
+          "proficiencyBonus": 4,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 8
+        },
+        {
+          "level": 12,
+          "proficiencyBonus": 4,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 8
+        },
+        {
+          "level": 13,
+          "proficiencyBonus": 5,
+          "featureKeys": [
+            "arcane-trickster-13-0"
+          ],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 9
+        },
+        {
+          "level": 14,
+          "proficiencyBonus": 5,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 10
+        },
+        {
+          "level": 15,
+          "proficiencyBonus": 5,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 10
+        },
+        {
+          "level": 16,
+          "proficiencyBonus": 5,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 11
+        },
+        {
+          "level": 17,
+          "proficiencyBonus": 6,
+          "featureKeys": [
+            "arcane-trickster-17-0"
+          ],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 11
+        },
+        {
+          "level": 18,
+          "proficiencyBonus": 6,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 11
+        },
+        {
+          "level": 19,
+          "proficiencyBonus": 6,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 12
+        },
+        {
+          "level": 20,
+          "proficiencyBonus": 6,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 4,
+          "preparedSpells": 13
+        }
+      ],
+      "sourcePage": 97,
+      "description": "Умения по уровням — Использование заклинаний, Ловкость волшебной руки, Магическая засада, Универсальный ловкач, Вор заклинаний."
+    }
+  ],
+  "features": [
+    {
+      "key": "rogue-1-0",
+      "name": "Компетентность",
+      "level": 1,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Вы получаете компетентность для 2 навыков на выбор из тех, которыми вы владеете. Рекомендуется выбрать Ловкость рук и Скрытность, если вы ими владеете.\n\nНа 6 уровне плута вы получаете компетентность для ещё 2 навыков на выбор из тех, которыми вы владеете."
+    },
+    {
+      "key": "rogue-1-1",
+      "name": "Скрытая атака",
+      "level": 1,
+      "sourcePage": 96,
+      "automationStatus": "partial",
+      "activeEffects": [
+        {
+          "id": "sneak-attack",
+          "name": "Скрытая атака",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [
+            {
+              "key": "sneakAttack.damage",
+              "mode": "add",
+              "value": "(1 + steps(@classLevel, 3, 5, 7, 9, 11, 13, 15, 17, 19))к6",
+              "priority": 20,
+              "condition": "weapon.property === \"finesse\" && roll.hasAdvantage === true || weapon.property === \"finesse\" && target.allyAdjacent && roll.hasDisadvantage === false || weapon.rangeType === \"ranged\" && roll.hasAdvantage === true || weapon.rangeType === \"ranged\" && target.allyAdjacent && roll.hasDisadvantage === false"
+            }
+          ],
+          "flags": []
+        }
+      ],
+      "description": "Вы знаете, как ударить противника исподтишка, пока он отвлечён. Один раз в ход вы можете нанести дополнительно 1к6} урона одному {@glossary существу, по которому вы попали атакой, совершённой с преимуществом. Атака должна использовать дальнобойное оружие или оружие со свойством фехтовальное. Тип дополнительного урона совпадает с типом урона используемого оружия.\n\nВам не нужно иметь преимущество при броске атаки, если в пределах 5 фт. от цели находится по крайней мере один ваш союзник. Этот союзник не должен быть в состоянии недееспособный, и у вас не должно быть помехи для этого броска атаки.\n\nДополнительный урон увеличивается с получением уровней плута, как показано в столбце «Скрытая атака» из таблицы «Умения плута»."
+    },
+    {
+      "key": "rogue-1-2",
+      "name": "Воровской жаргон",
+      "level": 1,
+      "sourcePage": 96,
+      "featData": {
+        "type": "feat",
+        "languages": [
+          "Язык воров"
+        ]
+      },
+      "automationStatus": "partial",
+      "description": "Вы обучились различным языкам в общинах, где промышляли своими плутовскими талантами. Вы знаете воровской жаргон и ещё один язык на выбор из таблиц языков в главе 2."
+    },
+    {
+      "key": "rogue-2-0",
+      "name": "Хитрое действие",
+      "level": 2,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Ваша сообразительность и ловкость позволяют двигаться и действовать быстро.\n\nВ свой ход бонусным действием вы можете совершить одно из следующих действий: рывок, отход или засада."
+    },
+    {
+      "key": "rogue-5-0",
+      "name": "Невероятное уклонение",
+      "level": 5,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Когда нападающий, которого вы можете видеть, попадает по вам атакой, вы можете реакцией уменьшить вдвое урон (округляя в меньшую сторону), наносимый вам этой атакой."
+    },
+    {
+      "key": "rogue-6-0",
+      "name": "Компетентность",
+      "level": 6,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Выбери ещё два подходящих владения. Для связанных с ними проверок удваивай бонус мастерства."
+    },
+    {
+      "key": "rogue-7-0",
+      "name": "Увёртливость",
+      "level": 7,
+      "sourcePage": 96,
+      "activeEffects": [
+        {
+          "id": "rogue-evasion",
+          "name": "Увёртливость",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [],
+          "flags": [
+            "save.evasion.dexterity"
+          ]
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Вы можете ловко отскочить в сторону от некоторых угроз. Когда вы попадаете под действие магического эффекта или другого источника, который позволяет вам совершить спасбросок Ловкости, чтобы получить только половину урона, вы вместо этого не получаете урона вовсе при успешном спасброске и только половину урона при провале. Вы не можете использовать это умение, находясь в состоянии недееспособный."
+    },
+    {
+      "key": "rogue-11-0",
+      "name": "Надёжный талант",
+      "level": 11,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "При проверке характеристики с добавлением бонуса мастерства можно считать результат к20 от 1 до 9 равным 10."
+    },
+    {
+      "key": "rogue-14-0",
+      "name": "Слепое чутьё",
+      "level": 14,
+      "sourcePage": 96,
+      "activeEffects": [
+        {
+          "id": "blindsense",
+          "name": "Слепое чутьё",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [
+            {
+              "key": "sense.blindsight",
+              "mode": "upgrade",
+              "value": "10",
+              "priority": 20
+            }
+          ],
+          "flags": []
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Если слышишь звуки, знаешь положение скрытых и невидимых существ в радиусе 10 футов."
+    },
+    {
+      "key": "rogue-15-0",
+      "name": "Скользкий ум",
+      "level": 15,
+      "sourcePage": 96,
+      "featData": {
+        "type": "feat",
+        "savingThrowProficiencies": [
+          "wisdom"
+        ]
+      },
+      "automationStatus": "partial",
+      "description": "На 15 уровне ваша хитрость даёт вам исключительную стойкость разума: вы получаете владение спасбросками Мудрости."
+    },
+    {
+      "key": "rogue-18-0",
+      "name": "Неуловимый",
+      "level": 18,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Вы настолько увёртливы, что противнику крайне редко удаётся взять над вами верх. Никакие броски атаки по вам не могут получить преимущество, пока вы не находитесь в состоянии недееспособный."
+    },
+    {
+      "key": "rogue-20-0",
+      "name": "Удача",
+      "level": 20,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Вы получаете изумительный дар преуспевать, когда это вам необходимо. Если вы провалили тест к20, вы можете изменить полученный результат на «20».\n\nИспользовав это умение, вы не можете использовать его повторно, пока не завершите короткий отдых или продолжительный отдых."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-10",
+      "name": "Увеличение характеристик",
+      "level": 10,
+      "abilityImprovement": true,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 96,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "rogue-1-0",
+        "rogue-1-1",
+        "rogue-1-2"
+      ]
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "rogue-2-0"
+      ]
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": []
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ]
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "rogue-5-0"
+      ]
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "rogue-6-0"
+      ]
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "rogue-7-0"
+      ]
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-8"
+      ]
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": []
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-10"
+      ]
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "rogue-11-0"
+      ]
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ]
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": []
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "rogue-14-0"
+      ]
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "rogue-15-0"
+      ]
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ]
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": []
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "rogue-18-0"
+      ]
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ]
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "rogue-20-0"
+      ]
+    }
+  ],
+  "counters": [],
+  "sourcePage": 94,
+  "description": "Кость хитов — к8. Выбор подкласса на уровне 3. Варианты — Вор, Убийца, Мистический ловкач."
+}

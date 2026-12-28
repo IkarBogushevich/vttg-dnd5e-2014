@@ -1,0 +1,40 @@
+{
+  "id": "dar-istinnogo-zreniya-dmg",
+  "name": "Дар истинного зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-istinnogo-zreniya-dmg-fx1",
+      "name": "Дар истинного зрения",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "sense.truesight",
+          "value": "60",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Получаешь истинное зрение в радиусе 60 футов. В этих пределах можно распознавать зрительные иллюзии, видеть невидимое и замечать истинный облик превращённых существ."
+}

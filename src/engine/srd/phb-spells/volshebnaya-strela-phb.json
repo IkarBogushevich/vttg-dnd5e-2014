@@ -1,0 +1,41 @@
+{
+  "id": "volshebnaya-strela-phb",
+  "type": "spell",
+  "name": "Волшебная стрела",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "basic",
+  "autoHit": true,
+  "projectiles": {
+    "count": 3,
+    "perSlotLevel": 1
+  },
+  "damageParts": [
+    {
+      "formula": "1к4+1@dmg.force"
+    }
+  ],
+  "nameEn": "Magic Missile",
+  "description": "Каждая из трёх стрел автоматически наносит 1к4 + 1 урона силовым полем. Можно выбрать разные цели. Добавьте стрелу за каждый круг ячейки сверх первого."
+}

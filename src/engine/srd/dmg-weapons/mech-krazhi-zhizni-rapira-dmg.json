@@ -1,0 +1,30 @@
+{
+  "id": "mech-krazhi-zhizni-rapira-dmg",
+  "name": "Меч кражи жизни — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-krazhi-zhizni-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Если на к20 атаки выпало 20 и цель не относится к нежити или конструктам, добавь 10 некротического урона и получи 10 временных хитов."
+}

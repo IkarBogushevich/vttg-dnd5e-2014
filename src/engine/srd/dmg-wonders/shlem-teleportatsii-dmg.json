@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "shlem-teleportatsii-dmg",
+  "name": "Шлем телепортации",
+  "sourceKey": "dmg",
+  "sourcePage": 213,
+  "srcUrl": "shlem-teleportatsii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Действием расходуй 1 заряд на «Телепортацию». Перед броском Мастер определяет степень знакомства с местом назначения и возможность ошибки."
+}

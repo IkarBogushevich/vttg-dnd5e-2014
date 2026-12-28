@@ -1,0 +1,18 @@
+{
+  "id": "polearm-master",
+  "name": "Мастер древкового оружия",
+  "nameEn": "Polearm Master",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Атакуя только глефой, алебардой, посохом или копьём, можно бонусным действием ударить обратным концом на 1к4 дробящего урона. Вход противника в досягаемость такого оружия или пики провоцирует атаку."
+}

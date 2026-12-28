@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "apparat-kvalisha-dmg",
+  "name": "Аппарат Квалиша",
+  "sourceKey": "dmg",
+  "sourcePage": 150,
+  "srcUrl": "apparat-kvalisha-dmg",
+  "quantity": 1,
+  "weight": 500,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Закрытый подводный аппарат на двоих. Снаружи похож на бочку. Внутренние рычаги управляют ногами, захватами, освещением, погружением и люком. Запас воздуха рассчитан на 10 часов для одного или 5 для двоих."
+}

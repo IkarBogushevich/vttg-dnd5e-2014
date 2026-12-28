@@ -1,0 +1,33 @@
+{
+  "id": "pregrada-magii-phb",
+  "type": "spell",
+  "name": "Преграда магии",
+  "level": 8,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного толчёного железа или железная стружка"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (сфера радиусом 10 футов)",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Antimagic Field",
+  "description": "Сфера радиусом 10 футов следует за тобой. Внутри подавлены заклинания, зачарования предметов, магическое перемещение и вызванные магией существа. Срок подавленных эффектов идёт как обычно. Для сил артефактов и божеств действуют исключения."
+}

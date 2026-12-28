@@ -1,0 +1,23 @@
+{
+  "id": "syvorotka-pravdy-dmg",
+  "srcUrl": "syvorotka-pravdy-dmg",
+  "name": "Сыворотка правды",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 150,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "После проглатывания нужен спасбросок Телосложения Сл 11. Провал отравляет на час и запрещает сознательную ложь. Можно отказаться отвечать."
+}

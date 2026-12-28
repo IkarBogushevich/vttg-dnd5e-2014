@@ -1,0 +1,33 @@
+{
+  "id": "dlinnoe-kopyo-plus-2-dmg",
+  "name": "Длинное копьё +2",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "lance",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "reach",
+    "special"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.piercing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 186,
+  "srcUrl": "dlinnoe-kopyo-plus-2-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +2 и к броску атаки, и к урону. По цели в пределах 5 футов бей с помехой. Если ты не в седле, копьё нужно держать обеими руками. Урон 1к12 (колющий). Свойства — досягаемость, особое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов."
+}

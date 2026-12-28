@@ -1,0 +1,42 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-soprotivleniya-zvuk-dmg",
+  "name": "Зелье сопротивления — Звук",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-soprotivleniya-zvuk-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-soprotivleniya-zvuk-dmg-fx1",
+      "name": "Зелье сопротивления — Звук",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [
+        "resistance.thunder"
+      ],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На 1 час получи сопротивление указанному в названии виду урона. Деление урона пополам выполняй после остальных модификаторов с округлением вниз."
+}

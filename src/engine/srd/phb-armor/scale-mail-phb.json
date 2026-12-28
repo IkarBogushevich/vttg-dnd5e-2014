@@ -1,0 +1,21 @@
+{
+  "id": "scale-mail-phb",
+  "name": "Чешуйчатый доспех",
+  "nameEn": "Scale Mail",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 45,
+  "cost": "50 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "scale-mail",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 145,
+  "description": "КД 14 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

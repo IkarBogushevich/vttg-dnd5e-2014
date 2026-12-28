@@ -1,0 +1,31 @@
+{
+  "id": "telepatiya-phb",
+  "type": "spell",
+  "name": "Телепатия",
+  "level": 8,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "два переплетённых серебряных кольца"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Без ограничений",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Создайте двустороннюю мысленную связь с согласным знакомым существом на том же плане существования."
+}

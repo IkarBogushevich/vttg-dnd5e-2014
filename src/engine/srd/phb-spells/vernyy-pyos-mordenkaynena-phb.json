@@ -1,0 +1,31 @@
+{
+  "id": "vernyy-pyos-mordenkaynena-phb",
+  "type": "spell",
+  "name": "Верный пёс морденкайнена",
+  "level": 4,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "крошечный серебряный свисток, фрагмент кости и нитка"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Faithful Hound",
+  "description": "Невидимый сторож подаёт голос при появлении чужаков и может кусать противников вблизи."
+}

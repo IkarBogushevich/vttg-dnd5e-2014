@@ -1,0 +1,34 @@
+{
+  "id": "ubiytsa-velikanov-rapira-dmg",
+  "name": "Убийца великанов — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    },
+    {
+      "formula": "2к6@dmg.piercing@target.type.giant"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-velikanov-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. При попадании по великану добавь 2к6 урона оружия. Цель должна пройти спасбросок Силы Сл 15, иначе падает ничком."
+}

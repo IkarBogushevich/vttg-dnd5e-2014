@@ -1,0 +1,24 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "sumka-khraneniya-dmg",
+  "name": "Сумка хранения",
+  "sourceKey": "dmg",
+  "sourcePage": 206,
+  "srcUrl": "sumka-khraneniya-dmg",
+  "quantity": 1,
+  "weight": 15,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "container": {
+    "capacityWeight": 500,
+    "weightless": true
+  },
+  "automationStatus": "manual",
+  "description": "Вмещает до 500 фунтов и 64 кубических футов, весит 15 фунтов при любой загрузке. Извлечение предмета занимает действие. Не помещай её в другое внепространственное хранилище — содержимое и окружающие рискуют попасть в Астрал."
+}

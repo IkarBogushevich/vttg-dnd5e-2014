@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-yada-dmg",
+  "name": "Зелье яда",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-yada-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Поначалу похоже на лечебное. После приёма получи 3к6 урона ядом и сделай спасбросок Телосложения Сл 13. При провале отравлен. В начале хода получай ещё 3к6 и в конце повторяй спасбросок. Каждый успех уменьшает последующий урон на 1к6, при нуле яд проходит."
+}

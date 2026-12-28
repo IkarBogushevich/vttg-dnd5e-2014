@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mgnovennaya-krepost-daerna-dmg",
+  "name": "Мгновенная крепость Даэрна",
+  "sourceKey": "dmg",
+  "sourcePage": 182,
+  "srcUrl": "mgnovennaya-krepost-daerna-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Положи кубик на землю и действием разверни башню 20 × 20 футов высотой 30 футов. Существа в занимаемом объёме проверяют Ловкость Сл 15 против 10к10 дробящего урона с половиной при успехе и выталкиваются наружу."
+}

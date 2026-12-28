@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "perchatki-plavaniya-i-lazaniya-dmg",
+  "name": "Перчатки плавания и лазания",
+  "sourceKey": "dmg",
+  "sourcePage": 189,
+  "srcUrl": "perchatki-plavaniya-i-lazaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Плавание и лазание больше не требуют дополнительного перемещения. Добавляй 5 к Атлетике для этих двух способов передвижения."
+}

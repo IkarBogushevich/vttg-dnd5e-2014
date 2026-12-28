@@ -1,0 +1,31 @@
+{
+  "id": "zhivotnye-chuvstva-phb",
+  "type": "spell",
+  "name": "Животные чувства",
+  "level": 2,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": true,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Воспринимайте окружение через зрение и слух согласного зверя. При этом ваши собственные зрение и слух временно недоступны."
+}

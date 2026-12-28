@@ -1,0 +1,41 @@
+{
+  "id": "adamantinovyy-dospekh-kirasa-dmg",
+  "name": "Адамантиновый доспех — кираса",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 20,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "breastplate",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": false,
+  "maxDexBonus": 2,
+  "sourcePage": 150,
+  "srcUrl": "adamantinovyy-dospekh-kirasa-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "isAdamantine": true,
+  "activeEffects": [
+    {
+      "id": "adamantinovyy-dospekh-kirasa-dmg-fx1",
+      "name": "Адамантиновый доспех — кираса",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "defense.critImmunity"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока ты в этом доспехе, критическое попадание по тебе становится обычным. Применяй это до броска дополнительных костей за критический удар."
+}

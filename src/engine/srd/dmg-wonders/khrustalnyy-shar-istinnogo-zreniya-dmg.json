@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "khrustalnyy-shar-istinnogo-zreniya-dmg",
+  "name": "Хрустальный шар истинного зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 210,
+  "srcUrl": "khrustalnyy-shar-istinnogo-zreniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием начни «Наблюдение» со Сл 17. Пока оно действует, сенсор даёт истинное зрение в радиусе 120 футов вокруг себя."
+}

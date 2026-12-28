@@ -1,0 +1,33 @@
+{
+  "id": "blowgun-phb",
+  "name": "Духовая трубка",
+  "nameEn": "Blowgun",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 1.0,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "blowgun",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 25,
+    "long": 100
+  },
+  "ammunitionType": "blowgun-needles",
+  "sourcePage": 149,
+  "description": "Урон 1 (колющий). Обычная дистанция 25 футов, с помехой — до 100 футов. Свойства — боеприпас, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

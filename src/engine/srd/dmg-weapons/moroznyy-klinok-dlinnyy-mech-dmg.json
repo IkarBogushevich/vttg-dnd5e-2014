@@ -1,0 +1,51 @@
+{
+  "id": "moroznyy-klinok-dlinnyy-mech-dmg",
+  "name": "Морозный клинок — длинный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    },
+    {
+      "formula": "1к6@dmg.cold",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 185,
+  "srcUrl": "moroznyy-klinok-dlinnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "moroznyy-klinok-dlinnyy-mech-dmg-fx1",
+      "name": "Морозный клинок — длинный меч",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "При попадании добавь 1к6 холода. Пока держишь меч, получаешь сопротивление огню. Клинок светится на морозе. Раз в час при обнажении можно погасить немагическое пламя в 30 футах."
+}

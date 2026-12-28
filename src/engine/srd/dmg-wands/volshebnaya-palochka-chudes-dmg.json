@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-chudes-dmg",
+  "name": "Волшебная палочка чудес",
+  "sourceKey": "dmg",
+  "sourcePage": 156,
+  "srcUrl": "volshebnaya-palochka-chudes-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "Действием направь палочку на точку, предмет или существо в 120 футах и потрать заряд. Мастер бросает к100 по таблице чудес и определяет исход. Если эффект требует спасброска, обычная Сл равна 15."
+}

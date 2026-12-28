@@ -1,0 +1,18 @@
+{
+  "id": "dungeon-delver",
+  "name": "Исследователь подземелий",
+  "nameEn": "Dungeon Delver",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Секретные двери проще заметить, а от ловушек получаешь преимущество на спасброски и сопротивление их урону. Быстрый темп путешествия не снижает пассивное Восприятие."
+}

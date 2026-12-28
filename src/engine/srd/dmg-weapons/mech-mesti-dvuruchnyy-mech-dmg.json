@@ -1,0 +1,32 @@
+{
+  "id": "mech-mesti-dvuruchnyy-mech-dmg",
+  "name": "Меч мести — двуручный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-mesti-dvuruchnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Меч +1 с проклятием. С другим оружием атаки совершаются с помехой. Если существо ранит тебя в бою, проверь Мудрость Сл 15. При провале преследуй и атакуй обидчика до разрешения конфликта по условиям проклятия."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ubiytsa-drakonov-dlinnyy-mech-dmg",
+  "name": "Убийца драконов — длинный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    },
+    {
+      "formula": "3к6@dmg.slashing@target.type.dragon"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-drakonov-dlinnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. Попадание по любому существу типа «дракон» наносит ещё 3к6 урона того же вида, что и у оружия."
+}

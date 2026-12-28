@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-prizyva-dzhinna-dmg",
+  "name": "Кольцо призыва джинна",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-prizyva-dzhinna-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием вызови связанного с кольцом джинна в свободную точку в 120 футах. Он помогает до часа. Следующий призыв доступен на рассвете. Гибель джинна лишает кольцо магии."
+}

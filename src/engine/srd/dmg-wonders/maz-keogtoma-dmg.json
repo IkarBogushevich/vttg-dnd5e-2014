@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "maz-keogtoma-dmg",
+  "name": "Мазь Кеогтома",
+  "sourceKey": "dmg",
+  "sourcePage": 179,
+  "srcUrl": "maz-keogtoma-dmg",
+  "quantity": 1,
+  "weight": 0.5,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием потрать одну порцию на существо. Оно восстанавливает 2к8 + 2 хита, излечивается от болезней и избавляется от отравления. Начальный запас 1к4 + 1 порций."
+}

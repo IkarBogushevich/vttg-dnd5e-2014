@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ochki-detalnogo-zreniya-dmg",
+  "name": "Очки детального зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 187,
+  "srcUrl": "ochki-detalnogo-zreniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "В пределах 1 фута различаешь мелкие детали. Основанные на зрении проверки Интеллекта (Анализ) в этой зоне идут с преимуществом."
+}

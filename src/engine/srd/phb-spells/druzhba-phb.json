@@ -1,0 +1,53 @@
+{
+  "id": "druzhba-phb",
+  "type": "spell",
+  "name": "Дружба",
+  "level": 0,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "грим для лица"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 224,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "druzhba",
+      "name": "Дружба",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbdruzhba"
+    }
+  ],
+  "description": "Вы получаете преимущество на проверки Харизмы при общении с одной невраждебной целью. Когда чары спадут, цель заметит вмешательство и станет враждебной."
+}

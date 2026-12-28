@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "skladnaya-lodka-dmg",
+  "name": "Складная лодка",
+  "sourceKey": "dmg",
+  "sourcePage": 200,
+  "srcUrl": "skladnaya-lodka-dmg",
+  "quantity": 1,
+  "weight": 4,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "container": {},
+  "automationStatus": "manual",
+  "description": "Одна команда разворачивает небольшую лодку на четырёх Средних существ, другая — судно на пятнадцать. Третья команда возвращает форму ящика, если никто не остался на борту."
+}

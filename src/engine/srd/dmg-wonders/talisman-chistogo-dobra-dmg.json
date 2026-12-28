@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "talisman-chistogo-dobra-dmg",
+  "name": "Талисман чистого добра",
+  "sourceKey": "dmg",
+  "sourcePage": 207,
+  "srcUrl": "talisman-chistogo-dobra-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Добрый жрец или паладин может использовать его как священный символ с +2 к атакам заклинаниями. Заряд открывает провал под злой целью на земле в 120 футах, Ловкость Сл 20. Для прочих мировоззрений прикосновение опасно."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "posokh-groma-i-molnii-dmg",
+  "name": "Посох грома и молнии",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 192,
+  "srcUrl": "posokh-groma-i-molnii-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Посох +2. При попадании выбери дополнительный разряд на 2к6 электричества или раскат с риском ошеломления. Действием можно создать линию молнии 120 × 5 футов на 9к6 либо громовую волну в 60 футах. Сл 17. Отмечай разовые силы до рассвета по отдельности."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "skilled",
+  "name": "Одарённый",
+  "nameEn": "Skilled",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "choices": [
+      {
+        "key": "proficiencies",
+        "type": "skillOrTool",
+        "count": 3
+      }
+    ]
+  },
+  "automationStatus": "partial",
+  "description": "Получи три владения. Навыки и инструменты можно сочетать в любой пропорции."
+}

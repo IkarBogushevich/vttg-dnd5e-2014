@@ -1,0 +1,38 @@
+{
+  "id": "arbalet-ruchnoy-plus-1-dmg",
+  "name": "Арбалет ручной +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "hand-crossbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "light",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 186,
+  "srcUrl": "arbalet-ruchnoy-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — боеприпас, лёгкое, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

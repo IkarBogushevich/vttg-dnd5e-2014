@@ -1,0 +1,31 @@
+{
+  "id": "dospekh-neuyazvimosti-dmg",
+  "name": "Доспех неуязвимости",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 65,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "plate",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 18,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 15,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-neuyazvimosti-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Даёт сопротивление немагическому урону. Действием можно на 10 минут полностью исключить такой урон. Повторная активация доступна после следующего рассвета."
+}

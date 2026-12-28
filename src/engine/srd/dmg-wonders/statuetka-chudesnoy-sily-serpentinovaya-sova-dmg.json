@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "statuetka-chudesnoy-sily-serpentinovaya-sova-dmg",
+  "name": "Статуэтка чудесной силы — Серпентиновая сова",
+  "sourceKey": "dmg",
+  "sourcePage": 202,
+  "srcUrl": "statuetka-chudesnoy-sily-serpentinovaya-sova-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Призывает гигантскую сову с телепатической связью на 8 часов. Следующий призыв через 2 дня. Для активации действием произнеси команду и брось фигурку в свободное место в 60 футах. Когда хиты существа опускаются до 0, оно снова становится фигуркой."
+}

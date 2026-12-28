@@ -1,0 +1,19 @@
+{
+  "id": "dar-puteshestviya-po-planam-dmg",
+  "name": "Дар путешествия по планам",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Выбери ещё один план помимо Материального. Действием можно перенести себя между этими двумя планами без ячейки и компонентов. Следующее путешествие доступно после короткого или продолжительного отдыха."
+}

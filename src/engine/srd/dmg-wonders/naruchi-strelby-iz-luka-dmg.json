@@ -1,0 +1,42 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "naruchi-strelby-iz-luka-dmg",
+  "name": "Наручи стрельбы из лука",
+  "sourceKey": "dmg",
+  "sourcePage": 185,
+  "srcUrl": "naruchi-strelby-iz-luka-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "naruchi-strelby-iz-luka-dmg-fx1",
+      "name": "Наручи стрельбы из лука",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "damage.ranged",
+          "value": "2",
+          "mode": "add",
+          "priority": 20,
+          "condition": "weapon.baseType === \"longbow, shortbow\""
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Дают владение коротким и длинным луками. При попадании дальнобойной атакой любым из этих луков прибавь 2 к урону."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bulava-kary-dmg",
+  "name": "Булава кары",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "mace",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 151,
+  "srcUrl": "bulava-kary-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Обычный бонус +1 к атаке и урону становится +3 против конструктов. При натуральной 20 нанеси ещё 7 урона или 14 конструкту. Если после этого у конструкта осталось не больше 25 хитов, он уничтожен."
+}

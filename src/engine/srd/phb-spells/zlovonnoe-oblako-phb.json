@@ -1,0 +1,33 @@
+{
+  "id": "zlovonnoe-oblako-phb",
+  "type": "spell",
+  "name": "Зловонное облако",
+  "level": 3,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "тухлое яйцо или несколько гнилых листьев капусты"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Stinking Cloud",
+  "description": "Вы создаёте 20-футовую сферу жёлтого, тошнотворного газа с центром в точке в пределах дистанции. Облако является сильно заслонённой местностью. Оно остаётся в воздухе на всё время действия или до тех пор, пока сильный ветер (например, созданный заклинанием Порыв ветра [Gust of Wind]) не разгонит его.\nКаждое существо, которое начинает свой ход в этой сфере, должно преуспеть в спасброске Телосложения или получить состояние отравленный до конца текущего хода. Пока существо отравлено таким образом, оно не может совершать действие или бонусное действие."
+}

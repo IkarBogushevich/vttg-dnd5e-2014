@@ -1,0 +1,21 @@
+{
+  "id": "alert",
+  "name": "Бдительный",
+  "nameEn": "Alert",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "modifiers": {
+      "initiativeBonus": 5
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Инициатива +5. Пока ты в сознании, тебя нельзя застать врасплох. Невидимый для тебя противник лишается преимущества от того, что ты его не видишь."
+}

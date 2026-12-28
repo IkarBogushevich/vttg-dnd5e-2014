@@ -1,0 +1,49 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ruka-vekny-dmg",
+  "name": "Рука Векны",
+  "sourceKey": "dmg",
+  "sourcePage": 221,
+  "srcUrl": "ruka-vekny-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 8,
+    "current": 8,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+4"
+  },
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "ruka-vekny-dmg-fx1",
+      "name": "Рука Векны",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "20",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Замена левой руки закрепляет настройку, снятие артефакта смертельно. Сила становится 20, если раньше была ниже. Рукопашный удар этой рукой или зажатым в ней оружием добавляет 2к8 холода. Заклинания расходуют 8 общих зарядов и используют Сл 18. После каждого Мастер разрешает требование злого поступка. С глазом действуют дополнительные свойства."
+}

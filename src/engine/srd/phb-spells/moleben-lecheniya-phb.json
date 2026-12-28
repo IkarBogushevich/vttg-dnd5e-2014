@@ -1,0 +1,30 @@
+{
+  "id": "moleben-lecheniya-phb",
+  "type": "spell",
+  "name": "Молебен лечения",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 10,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Prayer of Healing",
+  "description": "До шести существ восстанавливают по 2к8 хитов плюс модификатор заклинательной характеристики. Добавляйте 1к8 за каждый дополнительный круг."
+}

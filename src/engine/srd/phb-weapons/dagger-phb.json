@@ -1,0 +1,33 @@
+{
+  "id": "dagger-phb",
+  "name": "Кинжал",
+  "nameEn": "Dagger",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 1.0,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "dagger",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 149,
+  "description": "Урон 1к4 (колющий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — лёгкое, метательное, фехтовальное. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

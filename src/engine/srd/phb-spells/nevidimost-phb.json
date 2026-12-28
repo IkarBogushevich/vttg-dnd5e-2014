@@ -1,0 +1,36 @@
+{
+  "id": "nevidimost-phb",
+  "type": "spell",
+  "name": "Невидимость",
+  "level": 2,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "ресница в смоле"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Invisibility",
+  "description": "Существо, которого вы касаетесь, получает состояние невидимый до окончания действия заклинания. Заклинание прекращается досрочно сразу после того, как цель совершит атаку, нанесёт урон или наложит заклинание.",
+  "higherLevelDescription": "Вы можете выбрать 1 дополнительную цель за каждый уровень ячейки выше 2."
+}

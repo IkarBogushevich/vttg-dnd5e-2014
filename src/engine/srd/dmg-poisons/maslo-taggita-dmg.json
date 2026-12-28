@@ -1,0 +1,23 @@
+{
+  "id": "maslo-taggita-dmg",
+  "srcUrl": "maslo-taggita-dmg",
+  "name": "Масло таггита",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 400,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Контакт с кожей, Телосложение Сл 13. Провал означает отравление на 24 часа и потерю сознания. Урон пробуждает цель."
+}

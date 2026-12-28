@@ -1,0 +1,68 @@
+{
+  "id": "high-elf",
+  "key": "high-elf",
+  "type": "species",
+  "name": "Высший эльф",
+  "nameEn": "High Elf",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [],
+      "choices": {
+        "count": 1,
+        "from": [
+          "Общий",
+          "Дварфийский",
+          "Эльфийский",
+          "Гномский",
+          "Полуросликовский",
+          "Оркский",
+          "Гигантский",
+          "Гоблинский",
+          "Драконий",
+          "Небесный",
+          "Инфернальный",
+          "Абиссальный",
+          "Глубинная речь",
+          "Первоязык",
+          "Сильван",
+          "Подземный"
+        ]
+      }
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "intelligence": 1
+      }
+    },
+    "weaponProficiencies": [
+      "longsword",
+      "shortsword",
+      "shortbow",
+      "longbow"
+    ]
+  },
+  "features": [
+    {
+      "key": "elf-cantrip",
+      "name": "Заговор",
+      "sourcePage": 24,
+      "description": "Выбери один заговор волшебника. Для его атак и сложности спасбросков используй Интеллект."
+    }
+  ],
+  "parentKey": "elf",
+  "sourcePage": 23,
+  "description": "Подраса эльфов. Интеллект +1. Выбери дополнительный язык. Ты владеешь длинным и коротким мечами, длинным и коротким луками."
+}

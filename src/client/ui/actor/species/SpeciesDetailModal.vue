@@ -480,7 +480,7 @@
                 </UBadge>
               </div>
 
-              <ItemDescriptionRenderer :content="feature.description" />
+              <ItemDescriptionRenderer :content="feature.description ?? ''" />
 
               <div
                 v-if="feature.choices && feature.choices.length > 0"

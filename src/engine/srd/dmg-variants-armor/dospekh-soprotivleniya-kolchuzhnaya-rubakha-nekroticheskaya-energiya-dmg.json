@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-kolchuzhnaya-rubakha-nekroticheskaya-energiya-dmg",
+  "name": "Доспех сопротивления — кольчужная рубаха, некротическая энергия",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 20,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "chain-shirt",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 13,
+  "stealthDisadvantage": false,
+  "maxDexBonus": 2,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-kolchuzhnaya-rubakha-nekroticheskaya-energiya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-kolchuzhnaya-rubakha-nekroticheskaya-energiya-dmg-fx1",
+      "name": "Доспех сопротивления — кольчужная рубаха, некротическая энергия",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.necrotic"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (некротическая энергия). Делите такой урон пополам с округлением вниз. КД 13 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту."
+}

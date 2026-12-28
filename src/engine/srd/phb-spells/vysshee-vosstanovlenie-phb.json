@@ -1,0 +1,36 @@
+{
+  "id": "vysshee-vosstanovlenie-phb",
+  "type": "spell",
+  "name": "Высшее восстановление",
+  "level": 5,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "алмазная пудра от 100 зм",
+    "materialCost": 100,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Greater Restoration",
+  "description": "Коснись существа и выбери один результат. Сними степень истощения, очарование, окаменение, одно проклятие, одно уменьшение характеристики или один эффект уменьшения максимума хитов. Можно разорвать связь с проклятым предметом. Потрать алмазную пыль на 100 зм."
+}

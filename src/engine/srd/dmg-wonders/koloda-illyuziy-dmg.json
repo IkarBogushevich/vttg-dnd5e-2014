@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "koloda-illyuziy-dmg",
+  "name": "Колода иллюзий",
+  "sourceKey": "dmg",
+  "sourcePage": 169,
+  "srcUrl": "koloda-illyuziy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Вытяни случайную карту и брось лицом вверх в пределах 30 футов. Появляется подвижный образ существа с карты. Его можно разоблачить взаимодействием или проверкой Анализа Сл 15. Поднятая карта прекращает иллюзию и теряет рисунок."
+}

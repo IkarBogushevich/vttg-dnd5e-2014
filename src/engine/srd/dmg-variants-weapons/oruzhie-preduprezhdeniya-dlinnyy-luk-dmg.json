@@ -1,0 +1,54 @@
+{
+  "id": "oruzhie-preduprezhdeniya-dlinnyy-luk-dmg",
+  "name": "Оружие предупреждения — длинный лук",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 150,
+    "long": 600
+  },
+  "ammunitionType": "arrows",
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-dlinnyy-luk-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-dlinnyy-luk-dmg-fx1",
+      "name": "Оружие предупреждения — длинный лук",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к8 (колющий). Обычная дистанция 150 футов, с помехой — до 600 футов. Свойства — боеприпас, двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

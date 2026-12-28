@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "sfera-annigilyatsii-dmg",
+  "name": "Сфера аннигиляции",
+  "sourceKey": "dmg",
+  "sourcePage": 206,
+  "srcUrl": "sfera-annigilyatsii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Чёрная сфера диаметром 2 фута уничтожает материю, при частичном касании наносит 4к10 силового урона. В 60 футах действием можно взять управление проверкой Интеллекта (Магия) Сл 25. Провал приближает сферу на 10 футов."
+}

@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-druzhby-s-zhivotnymi-dmg",
+  "name": "Зелье дружбы с животными",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-druzhby-s-zhivotnymi-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "В течение часа можно любое число раз применять «Дружбу с животными» со Сл 13."
+}

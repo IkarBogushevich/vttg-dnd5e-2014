@@ -1,0 +1,37 @@
+{
+  "id": "pochinka-phb",
+  "type": "spell",
+  "name": "Починка",
+  "level": 0,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "два магнетита"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "object",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "cleric",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 262,
+  "nameEn": "Mending",
+  "description": "За минуту восстановите один небольшой разрыв или излом предмета. Утраченная магия не возвращается."
+}

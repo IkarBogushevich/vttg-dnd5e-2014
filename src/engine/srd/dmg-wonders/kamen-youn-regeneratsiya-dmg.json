@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-youn-regeneratsiya-dmg",
+  "name": "Камень Йоун — Регенерация",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kamen-youn-regeneratsiya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "За каждый полный час действия возвращай 15 хитов, если у тебя остаётся хотя бы 1 хит. Действием пусти камень по орбите вокруг головы. Если его снять или захватить, свойство перестаёт действовать."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dmg-loot",
+  "name": "Таблицы сокровищ",
+  "icon": "tabler:dice",
+  "dataKind": "glossary",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "plashch-sharlatana-dmg",
+  "name": "Плащ шарлатана",
+  "sourceKey": "dmg",
+  "sourcePage": 190,
+  "srcUrl": "plashch-sharlatana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Раз до следующего рассвета действием примени «Переносящую дверь». В точках отправления и прибытия ненадолго остаются клубы дыма."
+}

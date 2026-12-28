@@ -1,0 +1,30 @@
+{
+  "id": "luch-bolezni-phb",
+  "type": "spell",
+  "name": "Луч болезни",
+  "level": 1,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "При попадании дальняя атака причиняет 2к8 урона ядом. Провал спасброска Телосложения временно отравляет цель."
+}

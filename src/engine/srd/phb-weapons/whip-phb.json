@@ -1,0 +1,29 @@
+{
+  "id": "whip-phb",
+  "name": "Кнут",
+  "nameEn": "Whip",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "whip",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "reach",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.slashing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 149,
+  "description": "Урон 1к4 (рубящий). Свойства — досягаемость, фехтовальное. При атаке и определении досягаемости провоцированной атаки добавь 5 футов. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

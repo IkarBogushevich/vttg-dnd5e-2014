@@ -1,0 +1,43 @@
+{
+  "id": "lechenie-ran-phb",
+  "type": "spell",
+  "name": "Лечение ран",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric",
+    "paladin",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "basic",
+  "damageParts": [
+    {
+      "formula": "1к8@heal+@mod.spell"
+    }
+  ],
+  "scaling": {
+    "additionalDice": "1к8"
+  },
+  "nameEn": "Cure Wounds",
+  "description": "Прикоснитесь к живой цели. Она восстанавливает 1к8 хитов плюс модификатор вашей заклинательной характеристики. Добавляйте 1к8 за каждый круг ячейки сверх первого."
+}

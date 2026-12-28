@@ -1,0 +1,28 @@
+{
+  "id": "maul-phb",
+  "name": "Молот",
+  "nameEn": "Maul",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 10.0,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "maul",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 2к6 (дробящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "war-pick-phb",
+  "name": "Боевая кирка",
+  "nameEn": "War pick",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "war-pick",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 (колющий)."
+}

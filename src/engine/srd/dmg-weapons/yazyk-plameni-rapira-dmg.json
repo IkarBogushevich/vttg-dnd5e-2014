@@ -1,0 +1,55 @@
+{
+  "id": "yazyk-plameni-rapira-dmg",
+  "name": "Язык пламени — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 214,
+  "srcUrl": "yazyk-plameni-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "yazyk-plameni-rapira-dmg-fx1",
+      "name": "Пылающий клинок",
+      "origin": "item",
+      "disabled": true,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "damage.weapon",
+          "value": "2к6@dmg.fire",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "toggle",
+        "cost": "bonus"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Бонусным действием зажги меч. Пока он горит, попадания дают дополнительно 2к6 огня, а клинок излучает яркий свет на 40 футов и тусклый ещё на 40. Если убрать меч в ножны или выпустить, пламя пропадает."
+}

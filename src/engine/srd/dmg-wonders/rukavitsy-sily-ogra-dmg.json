@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "rukavitsy-sily-ogra-dmg",
+  "name": "Рукавицы силы огра",
+  "sourceKey": "dmg",
+  "sourcePage": 197,
+  "srcUrl": "rukavitsy-sily-ogra-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "rukavitsy-sily-ogra-dmg-fx1",
+      "name": "Рукавицы силы огра",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "19",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Сила носителя становится 19. Если собственное значение уже равно 19 или выше, рукавицы его не изменяют."
+}

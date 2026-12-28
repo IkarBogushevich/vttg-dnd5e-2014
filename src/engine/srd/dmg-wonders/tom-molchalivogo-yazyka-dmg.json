@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "tom-molchalivogo-yazyka-dmg",
+  "name": "Том молчаливого языка",
+  "sourceKey": "dmg",
+  "sourcePage": 208,
+  "srcUrl": "tom-molchalivogo-yazyka-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Используй как книгу волшебника и фокусировку. Раз до рассвета бонусным действием можно наложить записанное в том заклинание без ячейки, слов и жестов. Мастер отслеживает присутствие автора и последствия удаления языка."
+}

@@ -1,0 +1,62 @@
+{
+  "id": "posokh-magov-dmg",
+  "name": "Посох магов",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 193,
+  "srcUrl": "posokh-magov-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 2,
+  "uses": {
+    "max": 50,
+    "current": 50,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "4к6+2"
+  },
+  "activeEffects": [
+    {
+      "id": "posokh-magov-dmg-fx1",
+      "name": "Посох магов",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "attack.spell",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": [
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Посох +2 также усиливает атаки заклинаниями. Держатель получает преимущество на спасброски от заклинаний и может реакцией поглотить направленное на него заклинание. Отслеживай суммарные 50 зарядов. Переполнение или намеренный перелом вызывает разрушительный выброс."
+}

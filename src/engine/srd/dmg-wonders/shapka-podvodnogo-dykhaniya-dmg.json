@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "shapka-podvodnogo-dykhaniya-dmg",
+  "name": "Шапка подводного дыхания",
+  "sourceKey": "dmg",
+  "sourcePage": 211,
+  "srcUrl": "shapka-podvodnogo-dykhaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Находясь под водой, командой создай вокруг головы запас воздуха. Пузырь позволяет дышать и исчезает при снятии шапки или выходе на поверхность."
+}

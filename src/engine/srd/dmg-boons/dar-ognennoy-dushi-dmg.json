@@ -1,0 +1,35 @@
+{
+  "id": "dar-ognennoy-dushi-dmg",
+  "name": "Дар огненной души",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-ognennoy-dushi-dmg-fx1",
+      "name": "Дар огненной души",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "immunity.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Ты невосприимчив к огню. Можно без ячейки и компонентов применять «Огненные ладони» на 1-м уровне со Сл 15."
+}

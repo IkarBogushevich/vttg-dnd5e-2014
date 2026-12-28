@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mantiya-soprotivleniya-zaklinaniyam-dmg",
+  "name": "Мантия сопротивления заклинаниям",
+  "sourceKey": "dmg",
+  "sourcePage": 181,
+  "srcUrl": "mantiya-soprotivleniya-zaklinaniyam-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "mantiya-soprotivleniya-zaklinaniyam-dmg-fx1",
+      "name": "Мантия сопротивления заклинаниям",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Преимущество на спасброски от заклинаний. Для магической способности без заклинания проверь отдельно, позволяет ли она применить это преимущество."
+}

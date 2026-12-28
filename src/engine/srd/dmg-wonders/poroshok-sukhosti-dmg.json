@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "poroshok-sukhosti-dmg",
+  "name": "Порошок сухости",
+  "sourceKey": "dmg",
+  "sourcePage": 191,
+  "srcUrl": "poroshok-sukhosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Щепотка превращает куб воды со стороной до 15 футов в переносимую гранулу. Разбей гранулу действием, чтобы разом выпустить воду. В мешочке 1к6 + 4 щепотки."
+}

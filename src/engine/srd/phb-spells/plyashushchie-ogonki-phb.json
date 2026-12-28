@@ -1,0 +1,52 @@
+{
+  "id": "plyashushchie-ogonki-phb",
+  "type": "spell",
+  "name": "Пляшущие огоньки",
+  "level": 0,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "фрагмент фосфора, гнилушка или светлячок"
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "point",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 257,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "plyashushchie-ogonki",
+      "name": "Пляшущие огоньки",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbplyashushchieogonki"
+    }
+  ],
+  "nameEn": "Dancing Lights",
+  "description": "Создайте до четырёх источников тусклого света по 10 футов каждый. Бонусным действием их можно переместить на 60 футов."
+}

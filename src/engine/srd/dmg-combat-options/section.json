@@ -1,0 +1,10 @@
+{
+  "id": "dmg-combat-options",
+  "name": "Варианты сражения",
+  "icon": "tabler:swords",
+  "dataKind": "glossary",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

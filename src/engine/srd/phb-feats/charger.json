@@ -1,0 +1,18 @@
+{
+  "id": "charger",
+  "name": "Налётчик",
+  "nameEn": "Charger",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "После Рывка действием можно бонусным действием атаковать вблизи или толкнуть. Если в конце разбега прошёл прямо хотя бы 10 футов, добавь 5 к урону при попадании или оттолкни цель на 10 футов."
+}

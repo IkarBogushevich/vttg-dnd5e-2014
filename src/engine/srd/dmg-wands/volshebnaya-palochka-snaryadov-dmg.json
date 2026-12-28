@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-snaryadov-dmg",
+  "name": "Волшебная палочка снарядов",
+  "sourceKey": "dmg",
+  "sourcePage": 155,
+  "srcUrl": "volshebnaya-palochka-snaryadov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "За действие и 1 заряд примени «Волшебную стрелу» 1-го уровня. Каждый дополнительный заряд повышает уровень на 1 и добавляет ещё один снаряд. При расходе последнего заряда брось к20, на 1 палочка рассыпается."
+}

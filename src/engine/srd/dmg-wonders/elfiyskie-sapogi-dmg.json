@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "elfiyskie-sapogi-dmg",
+  "name": "Эльфийские сапоги",
+  "sourceKey": "dmg",
+  "sourcePage": 214,
+  "srcUrl": "elfiyskie-sapogi-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Шаги беззвучны на любой поверхности. Проверки Ловкости (Скрытность), зависящие именно от тихого движения, идут с преимуществом."
+}

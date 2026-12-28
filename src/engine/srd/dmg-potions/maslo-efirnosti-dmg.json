@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "maslo-efirnosti-dmg",
+  "name": "Масло эфирности",
+  "sourceKey": "dmg",
+  "sourcePage": 182,
+  "srcUrl": "maslo-efirnosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Нанесение занимает 10 минут. Одной порции хватает на существо не крупнее Среднего вместе с его вещами. Следующий час действует «Эфирность»."
+}

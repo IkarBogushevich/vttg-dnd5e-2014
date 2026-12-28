@@ -1,0 +1,18 @@
+{
+  "id": "crossbow-expert",
+  "name": "Эксперт в арбалетах",
+  "nameEn": "Crossbow Expert",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Владение арбалетом снимает для него ограничение перезарядки. Соседство врага не мешает дальним атакам. Атаковав одноручным оружием действием Атака, можно бонусным действием выстрелить из ручного арбалета. Для боеприпаса нужна свободная рука."
+}

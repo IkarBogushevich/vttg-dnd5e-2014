@@ -1,0 +1,30 @@
+{
+  "id": "tantsuyushchiy-mech-rapira-dmg",
+  "name": "Танцующий меч — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 207,
+  "srcUrl": "tantsuyushchiy-mech-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Бонусным действием отпусти меч. Он может перелететь на 30 футов и атаковать цель в 5 футах от себя с твоими параметрами. В следующие ходы управляй им бонусным действием. После четвёртой атаки меч пытается вернуться в руку."
+}

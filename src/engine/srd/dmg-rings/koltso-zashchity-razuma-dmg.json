@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-zashchity-razuma-dmg",
+  "name": "Кольцо защиты разума",
+  "sourceKey": "dmg",
+  "sourcePage": 172,
+  "srcUrl": "koltso-zashchity-razuma-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Пресекает магическое чтение мыслей, определение лжи, мировоззрения и вида. Для телепатии нужно твоё согласие. Можно скрыть кольцо от глаз. После смерти свободное кольцо способно принять душу и позволить ей говорить с новым носителем."
+}

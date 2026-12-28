@@ -1,0 +1,77 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-geroizma-dmg",
+  "name": "Зелье героизма",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-geroizma-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-geroizma-dmg-fx1",
+      "name": "Зелье героизма",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "attack.melee",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.ranged",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.spell",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.all",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      },
+      "triggers": [
+        {
+          "id": "apply",
+          "event": "applied",
+          "actions": [
+            {
+              "type": "tempHp",
+              "amount": "10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На час получи 10 временных хитов и эффект «Благословения» без концентрации. Добавляй к4 к атакам и спасброскам."
+}

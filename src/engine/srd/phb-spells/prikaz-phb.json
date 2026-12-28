@@ -1,0 +1,31 @@
+{
+  "id": "prikaz-phb",
+  "type": "spell",
+  "name": "Приказ",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "round",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Command",
+  "description": "Произнеси одно слово для понимающей тебя цели. При провале Мудрости она исполняет команду в следующий ход. Возможны приближение, отступление, падение ничком, остановка или отказ от удерживаемого предмета. Нежить и прямо вредящие цели команды исключены. Повышение ячейки добавляет по цели за уровень."
+}

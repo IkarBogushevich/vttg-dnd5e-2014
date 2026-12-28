@@ -1,0 +1,36 @@
+{
+  "id": "zhestokoe-oruzhie-dukhovaya-trubka-dmg",
+  "name": "Жестокое оружие — духовая трубка",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 1.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "blowgun",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 25,
+    "long": 100
+  },
+  "ammunitionType": "blowgun-needles",
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-dukhovaya-trubka-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1 (колющий). Обычная дистанция 25 футов, с помехой — до 100 футов. Свойства — боеприпас, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

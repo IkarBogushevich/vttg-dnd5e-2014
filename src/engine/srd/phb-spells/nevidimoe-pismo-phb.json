@@ -1,0 +1,36 @@
+{
+  "id": "nevidimoe-pismo-phb",
+  "type": "spell",
+  "name": "Невидимое письмо",
+  "level": 1,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "чернила со свинцом от 10 зм",
+    "materialCost": 10,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 10,
+  "durationUnit": "day",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Illusory Script",
+  "description": "Вы пишете на пергаменте, бумаге или другом подходящем материале и наделяете текст иллюзией, которая длится весь срок действия заклинания. Для вас и существ, которых вы назначаете при наложении заклинания, текст выглядит нормальным, как будто написан вашим почерком и передаёт задуманное вами сообщение. Для всех остальных текст выглядит так, как будто написан на неизвестном или магическом языке, и его невозможно понять. В качестве альтернативы иллюзия может изменить значение, почерк и язык текста, при этом язык должен быть вам известен. Если заклинание будет рассеяно, то исходный текст и иллюзия исчезнут. \nСущество, обладающее истинным зрением, может прочитать скрытое сообщение."
+}

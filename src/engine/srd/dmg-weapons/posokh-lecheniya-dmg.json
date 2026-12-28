@@ -1,0 +1,38 @@
+{
+  "id": "posokh-lecheniya-dmg",
+  "name": "Посох лечения",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 193,
+  "srcUrl": "posokh-lecheniya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+4"
+  },
+  "automationStatus": "partial",
+  "description": "Расходуй 1–4 заряда на «Лечение ран» соответствующего уровня, 2 на «Малое восстановление» или 5 на «Массовое лечение ран». Используй собственную базовую характеристику заклинаний."
+}

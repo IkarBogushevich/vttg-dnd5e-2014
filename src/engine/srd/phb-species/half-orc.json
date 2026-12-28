@@ -1,0 +1,54 @@
+{
+  "id": "half-orc",
+  "key": "half-orc",
+  "type": "species",
+  "name": "Полуорк",
+  "nameEn": "Half-Orc",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий",
+        "Оркский"
+      ]
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "strength": 2,
+        "constitution": 1
+      }
+    },
+    "skillProficiencies": [
+      "intimidation"
+    ],
+    "darkvision": 60
+  },
+  "features": [
+    {
+      "key": "endurance",
+      "name": "Непоколебимая стойкость",
+      "sourcePage": 41,
+      "description": "Если хиты опустились до нуля, но мгновенной смерти нет, можешь остаться с 1 хитом. Следующее применение доступно после продолжительного отдыха."
+    },
+    {
+      "key": "savage",
+      "name": "Свирепые атаки",
+      "sourcePage": 41,
+      "description": "При критическом попадании рукопашной атакой оружием брось одну дополнительную кость урона этого оружия."
+    }
+  ],
+  "sourcePage": 40,
+  "description": "Сила +2, Телосложение +1. Полуорк владеет Запугиванием и видит в темноте на 60 футов."
+}

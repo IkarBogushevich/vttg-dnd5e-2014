@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ryzhaya-sumka-fokusov-dmg",
+  "name": "Рыжая сумка фокусов",
+  "sourceKey": "dmg",
+  "sourcePage": 205,
+  "srcUrl": "ryzhaya-sumka-fokusov-dmg",
+  "quantity": 1,
+  "weight": 0.5,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием брось вынутый комочек на 20 футов. Бросок к8 по рыжему набору определяет дружественного зверя. Бонусным действием можно отдавать команды. Между рассветами доступно три броска.\n\n| к8 | Призванный зверь |\n|---|---|\n| 1 | Крыса |\n| 2 | Сова |\n| 3 | Мастиф |\n| 4 | Козёл |\n| 5 | Гигантский козёл |\n| 6 | Гигантский кабан |\n| 7 | Лев |\n| 8 | Бурый медведь |"
+}

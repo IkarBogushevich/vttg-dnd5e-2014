@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "pero-kvalya-derevo-dmg",
+  "name": "Перо Кваля — Дерево",
+  "sourceKey": "dmg",
+  "sourcePage": 188,
+  "srcUrl": "pero-kvalya-derevo-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Коснись земли на открытом месте. Вырастает обычное дерево высотой 60 футов со стволом диаметром 5 футов и кроной радиусом 20 футов. Перо расходуется."
+}

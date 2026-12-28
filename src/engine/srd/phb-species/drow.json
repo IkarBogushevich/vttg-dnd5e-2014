@@ -1,0 +1,48 @@
+{
+  "id": "drow",
+  "key": "drow",
+  "type": "species",
+  "name": "Тёмный эльф (дроу)",
+  "nameEn": "Drow",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "charisma": 1
+      }
+    },
+    "weaponProficiencies": [
+      "rapier",
+      "shortsword",
+      "hand-crossbow"
+    ],
+    "darkvision": 120
+  },
+  "features": [
+    {
+      "key": "sunlight",
+      "name": "Чувствительность к солнцу",
+      "sourcePage": 24,
+      "description": "Прямое солнце даёт помеху атакам и проверкам Восприятия со зрением, если освещены ты, твоя цель или рассматриваемая деталь."
+    },
+    {
+      "key": "drow-magic",
+      "name": "Магия дроу",
+      "sourcePage": 24,
+      "description": "Базовая характеристика — Харизма. Сразу доступен заговор «Пляшущие огоньки». С 3-го уровня раз за продолжительный отдых доступен «Огонь фей», с 5-го так же добавляется «Тьма»."
+    }
+  ],
+  "parentKey": "elf",
+  "sourcePage": 24,
+  "description": "Подраса эльфов. Харизма +1. В темноте видишь на 120 футов. Владеешь рапирой, коротким мечом и ручным арбалетом."
+}

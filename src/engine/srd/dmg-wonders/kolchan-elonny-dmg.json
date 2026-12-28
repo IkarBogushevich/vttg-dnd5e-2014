@@ -1,0 +1,23 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kolchan-elonny-dmg",
+  "name": "Колчан Элонны",
+  "sourceKey": "dmg",
+  "sourcePage": 172,
+  "srcUrl": "kolchan-elonny-dmg",
+  "quantity": 1,
+  "weight": 2,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "container": {
+    "weightless": true
+  },
+  "automationStatus": "manual",
+  "description": "Три внепространственных отделения вмещают до 60 стрел или сходных предметов, 18 метательных копий и 6 длинных предметов вроде луков. Достать вещь можно так же, как из обычного колчана."
+}

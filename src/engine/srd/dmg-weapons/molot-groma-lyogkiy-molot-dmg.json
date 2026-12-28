@@ -1,0 +1,43 @@
+{
+  "id": "molot-groma-lyogkiy-molot-dmg",
+  "name": "Молот грома — лёгкий молот",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "light-hammer",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 185,
+  "srcUrl": "molot-groma-lyogkiy-molot-dmg",
+  "isAttuned": false,
+  "magicAttunement": "optional",
+  "magicBonus": 1,
+  "uses": {
+    "max": 5,
+    "current": 5,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+1"
+  },
+  "automationStatus": "partial",
+  "description": "Молот +1 требует пояса силы великана и рукавиц силы огра для настройки. Настроенному владельцу даёт ещё +4 к Силе до 30. Натуральная 20 по великану грозит ему гибелью при провале Телосложения Сл 17. Заряд открывает громовой бросок на 20/60 футов с оглушением поблизости."
+}

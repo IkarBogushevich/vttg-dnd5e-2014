@@ -1,0 +1,28 @@
+{
+  "id": "warhammer-phb",
+  "name": "Боевой молот",
+  "nameEn": "Warhammer",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "15 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "warhammer",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.bludgeoning",
+      "versatileFormula": "1к10@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 или 1к10 при хвате двумя руками (дробящий). Свойства — универсальное."
+}

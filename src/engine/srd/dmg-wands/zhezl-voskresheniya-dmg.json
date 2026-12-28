@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-voskresheniya-dmg",
+  "name": "Жезл воскрешения",
+  "sourceKey": "dmg",
+  "sourcePage": 161,
+  "srcUrl": "zhezl-voskresheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 5,
+    "current": 5,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1"
+  },
+  "automationStatus": "partial",
+  "description": "За действие можно израсходовать 1 заряд на «Полное исцеление» или все 5 на «Воскрешение». При расходе последнего заряда брось к20. На 1 жезл исчезает."
+}

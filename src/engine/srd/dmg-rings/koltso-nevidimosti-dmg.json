@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-nevidimosti-dmg",
+  "name": "Кольцо невидимости",
+  "sourceKey": "dmg",
+  "sourcePage": 175,
+  "srcUrl": "koltso-nevidimosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием сделай себя и переносимые вещи невидимыми. Эффект пропадает при атаке, заклинании, снятии кольца или прекращении бонусным действием."
+}

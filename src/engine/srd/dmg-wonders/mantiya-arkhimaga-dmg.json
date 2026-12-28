@@ -1,0 +1,57 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mantiya-arkhimaga-dmg",
+  "name": "Мантия архимага",
+  "sourceKey": "dmg",
+  "sourcePage": 180,
+  "srcUrl": "mantiya-arkhimaga-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "mantiya-arkhimaga-dmg-fx1",
+      "name": "Мантия архимага",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "attack.spell",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "spellSaveDC",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "armorClass",
+          "value": "15 + @mod.dex",
+          "mode": "upgrade",
+          "priority": 5,
+          "condition": "self.armor === \"none\""
+        }
+      ],
+      "flags": [
+        "save.advantage.vsMagic",
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "С подходящим мировоззрением и без надетого доспеха базовый КД равен 15 + модификатор Ловкости. Получаешь преимущество на спасброски против магии. К атакам заклинаниями и их Сл прибавь 2."
+}

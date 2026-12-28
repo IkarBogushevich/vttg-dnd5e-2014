@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-khozhdeniya-po-vode-dmg",
+  "name": "Кольцо хождения по воде",
+  "sourceKey": "dmg",
+  "sourcePage": 177,
+  "srcUrl": "koltso-khozhdeniya-po-vode-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Позволяет ходить по поверхности жидкости как по обычной твёрдой опоре."
+}

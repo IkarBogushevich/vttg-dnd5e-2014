@@ -1,0 +1,37 @@
+{
+  "id": "kamennaya-kozha-phb",
+  "type": "spell",
+  "name": "Каменная кожа",
+  "level": 4,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "пыль бриллианта, стоящего 100 зм, расходуемая заклинанием",
+    "materialCost": 100,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "ranger",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Stoneskin",
+  "description": "Вы касаетесь одного согласного существа и до окончания заклинания оно получает сопротивление к дробящему, колющему и рубящему урону."
+}

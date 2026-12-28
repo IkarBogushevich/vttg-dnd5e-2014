@@ -1,0 +1,28 @@
+{
+  "id": "longsword-phb",
+  "name": "Длинный меч",
+  "nameEn": "Longsword",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "15 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 или 1к10 при хвате двумя руками (рубящий). Свойства — универсальное."
+}

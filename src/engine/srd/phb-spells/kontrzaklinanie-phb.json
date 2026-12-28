@@ -1,0 +1,33 @@
+{
+  "id": "kontrzaklinanie-phb",
+  "type": "spell",
+  "name": "Контрзаклинание",
+  "level": 3,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "reaction",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Counterspell",
+  "description": "Реакцией прервите видимый каст в 60 футах. Если круг вражеского заклинания превышает использованную ячейку, пройдите проверку базовой характеристики против Сл 10 плюс его круг.",
+  "reactionTrigger": "Видимое существо в 60 футах творит заклинание"
+}

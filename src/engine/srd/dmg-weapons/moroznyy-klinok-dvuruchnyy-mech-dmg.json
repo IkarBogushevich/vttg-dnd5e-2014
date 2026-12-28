@@ -1,0 +1,51 @@
+{
+  "id": "moroznyy-klinok-dvuruchnyy-mech-dmg",
+  "name": "Морозный клинок — двуручный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    },
+    {
+      "formula": "1к6@dmg.cold",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 185,
+  "srcUrl": "moroznyy-klinok-dvuruchnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "moroznyy-klinok-dvuruchnyy-mech-dmg-fx1",
+      "name": "Морозный клинок — двуручный меч",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "При попадании добавь 1к6 холода. Пока держишь меч, получаешь сопротивление огню. Клинок светится на морозе. Раз в час при обнажении можно погасить немагическое пламя в 30 футах."
+}

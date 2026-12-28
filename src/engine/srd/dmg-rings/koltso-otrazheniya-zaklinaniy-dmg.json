@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-otrazheniya-zaklinaniy-dmg",
+  "name": "Кольцо отражения заклинаний",
+  "sourceKey": "dmg",
+  "sourcePage": 175,
+  "srcUrl": "koltso-otrazheniya-zaklinaniy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Спасброски против заклинаний, нацеленных только на тебя, идут с преимуществом. Если на спасброске выпало 20 и уровень заклинания не выше 7-го, вместо тебя целью становится заклинатель."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dar-vladeniya-navykami-dmg",
+  "name": "Дар владения навыками",
+  "sourceKey": "dmg",
+  "sourcePage": 231,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Добавь владение всеми навыками. Уже имеющееся владение навыком само по себе не становится экспертизой."
+}

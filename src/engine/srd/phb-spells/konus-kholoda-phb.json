@@ -1,0 +1,34 @@
+{
+  "id": "konus-kholoda-phb",
+  "type": "spell",
+  "name": "Конус холода",
+  "level": 5,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "небольшой кристаллический или стеклянный конус"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (60-футовый конус)",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Cone of Cold",
+  "description": "Вы испускаете поток холодного воздуха. Каждое существо в конусе 60 футов, исходящем от вас, должно совершить спасбросок Телосложения, получая 8к8 урона холодом при провале спасброска или половину этого урона при успешном спасброске. Существо, убитое этим заклинанием, становится замороженной статуей до тех пор, пока не растает.",
+  "higherLevelDescription": "Урон увеличивается на 1к8 за каждый уровень ячейки выше 5"
+}

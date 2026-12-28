@@ -1,0 +1,61 @@
+{
+  "id": "human",
+  "key": "human",
+  "type": "species",
+  "name": "Человек",
+  "nameEn": "Human",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий"
+      ],
+      "choices": {
+        "count": 1,
+        "from": [
+          "Общий",
+          "Дварфийский",
+          "Эльфийский",
+          "Гномский",
+          "Полуросликовский",
+          "Оркский",
+          "Гигантский",
+          "Гоблинский",
+          "Драконий",
+          "Небесный",
+          "Инфернальный",
+          "Абиссальный",
+          "Глубинная речь",
+          "Первоязык",
+          "Сильван",
+          "Подземный"
+        ]
+      }
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "strength": 1,
+        "dexterity": 1,
+        "constitution": 1,
+        "intelligence": 1,
+        "wisdom": 1,
+        "charisma": 1
+      }
+    }
+  },
+  "features": [],
+  "sourcePage": 29,
+  "description": "Прибавь по 1 ко всем шести характеристикам. Скорость 30 футов. К Общему языку добавь ещё один на выбор. Если за столом разрешён вариант с чертой, для него есть отдельная карточка."
+}

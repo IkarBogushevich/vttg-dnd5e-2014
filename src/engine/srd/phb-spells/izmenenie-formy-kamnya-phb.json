@@ -1,0 +1,34 @@
+{
+  "id": "izmenenie-formy-kamnya-phb",
+  "type": "spell",
+  "name": "Изменение формы камня",
+  "level": 4,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "глиняная заготовка нужной формы"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Stone Shape",
+  "description": "Вы касаетесь каменного объекта среднего размера или меньше, либо участка камня не более 5 футов в любом измерении и придаете ему любую форму по своему желанию. Например, вы можете придать большому камню форму оружия, статуи или ларца, либо создать небольшой проход через стену толщиной до 5 футов. Также можно изменить форму каменной двери или её рамы, чтобы запечатать дверь. Объект, который вы создаёте, может содержать до 2 петель и щеколду, но более сложные механические детали невозможны."
+}

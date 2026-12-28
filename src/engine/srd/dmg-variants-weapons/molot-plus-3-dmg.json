@@ -1,0 +1,32 @@
+{
+  "id": "molot-plus-3-dmg",
+  "name": "Молот +3",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 10.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "maul",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "molot-plus-3-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +3 и к броску атаки, и к урону. Урон 2к6 (дробящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-youn-pronitsatelnost-dmg",
+  "name": "Камень Йоун — Проницательность",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kamen-youn-pronitsatelnost-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "kamen-youn-pronitsatelnost-dmg-fx1",
+      "name": "Камень Йоун — Проницательность",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.wisdom",
+          "value": "max(0, min(2, 20 - @wis))",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Прибавь к Мудрости 2, но не выше 20. Действием пусти камень по орбите вокруг головы. Если его снять или захватить, свойство перестаёт действовать."
+}

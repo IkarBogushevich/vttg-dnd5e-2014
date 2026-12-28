@@ -1,0 +1,23 @@
+{
+  "id": "essentsiya-efira-dmg",
+  "srcUrl": "essentsiya-efira-dmg",
+  "name": "Эссенция эфира",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 300,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Вдыхание, Телосложение Сл 15. При неудаче цель отравлена и без сознания до 8 часов. Урон или действие другого существа, потраченное на пробуждение, выводит её из сна."
+}

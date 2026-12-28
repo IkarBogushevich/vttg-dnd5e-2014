@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-komandovaniya-vozdushnymi-elementalyami-dmg",
+  "name": "Кольцо командования воздушными элементалями",
+  "sourceKey": "dmg",
+  "sourcePage": 174,
+  "srcUrl": "koltso-komandovaniya-vozdushnymi-elementalyami-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 5,
+    "current": 5,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+1"
+  },
+  "automationStatus": "partial",
+  "description": "Помогает атаковать воздушных элементалей и подчинять их, замедляет падение. После победы над таким элементалем при настройке даёт полёт с зависанием, сопротивление электричеству, Ауран и дополнительные заклинания."
+}

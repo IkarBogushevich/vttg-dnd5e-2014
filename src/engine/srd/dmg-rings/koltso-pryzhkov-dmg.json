@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-pryzhkov-dmg",
+  "name": "Кольцо прыжков",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-pryzhkov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Бонусным действием наложи на себя «Прыжок» без расхода ячейки. Дистанция прыжка утраивается, доступное движение по-прежнему ограничивает путь."
+}

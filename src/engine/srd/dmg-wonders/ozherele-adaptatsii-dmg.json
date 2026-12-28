@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ozherele-adaptatsii-dmg",
+  "name": "Ожерелье адаптации",
+  "sourceKey": "dmg",
+  "sourcePage": 186,
+  "srcUrl": "ozherele-adaptatsii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Позволяет дышать в любой среде и даёт преимущество на спасброски против вредных газов и паров."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "statuetka-chudesnoy-sily-mramornyy-slon-dmg",
+  "name": "Статуэтка чудесной силы — Мраморный слон",
+  "sourceKey": "dmg",
+  "sourcePage": 202,
+  "srcUrl": "statuetka-chudesnoy-sily-mramornyy-slon-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Становится слоном на 24 часа. Повторная активация возможна через 7 дней. Для активации действием произнеси команду и брось фигурку в свободное место в 60 футах. Когда хиты существа опускаются до 0, оно снова становится фигуркой."
+}

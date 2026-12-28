@@ -1,0 +1,37 @@
+{
+  "id": "dvarfskiy-metatel-dmg",
+  "name": "Дварфский метатель",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "warhammer",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.bludgeoning",
+      "versatileFormula": "1к10@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 158,
+  "srcUrl": "dvarfskiy-metatel-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "automationStatus": "partial",
+  "description": "Боевой молот +3. При броске на 20/60 футов возвращается в руку. Попадание броском даёт дополнительно 1к8 дробящего урона, а против великана вместо этого 2к8."
+}

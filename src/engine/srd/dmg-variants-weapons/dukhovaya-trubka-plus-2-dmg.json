@@ -1,0 +1,37 @@
+{
+  "id": "dukhovaya-trubka-plus-2-dmg",
+  "name": "Духовая трубка +2",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 1.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "blowgun",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 25,
+    "long": 100
+  },
+  "ammunitionType": "blowgun-needles",
+  "sourcePage": 186,
+  "srcUrl": "dukhovaya-trubka-plus-2-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +2 и к броску атаки, и к урону. Урон 1 (колющий). Обычная дистанция 25 футов, с помехой — до 100 футов. Свойства — боеприпас, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

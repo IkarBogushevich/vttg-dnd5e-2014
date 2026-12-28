@@ -1,0 +1,30 @@
+{
+  "id": "oputyvayushchiy-udar-phb",
+  "type": "spell",
+  "name": "Опутывающий удар",
+  "level": 1,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "После попадания оружием лозы могут опутать цель. Для сопротивления используется Сила. Опутанное существо получает колющий урон."
+}

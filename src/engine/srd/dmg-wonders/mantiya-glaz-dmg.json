@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mantiya-glaz-dmg",
+  "name": "Мантия глаз",
+  "sourceKey": "dmg",
+  "sourcePage": 180,
+  "srcUrl": "mantiya-glaz-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "mantiya-glaz-dmg-fx1",
+      "name": "Мантия глаз",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "sense.darkvision",
+          "value": "120",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Обзор во все стороны, преимущество на зрительное Восприятие, тёмное зрение 120 футов, видимость невидимых и Эфирного плана в этом радиусе. Яркая магическая вспышка на самой мантии может временно ослепить."
+}

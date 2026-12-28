@@ -1,0 +1,31 @@
+{
+  "id": "lunnyy-luch-phb",
+  "type": "spell",
+  "name": "Лунный луч",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "семена лунносемянника и переливчатый полевой шпат"
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Moonbeam",
+  "description": "Цилиндр радиусом 5 и высотой 40 футов. Когда существо впервые за ход входит либо начинает там ход, оно проверяет Телосложение против 2к10 излучения с половиной при успехе. Перевёртыш получает помеху и при неудаче возвращает исходный вид. Действием перемести луч до 60 футов. Добавляй 1к10 за уровень ячейки выше 2-го."
+}

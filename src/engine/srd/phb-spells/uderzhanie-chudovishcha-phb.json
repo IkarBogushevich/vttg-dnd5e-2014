@@ -1,0 +1,35 @@
+{
+  "id": "uderzhanie-chudovishcha-phb",
+  "type": "spell",
+  "name": "Удержание чудовища",
+  "level": 5,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "небольшой прямой фрагмент железа"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Hold Monster",
+  "description": "Выберите существо, которое вы видите в пределах дистанции. Цель должна совершить спасбросок Мудрости или получить состояние парализованный на длительность заклинания. В конце каждого своего хода цель повторяет спасбросок, при успехе заклинание прекращается.",
+  "higherLevelDescription": "Вы можете выбрать 1 дополнительное существо за каждый уровень ячейки выше 5."
+}

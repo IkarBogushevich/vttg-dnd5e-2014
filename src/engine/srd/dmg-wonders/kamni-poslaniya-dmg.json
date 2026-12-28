@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamni-poslaniya-dmg",
+  "name": "Камни послания",
+  "sourceKey": "dmg",
+  "sourcePage": 168,
+  "srcUrl": "kamni-poslaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием передай короткое сообщение владельцу второго камня по правилам «Послания». Он может тут же ответить. Обе половины снова готовы к разговору на следующем рассвете."
+}

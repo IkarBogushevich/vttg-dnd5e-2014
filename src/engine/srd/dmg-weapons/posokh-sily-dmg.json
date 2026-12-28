@@ -1,0 +1,72 @@
+{
+  "id": "posokh-sily-dmg",
+  "name": "Посох силы",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 195,
+  "srcUrl": "posokh-sily-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 2,
+  "uses": {
+    "max": 20,
+    "current": 20,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "2к8+4"
+  },
+  "activeEffects": [
+    {
+      "id": "posokh-sily-dmg-fx1",
+      "name": "Посох силы",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.all",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.spell",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Посох +2. Пока держишь его, получаешь ещё +2 к КД, спасброскам и атакам заклинаниями. За заряд при попадании добавь 1к6 силового урона. У посоха также есть заклинания и опасный выброс оставшейся энергии при намеренном переломе."
+}

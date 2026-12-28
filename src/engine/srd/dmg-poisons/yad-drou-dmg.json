@@ -1,0 +1,23 @@
+{
+  "id": "yad-drou-dmg",
+  "srcUrl": "yad-drou-dmg",
+  "name": "Яд дроу",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 200,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Ранение, Телосложение Сл 13. Провал отравляет на час. При провале на 5 и более цель также засыпает. Урон или действие другого существа для пробуждения прекращает сон."
+}

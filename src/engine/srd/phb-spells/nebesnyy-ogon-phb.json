@@ -1,0 +1,32 @@
+{
+  "id": "nebesnyy-ogon-phb",
+  "type": "spell",
+  "name": "Небесный огонь",
+  "level": 5,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного серы"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Flame Strike",
+  "description": "Вертикальный столб ослепительного огня с ревом нисходит сверху. Каждое существо в цилиндре с центром в пределах дистанции с 10-футовым радиусом и 40-футовой высотой совершает спасбросок Ловкости. При провале спасброска существо получает 5к6 урона огнём и 5к6 урона излучением или половину этого урона при успешном спасброске.",
+  "higherLevelDescription": "Урон огнём и урон излучением увеличиваются на 1к6 за каждую ячейку выше 5."
+}

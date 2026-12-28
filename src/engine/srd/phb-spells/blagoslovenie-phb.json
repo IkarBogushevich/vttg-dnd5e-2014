@@ -1,0 +1,105 @@
+{
+  "id": "blagoslovenie-phb",
+  "type": "spell",
+  "name": "Благословение",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "капля святой воды"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "activeEffects": [
+    {
+      "id": "blagoslovenie",
+      "name": "Благословение",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "attack.melee",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.ranged",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.spell",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.strength",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.dexterity",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.constitution",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.intelligence",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.wisdom",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.charisma",
+          "value": "1к4",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "sourcePage": 212,
+  "nameEn": "Bless",
+  "description": "Вы благословляете до 3 существ в пределах дистанции. Каждый раз, когда цель совершает бросок атаки или спасбросок до окончания длительности заклинания, она может добавить 1к4 к броску атаки или спасброску.",
+  "higherLevelDescription": "Вы можете сделать целью 1 дополнительное существо за каждый уровень ячейки выше 1."
+}

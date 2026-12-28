@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "elfiyskiy-plashch-dmg",
+  "name": "Эльфийский плащ",
+  "sourceKey": "dmg",
+  "sourcePage": 214,
+  "srcUrl": "elfiyskiy-plashch-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Поднятый капюшон даёт преимущество на Скрытность и помеху тем, кто пытается заметить тебя зрением. Поднять или опустить капюшон можно действием."
+}

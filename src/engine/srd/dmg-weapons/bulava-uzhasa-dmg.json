@@ -1,0 +1,35 @@
+{
+  "id": "bulava-uzhasa-dmg",
+  "name": "Булава ужаса",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "mace",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 152,
+  "srcUrl": "bulava-uzhasa-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Действием потрать один из трёх зарядов. Выбранные существа в 30 футах совершают спасбросок Мудрости Сл 15. Провал вынуждает в испуге отдаляться до минуты. В конце своего хода цель повторяет спасбросок."
+}

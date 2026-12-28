@@ -1,0 +1,756 @@
+{
+  "id": "wizard",
+  "key": "wizard",
+  "type": "class",
+  "name": "Волшебник",
+  "nameEn": "Wizard",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 6,
+  "primaryAbilities": [
+    "intelligence"
+  ],
+  "armorProficiencies": [],
+  "weaponProficiencies": [
+    "dagger",
+    "dart",
+    "sling",
+    "quarterstaff",
+    "light-crossbow"
+  ],
+  "toolProficiencies": [],
+  "savingThrowProficiencies": [
+    "intelligence",
+    "wisdom"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "from": [
+      "arcana",
+      "history",
+      "insight",
+      "investigation",
+      "medicine",
+      "religion"
+    ]
+  },
+  "spellcasting": {
+    "type": "full",
+    "ability": "intelligence",
+    "startLevel": 1
+  },
+  "subclassLevel": 2,
+  "subclassLabel": "Магическая традиция",
+  "subclasses": [
+    {
+      "key": "abjuration",
+      "name": "Школа ограждения",
+      "nameEn": "Abjuration",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "abjuration-2-0",
+          "name": "Мастер ограждения",
+          "level": 2,
+          "subclassKey": "abjuration",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "abjuration-2-1",
+          "name": "Магическая защита",
+          "level": 2,
+          "subclassKey": "abjuration",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "При заклинании Ограждения от 1-го уровня можно создать барьер с 2 × уровень волшебника + Интеллект хитов. Новое Ограждение восстанавливает 2 хита за уровень ячейки."
+        },
+        {
+          "key": "abjuration-6-0",
+          "name": "Проецируемая защита",
+          "level": 6,
+          "subclassKey": "abjuration",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "Реакцией дай барьеру поглотить урон видимого существа в 30 футах. Остаток получает само существо."
+        },
+        {
+          "key": "abjuration-10-0",
+          "name": "Улучшенное ограждение",
+          "level": 10,
+          "subclassKey": "abjuration",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "Добавляй мастерство к проверкам характеристики при заклинаниях Ограждения, включая прерывание и рассеивание."
+        },
+        {
+          "key": "abjuration-14-0",
+          "name": "Сопротивление заклинаниям",
+          "level": 14,
+          "subclassKey": "abjuration",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "Преимущество на спасброски от заклинаний и сопротивление их урону."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 117,
+      "description": "Умения по уровням — Мастер ограждения, Магическая защита, Проецируемая защита, Улучшенное ограждение, Сопротивление заклинаниям."
+    },
+    {
+      "key": "conjuration",
+      "name": "Школа вызова",
+      "nameEn": "Conjuration",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "conjuration-2-0",
+          "name": "Мастер вызова",
+          "level": 2,
+          "subclassKey": "conjuration",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "conjuration-2-1",
+          "name": "Малый вызов",
+          "level": 2,
+          "subclassKey": "conjuration",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Действием создай виденный неживой предмет до 3 футов и 10 фунтов в руке или в 10 футах. Он светится и исчезает через час или раньше при повреждении."
+        },
+        {
+          "key": "conjuration-6-0",
+          "name": "Безопасная транспортировка",
+          "level": 6,
+          "subclassKey": "conjuration",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Действием переместись на 30 футов или обменяйся местами с согласным существом подходящего размера. Восстанавливается после долгого отдыха или заклинания Вызова от 1-го уровня."
+        },
+        {
+          "key": "conjuration-10-0",
+          "name": "Сосредоточенный вызов",
+          "level": 10,
+          "subclassKey": "conjuration",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Урон не прерывает твою концентрацию на заклинаниях Вызова."
+        },
+        {
+          "key": "conjuration-14-0",
+          "name": "Устойчивые призывы",
+          "level": 14,
+          "subclassKey": "conjuration",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Созданные или призванные заклинанием Вызова существа получают 30 временных хитов."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 116,
+      "description": "Умения по уровням — Мастер вызова, Малый вызов, Безопасная транспортировка, Сосредоточенный вызов, Устойчивые призывы."
+    },
+    {
+      "key": "divination",
+      "name": "Школа прорицания",
+      "nameEn": "Divination",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "divination-2-0",
+          "name": "Мастер прорицания",
+          "level": 2,
+          "subclassKey": "divination",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "divination-2-1",
+          "name": "Знамение",
+          "level": 2,
+          "subclassKey": "divination",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "После продолжительного отдыха запиши два результата к20. Одним из них раз за ход можно заранее заменить атаку, спасбросок или проверку видимого существа либо свою."
+        },
+        {
+          "key": "divination-6-0",
+          "name": "Опытный прорицатель",
+          "level": 6,
+          "subclassKey": "divination",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "После Прорицания от 2-го уровня верни потраченную ячейку меньшего уровня вплоть до 5-го."
+        },
+        {
+          "key": "divination-10-0",
+          "name": "Третий глаз",
+          "level": 10,
+          "subclassKey": "divination",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "Действием выбери тёмное зрение, возможность видеть эфир, читать любой язык или видеть невидимое вблизи до отдыха."
+        },
+        {
+          "key": "divination-14-0",
+          "name": "Великое знамение",
+          "level": 14,
+          "subclassKey": "divination",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "Бросай три к20 для Знамения вместо двух."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 119,
+      "description": "Умения по уровням — Мастер прорицания, Знамение, Опытный прорицатель, Третий глаз, Великое знамение."
+    },
+    {
+      "key": "enchantment",
+      "name": "Школа очарования",
+      "nameEn": "Enchantment",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "enchantment-2-0",
+          "name": "Мастер очарования",
+          "level": 2,
+          "subclassKey": "enchantment",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "enchantment-2-1",
+          "name": "Гипнотический взгляд",
+          "level": 2,
+          "subclassKey": "enchantment",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "Действием удерживай взгляд цели в 5 футах. Провал Мудрости очаровывает и лишает действий и скорости. Для продления нужно действие каждый ход."
+        },
+        {
+          "key": "enchantment-6-0",
+          "name": "Инстинктивное очарование",
+          "level": 6,
+          "subclassKey": "enchantment",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "Реакцией до определения попадания попытайся перенаправить атаку видимого существа в 30 футах на другую допустимую цель."
+        },
+        {
+          "key": "enchantment-10-0",
+          "name": "Раздвоенное очарование",
+          "level": 10,
+          "subclassKey": "enchantment",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "Заклинание Очарования от 1-го уровня, обычно нацеленное лишь на одно существо, может затронуть второе."
+        },
+        {
+          "key": "enchantment-14-0",
+          "name": "Изменение памяти",
+          "level": 14,
+          "subclassKey": "enchantment",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "Скрывай сам факт очарования. Перед его окончанием можно попытаться удалить часть воспоминаний цели о прошедшем времени."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 118,
+      "description": "Умения по уровням — Мастер очарования, Гипнотический взгляд, Инстинктивное очарование, Раздвоенное очарование, Изменение памяти."
+    },
+    {
+      "key": "evocation",
+      "name": "Школа воплощения",
+      "nameEn": "Evocation",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "evocation-2-0",
+          "name": "Мастер воплощения",
+          "level": 2,
+          "subclassKey": "evocation",
+          "sourcePage": 115,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "evocation-2-1",
+          "name": "Создание заклинаний",
+          "level": 2,
+          "subclassKey": "evocation",
+          "sourcePage": 115,
+          "automationStatus": "manual",
+          "description": "При Воплощении выбери до 1 + уровень заклинания видимых существ в области. У них автоматический успех на спасброске и нулевой урон вместо половины."
+        },
+        {
+          "key": "evocation-6-0",
+          "name": "Могущественный заговор",
+          "level": 6,
+          "subclassKey": "evocation",
+          "sourcePage": 115,
+          "automationStatus": "manual",
+          "description": "При успешном спасброске против твоего наносящего урон заговора цель получает половину урона без дополнительных эффектов."
+        },
+        {
+          "key": "evocation-10-0",
+          "name": "Усиленное воплощение",
+          "level": 10,
+          "subclassKey": "evocation",
+          "sourcePage": 115,
+          "automationStatus": "manual",
+          "description": "Добавь модификатор Интеллекта к одному броску урона заклинания волшебника школы Воплощения."
+        },
+        {
+          "key": "evocation-14-0",
+          "name": "Перегрузка",
+          "level": 14,
+          "subclassKey": "evocation",
+          "sourcePage": 115,
+          "automationStatus": "manual",
+          "description": "Выбери максимум урона заклинания волшебника 1–5-го уровня. Повтор до продолжительного отдыха наносит растущий некротический урон самому заклинателю."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 115,
+      "description": "Умения по уровням — Мастер воплощения, Создание заклинаний, Могущественный заговор, Усиленное воплощение, Перегрузка."
+    },
+    {
+      "key": "illusion",
+      "name": "Школа иллюзии",
+      "nameEn": "Illusion",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "illusion-2-0",
+          "name": "Мастер иллюзии",
+          "level": 2,
+          "subclassKey": "illusion",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "illusion-2-1",
+          "name": "Улучшенная малая иллюзия",
+          "level": 2,
+          "subclassKey": "illusion",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Изучи «Малую иллюзию» или другой заговор, если она уже известна. Одна иллюзия теперь сочетает звук и изображение."
+        },
+        {
+          "key": "illusion-6-0",
+          "name": "Податливые иллюзии",
+          "level": 6,
+          "subclassKey": "illusion",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Действием меняй видимое проявление своей иллюзии длительностью от минуты в пределах возможностей заклинания."
+        },
+        {
+          "key": "illusion-10-0",
+          "name": "Иллюзорное «я»",
+          "level": 10,
+          "subclassKey": "illusion",
+          "sourcePage": 116,
+          "automationStatus": "manual",
+          "description": "Раз за отдых реакцией подставь иллюзорную копию под атаку по тебе. Нападающий промахивается."
+        },
+        {
+          "key": "illusion-14-0",
+          "name": "Иллюзорная реальность",
+          "level": 14,
+          "subclassKey": "illusion",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "При Иллюзии от 1-го уровня бонусным действием сделай один немагический неодушевлённый элемент реальным на минуту. Он не может непосредственно ранить."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 116,
+      "description": "Умения по уровням — Мастер иллюзии, Улучшенная малая иллюзия, Податливые иллюзии, Иллюзорное «я», Иллюзорная реальность."
+    },
+    {
+      "key": "necromancy",
+      "name": "Школа некромантии",
+      "nameEn": "Necromancy",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "necromancy-2-0",
+          "name": "Мастер некромантии",
+          "level": 2,
+          "subclassKey": "necromancy",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "necromancy-2-1",
+          "name": "Мрачная жатва",
+          "level": 2,
+          "subclassKey": "necromancy",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "Раз за ход при убийстве заклинанием от 1-го уровня лечись на удвоенный уровень заклинания, при Некромантии на утроенный. Конструкты и нежить исключены."
+        },
+        {
+          "key": "necromancy-6-0",
+          "name": "Раб нежити",
+          "level": 6,
+          "subclassKey": "necromancy",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "Получи «Восставший труп». Дополнительный труп при создании нежити, прибавка уровня волшебника к её максимуму хитов и мастерства к урону оружием."
+        },
+        {
+          "key": "necromancy-10-0",
+          "name": "Привычный к нежити",
+          "level": 10,
+          "subclassKey": "necromancy",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "Сопротивление некротическому урону. Твой максимум хитов нельзя уменьшить."
+        },
+        {
+          "key": "necromancy-14-0",
+          "name": "Командование нежитью",
+          "level": 14,
+          "subclassKey": "necromancy",
+          "sourcePage": 117,
+          "automationStatus": "manual",
+          "description": "Действием подчини видимую нежить в 60 футах при провале Харизмы. Разумная нежить лучше сопротивляется и может повторять спасброски."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 117,
+      "description": "Умения по уровням — Мастер некромантии, Мрачная жатва, Раб нежити, Привычный к нежити, Командование нежитью."
+    },
+    {
+      "key": "transmutation",
+      "name": "Школа преобразования",
+      "nameEn": "Transmutation",
+      "unlockLevel": 2,
+      "features": [
+        {
+          "key": "transmutation-2-0",
+          "name": "Мастер преобразования",
+          "level": 2,
+          "subclassKey": "transmutation",
+          "sourcePage": 118,
+          "automationStatus": "manual",
+          "description": "На переписывание заклинаний своей школы в книгу трать вдвое меньше времени и золота."
+        },
+        {
+          "key": "transmutation-2-1",
+          "name": "Малое преобразование",
+          "level": 2,
+          "subclassKey": "transmutation",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "Временно превращай древесину, камень, железо, медь или серебро друг в друга. За 10 минут обработай до кубического фута. Требуется концентрация."
+        },
+        {
+          "key": "transmutation-6-0",
+          "name": "Камень преобразователя",
+          "level": 6,
+          "subclassKey": "transmutation",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "За 8 часов создай камень с одним эффектом для носителя — тёмным зрением, ускорением, владением спасбросками Телосложения либо сопротивлением стихии."
+        },
+        {
+          "key": "transmutation-10-0",
+          "name": "Перевёртыш",
+          "level": 10,
+          "subclassKey": "transmutation",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "Получи «Превращение». Раз за отдых без ячейки можно превратить себя в зверя с ПО не выше 1."
+        },
+        {
+          "key": "transmutation-14-0",
+          "name": "Мастер преобразования",
+          "level": 14,
+          "subclassKey": "transmutation",
+          "sourcePage": 119,
+          "automationStatus": "manual",
+          "description": "Разрушь камень, чтобы выполнить великое превращение предмета, исцелить существо, вернуть умершего к жизни или омолодить внешность."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 118,
+      "description": "Умения по уровням — Мастер преобразования, Малое преобразование, Камень преобразователя, Перевёртыш, Мастер преобразования."
+    }
+  ],
+  "features": [
+    {
+      "key": "wizard-1-0",
+      "name": "Использование заклинаний",
+      "level": 1,
+      "sourcePage": 113,
+      "automationStatus": "manual",
+      "description": "Как изучающий тайную магию, вы обладаете книгой заклинаний с формулами, отражающими ваши изыскания.\n\n**Книга заклинаний.** В начале в ней шесть заклинаний 1 круга. При получении уровня волшебника вы добавляете в книгу два новых заклинания любого доступного вам круга. Вы также можете переписывать в книгу найденные заклинания, тратя 2 часа и 50 зм за круг.\n\n**Подготовка заклинаний.** Вы готовите список заклинаний из книги, выбирая количество, равное модификатору Интеллекта + ваш уровень волшебника (минимум одно). Список меняется по завершении продолжительного отдыха.\n\nБазовая характеристика — Интеллект. Сл спасброска = 8 + бонус мастерства + модификатор Интеллекта; бонус атаки заклинанием = бонус мастерства + модификатор Интеллекта.\n\n**Ритуалы.** Вы можете сотворить ритуалом заклинание волшебника с меткой «ритуал», если оно есть в книге, даже если оно не подготовлено."
+    },
+    {
+      "key": "wizard-1-1",
+      "name": "Магическое восстановление",
+      "level": 1,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Раз в день в конце короткого отдыха верни ячейки суммарно до половины уровня волшебника с округлением вверх. Ни одна из них не может быть выше 5-го уровня."
+    },
+    {
+      "key": "wizard-18-0",
+      "name": "Мастерство заклинателя",
+      "level": 18,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Выбери в книге по заклинанию 1-го и 2-го уровня. Пока они подготовлены, на базовом уровне можешь применять их без ячеек. За 8 часов изучения можно заменить выбор."
+    },
+    {
+      "key": "wizard-20-0",
+      "name": "Фирменные заклинания",
+      "level": 20,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "На 20 уровне вы обретаете власть над двумя мощными заклинаниями. Выберите два заклинания 3 круга из своей книги — они всегда подготовлены и не учитываются в количестве подготовленных.\n\nВы можете сотворить каждое из них один раз на 3 круге, не тратя ячейку, и восстанавливаете эту возможность после короткого или продолжительного отдыха."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 115,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "wizard-1-0",
+        "wizard-1-1"
+      ],
+      "newCantrips": 3,
+      "newSpells": 6,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 3
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ],
+      "newCantrips": 1,
+      "newSpells": 2,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-8"
+      ],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 4
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 1,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": [],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "wizard-18-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "wizard-20-0"
+      ],
+      "newCantrips": 0,
+      "newSpells": 2,
+      "cantripsKnown": 5
+    }
+  ],
+  "counters": [],
+  "preparationRule": "level-plus-ability",
+  "sourcePage": 112,
+  "description": "Кость хитов — к6. Выбор подкласса на уровне 2. Варианты — Школа ограждения, Школа вызова, Школа прорицания, Школа очарования, Школа воплощения, Школа иллюзии, Школа некромантии, Школа преобразования."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dar-vysshey-magii-dmg",
+  "name": "Дар высшей магии",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Если у тебя уже есть ячейка 9-го уровня, добавь ещё одну ячейку того же уровня."
+}

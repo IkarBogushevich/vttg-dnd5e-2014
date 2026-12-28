@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "amulet-planov-dmg",
+  "name": "Амулет планов",
+  "sourceKey": "dmg",
+  "sourcePage": 150,
+  "srcUrl": "amulet-planov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием назови знакомое место на другом плане и сделай проверку Интеллекта Сл 15. Успех переносит группу по правилам «Ухода в иной мир». При провале Мастер бросает к100 для случайного места прибытия и переносит также существ и подходящие предметы в 15 футах."
+}

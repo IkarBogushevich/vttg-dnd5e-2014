@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "eliksir-zdorovya-dmg",
+  "name": "Эликсир здоровья",
+  "sourceKey": "dmg",
+  "sourcePage": 213,
+  "srcUrl": "eliksir-zdorovya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "После приёма прекращаются болезни и состояния ослепления, глухоты, паралича и отравления."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "istinnoe-voskreshenie-phb",
+  "type": "spell",
+  "name": "Истинное воскрешение",
+  "level": 9,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "hour",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "святая вода и алмазы от 25 000 зм",
+    "materialCost": 25000,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "True Resurrection",
+  "description": "Вы касаетесь мёртвого существа, которое умерло не более 200 лет назад и не скончалось от старости. \nСущество возвращается к жизни с полным количеством хитов. Это заклинание также нейтрализует любые яды, лечит все магические болезни и снимает все проклятия, наложенные на существо в момент смерти. Заклинание закрывает все смертельные раны, восстанавливает любые утраченные части тела и повреждённые органы. Если существо было нежитью, то оно возвращается в свою не-нежить форму. \nЗаклинание может создать новое тело, если оригинальное больше не существует. В этом случае вы должны произнести имя существа. Существо появляется в свободном месте на расстоянии до 10 футов от вас."
+}

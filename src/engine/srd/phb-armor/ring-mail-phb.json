@@ -1,0 +1,21 @@
+{
+  "id": "ring-mail-phb",
+  "name": "Колечный доспех",
+  "nameEn": "Ring Mail",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 40,
+  "cost": "30 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "ring-mail",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "sourcePage": 145,
+  "description": "КД 14 без поправки за Ловкость. Надеть можно за 10 минут, снять за 5 минут. Проверки Скрытности в этом доспехе идут с помехой."
+}

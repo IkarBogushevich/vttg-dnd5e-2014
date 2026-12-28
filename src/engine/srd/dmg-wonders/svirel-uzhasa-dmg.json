@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "svirel-uzhasa-dmg",
+  "name": "Свирель ужаса",
+  "sourceKey": "dmg",
+  "sourcePage": 199,
+  "srcUrl": "svirel-uzhasa-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "При владении духовыми инструментами действием потрать 1 заряд. Слышащие игру в 30 футах проверяют Мудрость Сл 15. Неудача пугает на срок до минуты, в конце каждого хода можно повторить спасбросок."
+}

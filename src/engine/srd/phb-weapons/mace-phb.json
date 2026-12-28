@@ -1,0 +1,25 @@
+{
+  "id": "mace-phb",
+  "name": "Булава",
+  "nameEn": "Mace",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "mace",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к6 (дробящий)."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "zheleznaya-flyaga-dmg",
+  "name": "Железная фляга",
+  "sourceKey": "dmg",
+  "sourcePage": 161,
+  "srcUrl": "zheleznaya-flyaga-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием направь на видимое существо в 60 футах с другого плана. При провале Мудрости Сл 17 оно заперто внутри. Вместимость одна цель. Освобождённое по команде существо в течение часа подчиняется приказам."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "oruzhie-preduprezhdeniya-arbalet-tyazhyolyy-dmg",
+  "name": "Оружие предупреждения — арбалет тяжёлый",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 18.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "heavy-crossbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "loading",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 100,
+    "long": 400
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-arbalet-tyazhyolyy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-arbalet-tyazhyolyy-dmg-fx1",
+      "name": "Оружие предупреждения — арбалет тяжёлый",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к10 (колющий). Обычная дистанция 100 футов, с помехой — до 400 футов. Свойства — боеприпас, двуручное, перезарядка, тяжёлое. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак. Существо Маленького размера атакует с помехой."
+}

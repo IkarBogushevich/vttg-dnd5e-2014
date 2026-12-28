@@ -1,0 +1,23 @@
+{
+  "id": "sliz-polzayushchego-padalshchika-dmg",
+  "srcUrl": "sliz-polzayushchego-padalshchika-dmg",
+  "name": "Слизь ползающего падальщика",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 200,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Контакт, Телосложение Сл 13. При провале цель отравлена и парализована до 1 минуты. В конце каждого своего хода повторяй спасбросок, чтобы закончить действие раньше."
+}

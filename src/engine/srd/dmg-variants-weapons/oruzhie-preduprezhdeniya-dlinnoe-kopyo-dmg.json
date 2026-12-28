@@ -1,0 +1,49 @@
+{
+  "id": "oruzhie-preduprezhdeniya-dlinnoe-kopyo-dmg",
+  "name": "Оружие предупреждения — длинное копьё",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "lance",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "reach",
+    "special"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.piercing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-dlinnoe-kopyo-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-dlinnoe-kopyo-dmg-fx1",
+      "name": "Оружие предупреждения — длинное копьё",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. По цели в пределах 5 футов бей с помехой. Если ты не в седле, копьё нужно держать обеими руками. Урон 1к12 (колющий). Свойства — досягаемость, особое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов."
+}

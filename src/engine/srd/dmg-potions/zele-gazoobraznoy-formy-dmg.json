@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-gazoobraznoy-formy-dmg",
+  "name": "Зелье газообразной формы",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-gazoobraznoy-formy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "На час становишься облаком по правилам «Газообразной формы». Концентрация не нужна. Досрочно вернуться в обычное тело можно бонусным действием."
+}

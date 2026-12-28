@@ -1,0 +1,34 @@
+{
+  "id": "hand-crossbow-phb",
+  "name": "Арбалет ручной",
+  "nameEn": "Hand crossbow",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "75 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "hand-crossbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "light",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 149,
+  "description": "Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — боеприпас, лёгкое, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

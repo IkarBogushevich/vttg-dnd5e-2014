@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "instrument-bardov-arfa-anstrut-dmg",
+  "name": "Инструмент бардов — Арфа Анструт",
+  "sourceKey": "dmg",
+  "sourcePage": 166,
+  "srcUrl": "instrument-bardov-arfa-anstrut-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Играй действием, чтобы применить одно из заклинаний инструмента. Каждое возвращается отдельно на рассвете. Общие силы — полёт, невидимость, левитация и защита от зла и добра.\n\nДополнительно доступны власть над погодой, лечение ран (5-й уровень), терновая стена."
+}

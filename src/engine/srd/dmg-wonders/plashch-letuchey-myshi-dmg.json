@@ -1,0 +1,42 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "plashch-letuchey-myshi-dmg",
+  "name": "Плащ летучей мыши",
+  "sourceKey": "dmg",
+  "sourcePage": 189,
+  "srcUrl": "plashch-letuchey-myshi-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "activeEffects": [
+    {
+      "id": "plashch-letuchey-myshi-dmg-fx1",
+      "name": "Плащ летучей мыши",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "skill.stealth.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Скрытность с преимуществом. В темноте или тусклом свете держи края двумя руками для полёта со скоростью 40 футов. В таком освещении можно раз до рассвета превратиться в летучую мышь."
+}

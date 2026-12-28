@@ -1,0 +1,28 @@
+{
+  "id": "greataxe-phb",
+  "name": "Секира",
+  "nameEn": "Greataxe",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 7.0,
+  "cost": "30 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "greataxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.slashing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к12 (рубящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

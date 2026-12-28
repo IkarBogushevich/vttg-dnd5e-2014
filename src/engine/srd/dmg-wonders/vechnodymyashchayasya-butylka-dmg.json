@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "vechnodymyashchayasya-butylka-dmg",
+  "name": "Вечнодымящаяся бутылка",
+  "sourceKey": "dmg",
+  "sourcePage": 153,
+  "srcUrl": "vechnodymyashchayasya-butylka-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Открытая бутылка заполняет дымом радиус 60 футов. Каждую минуту радиус растёт ещё на 10 футов до 120. После закрытия дым без ветра рассеивается за 10 минут."
+}

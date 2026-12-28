@@ -1,0 +1,36 @@
+{
+  "id": "uluchshenie-kharakteristiki-phb",
+  "type": "spell",
+  "name": "Улучшение характеристики",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "мех или перо зверя"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Enhance Ability",
+  "description": "Вы касаетесь существа и выбираете Силу, Ловкость, Интеллект, Мудрость или Харизму. На время действия заклинания цель получает преимущество на проверки характеристик, использующие выбранную характеристику.",
+  "higherLevelDescription": "Вы можете выбрать 1 дополнительную цель за каждый уровень ячейки выше 2. Вы можете выбрать другую характеристику для каждой цели."
+}

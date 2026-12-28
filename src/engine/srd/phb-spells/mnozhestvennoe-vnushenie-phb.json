@@ -1,0 +1,34 @@
+{
+  "id": "mnozhestvennoe-vnushenie-phb",
+  "type": "spell",
+  "name": "Множественное внушение",
+  "level": 6,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": true,
+    "materialDescription": "змеиный язык и соты либо сладкое масло"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Mass Suggestion",
+  "description": "До 12 слышащих и понимающих тебя существ получают разумное предложение в одной или двух фразах. При провале Мудрости цель следует ему до исполнения или окончания эффекта. Урон от тебя или твоих спутников прекращает действие на пострадавшего. Иммунитет к очарованию защищает."
+}

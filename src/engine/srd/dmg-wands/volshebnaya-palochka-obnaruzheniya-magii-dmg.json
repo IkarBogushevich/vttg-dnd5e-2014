@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-obnaruzheniya-magii-dmg",
+  "name": "Волшебная палочка обнаружения магии",
+  "sourceKey": "dmg",
+  "sourcePage": 154,
+  "srcUrl": "volshebnaya-palochka-obnaruzheniya-magii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "За действие потрать заряд, чтобы наложить «Обнаружение магии». Сохраняй концентрацию, пока ищешь источники магии."
+}

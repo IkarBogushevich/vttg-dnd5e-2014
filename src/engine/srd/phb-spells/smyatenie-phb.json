@@ -1,0 +1,35 @@
+{
+  "id": "smyatenie-phb",
+  "type": "spell",
+  "name": "Смятение",
+  "level": 4,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "три ореховые скорлупки"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Confusion",
+  "description": "Каждое существо в 10-футовой сфере с центром в точке, выбранной вами в пределах дистанции, должно успешно совершить спасбросок Мудрости, иначе оно не сможет совершать бонусные действия или реакции и должно бросить 1к10 в начале каждого своего хода, чтобы определить своё поведение на этот ход, используя таблицу ниже.\nВ конце каждого своего хода поражённая цель повторяет спасбросок, оканчивая действие эффекта на себе при успехе.",
+  "higherLevelDescription": "Радиус сферы увеличивается на 5 футов за каждый уровень ячейки выше 4."
+}

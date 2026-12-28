@@ -1,0 +1,10 @@
+{
+  "id": "dmg-introduction",
+  "name": "Введение и игроки",
+  "icon": "tabler:book",
+  "dataKind": "glossary",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

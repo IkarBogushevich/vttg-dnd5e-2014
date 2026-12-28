@@ -1,0 +1,36 @@
+{
+  "id": "dar-buri-dmg",
+  "name": "Дар бури",
+  "sourceKey": "dmg",
+  "sourcePage": 231,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-buri-dmg-fx1",
+      "name": "Дар бури",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "immunity.thunder",
+        "immunity.lightning"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Иммунитет к электричеству и звуку. Без ячейки и компонентов можно наложить «Волну грома» как заклинание 1-го уровня со Сл 15."
+}

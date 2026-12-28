@@ -1,0 +1,30 @@
+{
+  "id": "ruki-khadara-phb",
+  "type": "spell",
+  "name": "Руки хадара",
+  "level": 1,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (10-футовый радиус)",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Щупальца бьют существ в радиусе 10 футов. Провал Силы означает 2к6 некротического урона и потерю реакций до следующего хода."
+}

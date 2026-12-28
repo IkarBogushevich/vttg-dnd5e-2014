@@ -1,0 +1,33 @@
+{
+  "id": "shortbow-phb",
+  "name": "Короткий лук",
+  "nameEn": "Shortbow",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "25 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "shortbow",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 80,
+    "long": 320
+  },
+  "ammunitionType": "arrows",
+  "sourcePage": 149,
+  "description": "Урон 1к6 (колющий). Обычная дистанция 80 футов, с помехой — до 320 футов. Свойства — боеприпас, двуручное."
+}

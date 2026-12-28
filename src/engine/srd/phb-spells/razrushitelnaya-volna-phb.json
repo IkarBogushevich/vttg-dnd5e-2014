@@ -1,0 +1,30 @@
+{
+  "id": "razrushitelnaya-volna-phb",
+  "type": "spell",
+  "name": "Разрушительная волна",
+  "level": 5,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (30-футовый радиус)",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Выбранные существа вокруг вас получают звуковой и дополнительный некротический урон либо урон излучением. Успех Телосложения уменьшает урон и позволяет устоять."
+}

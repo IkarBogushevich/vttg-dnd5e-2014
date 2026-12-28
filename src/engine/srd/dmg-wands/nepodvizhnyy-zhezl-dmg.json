@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "nepodvizhnyy-zhezl-dmg",
+  "name": "Неподвижный жезл",
+  "sourceKey": "dmg",
+  "sourcePage": 185,
+  "srcUrl": "nepodvizhnyy-zhezl-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием нажми кнопку, чтобы зафиксировать жезл в пространстве либо освободить его. Нагрузка свыше 8 000 фунтов отключает фиксацию. Сила Сл 30 позволяет действием сдвинуть закреплённый жезл на 10 футов."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dar-mezhprostranstvennogo-peremeshcheniya-dmg",
+  "name": "Дар межпространственного перемещения",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Действием можешь применить «Туманный шаг» без ячейки и компонентов. Нужен короткий или продолжительный отдых для следующего применения."
+}

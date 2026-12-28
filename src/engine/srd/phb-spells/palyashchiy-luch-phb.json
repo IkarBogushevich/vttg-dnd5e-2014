@@ -1,0 +1,32 @@
+{
+  "id": "palyashchiy-luch-phb",
+  "type": "spell",
+  "name": "Палящий луч",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Scorching Ray",
+  "description": "Вы метаете 3 огненных луча. Вы можете метнуть их в 1 цель в пределах дистанции или в несколько. Совершите дальнобойную атаку заклинанием для каждого луча. При попадании цель получает 2к6 урона огнём.",
+  "higherLevelDescription": "Вы создаёте 1 дополнительный луч за каждый уровень ячейки выше 2."
+}

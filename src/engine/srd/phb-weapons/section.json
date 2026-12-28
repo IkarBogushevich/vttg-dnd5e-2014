@@ -1,0 +1,18 @@
+{
+  "id": "phb-weapons",
+  "name": "Оружие",
+  "icon": "tabler:sword",
+  "dataKind": "weapon",
+  "view": {
+    "layout": "filtered",
+    "filters": [
+      {
+        "id": "source",
+        "label": "Источник",
+        "type": "enum",
+        "path": "sourceKey",
+        "style": "list"
+      }
+    ]
+  }
+}

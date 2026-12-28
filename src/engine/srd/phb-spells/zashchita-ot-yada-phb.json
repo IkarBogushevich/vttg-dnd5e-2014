@@ -1,0 +1,34 @@
+{
+  "id": "zashchita-ot-yada-phb",
+  "type": "spell",
+  "name": "Защита от яда",
+  "level": 2,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric",
+    "paladin",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Protection from Poison",
+  "description": "Вы касаетесь существа и снимаете с него состояние отравленный. На время действия заклинания цель получает преимущество на спасброски, чтобы избежать или прекратить состояние отравленный, а также получает сопротивление урону ядом."
+}

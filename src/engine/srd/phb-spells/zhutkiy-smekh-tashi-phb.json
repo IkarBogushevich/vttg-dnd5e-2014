@@ -1,0 +1,32 @@
+{
+  "id": "zhutkiy-smekh-tashi-phb",
+  "type": "spell",
+  "name": "Жуткий смех таши",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "маленькие пирожные и перо, которым нужно махать в воздухе"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Hideous Laughter",
+  "description": "При провале Мудрости существо с Интеллектом от 5 падает и не может действовать. Урон и конец хода дают новые спасброски."
+}

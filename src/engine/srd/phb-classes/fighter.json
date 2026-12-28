@@ -1,0 +1,935 @@
+{
+  "id": "fighter",
+  "key": "fighter",
+  "type": "class",
+  "name": "Воин",
+  "nameEn": "Fighter",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 10,
+  "primaryAbilities": [
+    "strength",
+    "dexterity"
+  ],
+  "armorProficiencies": [
+    "light",
+    "medium",
+    "heavy",
+    "shield"
+  ],
+  "weaponProficiencies": [
+    "simple",
+    "martial"
+  ],
+  "toolProficiencies": [],
+  "savingThrowProficiencies": [
+    "strength",
+    "constitution"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "from": [
+      "acrobatics",
+      "animalHandling",
+      "athletics",
+      "history",
+      "insight",
+      "intimidation",
+      "perception",
+      "survival"
+    ]
+  },
+  "spellcasting": null,
+  "subclassLevel": 3,
+  "subclassLabel": "Воинский архетип",
+  "subclasses": [
+    {
+      "key": "champion",
+      "name": "Чемпион",
+      "nameEn": "Champion",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "champion-3-0",
+          "name": "Улучшенные критические попадания",
+          "level": 3,
+          "subclassKey": "champion",
+          "sourcePage": 75,
+          "activeEffects": [
+            {
+              "id": "champion-crit-19",
+              "name": "Улучшенные критические попадания",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "critThreshold",
+                  "mode": "downgrade",
+                  "value": "19",
+                  "priority": 20
+                }
+              ],
+              "flags": []
+            }
+          ],
+          "automationStatus": "partial",
+          "description": "Критическое попадание оружием при 19 или 20 на к20."
+        },
+        {
+          "key": "champion-7-0",
+          "name": "Выдающийся атлет",
+          "level": 7,
+          "subclassKey": "champion",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "К проверкам Силы, Ловкости и Телосложения без владения добавь половину бонуса мастерства вверх. С разбега дальше прыгаешь в длину."
+        },
+        {
+          "key": "champion-10-0",
+          "name": "Дополнительный боевой стиль",
+          "level": 10,
+          "subclassKey": "champion",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "Выбери второй, отличный от первого, боевой стиль."
+        },
+        {
+          "key": "champion-15-0",
+          "name": "Превосходные критические попадания",
+          "level": 15,
+          "subclassKey": "champion",
+          "sourcePage": 75,
+          "activeEffects": [
+            {
+              "id": "champion-crit-18",
+              "name": "Превосходные критические попадания",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "critThreshold",
+                  "mode": "downgrade",
+                  "value": "18",
+                  "priority": 20
+                }
+              ],
+              "flags": []
+            }
+          ],
+          "automationStatus": "partial",
+          "description": "Критическое попадание оружием при 18–20 на к20."
+        },
+        {
+          "key": "champion-18-0",
+          "name": "Выживший",
+          "level": 18,
+          "subclassKey": "champion",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "Если в начале хода есть хотя бы 1 хит и не больше половины максимума, восстанови 5 + модификатор Телосложения."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 75,
+      "description": "Умения по уровням — Улучшенные критические попадания, Выдающийся атлет, Дополнительный боевой стиль, Превосходные критические попадания, Выживший."
+    },
+    {
+      "key": "battle-master",
+      "name": "Мастер боевых искусств",
+      "nameEn": "Battle Master",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "battle-master-3-0",
+          "name": "Боевое превосходство",
+          "level": 3,
+          "subclassKey": "battle-master",
+          "sourcePage": 72,
+          "automationStatus": "manual",
+          "description": "Изучи три приёма. Начальный запас — четыре к8 превосходства за отдых. Для Сл выбери Силу или Ловкость."
+        },
+        {
+          "key": "battle-master-3-1",
+          "name": "Ученик войны",
+          "level": 3,
+          "subclassKey": "battle-master",
+          "sourcePage": 73,
+          "automationStatus": "manual",
+          "description": "Получи владение одним набором ремесленных инструментов на выбор."
+        },
+        {
+          "key": "battle-master-7-0",
+          "name": "Познай своего врага",
+          "level": 7,
+          "subclassKey": "battle-master",
+          "sourcePage": 73,
+          "automationStatus": "manual",
+          "description": "За минуту вне боя сравни два доступных показателя наблюдаемого противника со своими."
+        },
+        {
+          "key": "battle-master-10-0",
+          "name": "Улучшенное боевое превосходство",
+          "level": 10,
+          "subclassKey": "battle-master",
+          "sourcePage": 73,
+          "automationStatus": "manual",
+          "description": "Кости превосходства становятся к10."
+        },
+        {
+          "key": "battle-master-15-0",
+          "name": "Неослабевающий",
+          "level": 15,
+          "subclassKey": "battle-master",
+          "sourcePage": 73,
+          "automationStatus": "manual",
+          "description": "Когда бросаешь инициативу без оставшихся костей превосходства, верни одну."
+        },
+        {
+          "key": "battle-master-18-0",
+          "name": "Улучшенное боевое превосходство",
+          "level": 18,
+          "subclassKey": "battle-master",
+          "sourcePage": 73,
+          "automationStatus": "manual",
+          "description": "Кости превосходства становятся к12."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 72,
+      "description": "Умения по уровням — Боевое превосходство, Ученик войны, Познай своего врага, Улучшенное боевое превосходство, Неослабевающий, Улучшенное боевое превосходство."
+    },
+    {
+      "key": "eldritch-knight",
+      "name": "Магический рыцарь",
+      "nameEn": "Eldritch Knight",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "eldritch-knight-3-0",
+          "name": "Использование заклинаний",
+          "level": 3,
+          "subclassKey": "eldritch-knight",
+          "sourcePage": 74,
+          "automationStatus": "manual",
+          "description": "Накладывай заклинания волшебника через Интеллект. Основные школы — Ограждение и Воплощение. Учти отдельную таблицу ячеек подкласса."
+        },
+        {
+          "key": "eldritch-knight-3-1",
+          "name": "Связь с оружием",
+          "level": 3,
+          "subclassKey": "eldritch-knight",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "После часового ритуала оружие нельзя выбить, пока ты дееспособен. Бонусным действием можно вернуть его в руку на том же плане. Предел две связи."
+        },
+        {
+          "key": "eldritch-knight-7-0",
+          "name": "Боевая магия",
+          "level": 7,
+          "subclassKey": "eldritch-knight",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "Применив заговор действием, бонусным действием атакуй оружием."
+        },
+        {
+          "key": "eldritch-knight-10-0",
+          "name": "Мистический удар",
+          "level": 10,
+          "subclassKey": "eldritch-knight",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "Попадание оружием мешает следующему спасброску цели от твоего заклинания до конца твоего следующего хода."
+        },
+        {
+          "key": "eldritch-knight-15-0",
+          "name": "Магическая атака",
+          "level": 15,
+          "subclassKey": "eldritch-knight",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "При Всплеске действий можно телепортироваться на 30 футов в видимое свободное место."
+        },
+        {
+          "key": "eldritch-knight-18-0",
+          "name": "Улучшенная боевая магия",
+          "level": 18,
+          "subclassKey": "eldritch-knight",
+          "sourcePage": 75,
+          "automationStatus": "manual",
+          "description": "Бонусная атака оружием теперь доступна после любого заклинания за действие."
+        }
+      ],
+      "sourceKey": "phb",
+      "spellcasting": {
+        "type": "third",
+        "ability": "intelligence",
+        "startLevel": 3
+      },
+      "levelTable": [
+        {
+          "level": 1,
+          "proficiencyBonus": 2,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 0,
+          "preparedSpells": 0
+        },
+        {
+          "level": 2,
+          "proficiencyBonus": 2,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 0,
+          "preparedSpells": 0
+        },
+        {
+          "level": 3,
+          "proficiencyBonus": 2,
+          "featureKeys": [
+            "eldritch-knight-3-0",
+            "eldritch-knight-3-1"
+          ],
+          "newSpells": 3,
+          "newCantrips": 2,
+          "cantripsKnown": 2,
+          "preparedSpells": 3
+        },
+        {
+          "level": 4,
+          "proficiencyBonus": 2,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 2,
+          "preparedSpells": 4
+        },
+        {
+          "level": 5,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 2,
+          "preparedSpells": 4
+        },
+        {
+          "level": 6,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 2,
+          "preparedSpells": 4
+        },
+        {
+          "level": 7,
+          "proficiencyBonus": 3,
+          "featureKeys": [
+            "eldritch-knight-7-0"
+          ],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 2,
+          "preparedSpells": 5
+        },
+        {
+          "level": 8,
+          "proficiencyBonus": 3,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 2,
+          "preparedSpells": 6
+        },
+        {
+          "level": 9,
+          "proficiencyBonus": 4,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 2,
+          "preparedSpells": 6
+        },
+        {
+          "level": 10,
+          "proficiencyBonus": 4,
+          "featureKeys": [
+            "eldritch-knight-10-0"
+          ],
+          "newSpells": 1,
+          "newCantrips": 1,
+          "cantripsKnown": 3,
+          "preparedSpells": 7
+        },
+        {
+          "level": 11,
+          "proficiencyBonus": 4,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 8
+        },
+        {
+          "level": 12,
+          "proficiencyBonus": 4,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 8
+        },
+        {
+          "level": 13,
+          "proficiencyBonus": 5,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 9
+        },
+        {
+          "level": 14,
+          "proficiencyBonus": 5,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 10
+        },
+        {
+          "level": 15,
+          "proficiencyBonus": 5,
+          "featureKeys": [
+            "eldritch-knight-15-0"
+          ],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 10
+        },
+        {
+          "level": 16,
+          "proficiencyBonus": 5,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 11
+        },
+        {
+          "level": 17,
+          "proficiencyBonus": 6,
+          "featureKeys": [],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 11
+        },
+        {
+          "level": 18,
+          "proficiencyBonus": 6,
+          "featureKeys": [
+            "eldritch-knight-18-0"
+          ],
+          "newSpells": 0,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 11
+        },
+        {
+          "level": 19,
+          "proficiencyBonus": 6,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 12
+        },
+        {
+          "level": 20,
+          "proficiencyBonus": 6,
+          "featureKeys": [],
+          "newSpells": 1,
+          "newCantrips": 0,
+          "cantripsKnown": 3,
+          "preparedSpells": 13
+        }
+      ],
+      "sourcePage": 74,
+      "description": "Умения по уровням — Использование заклинаний, Связь с оружием, Боевая магия, Мистический удар, Магическая атака, Улучшенная боевая магия."
+    }
+  ],
+  "features": [
+    {
+      "key": "fighter-1-0",
+      "name": "Боевой стиль",
+      "level": 1,
+      "sourcePage": 72,
+      "automationStatus": "partial",
+      "choices": [
+        {
+          "key": "archery",
+          "name": "Стрельба",
+          "activeEffects": [
+            {
+              "id": "fighter-archery",
+              "name": "Стрельба",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "attack.ranged",
+                  "mode": "add",
+                  "value": "2",
+                  "priority": 20
+                }
+              ],
+              "flags": []
+            }
+          ]
+        },
+        {
+          "key": "defense",
+          "name": "Оборона",
+          "activeEffects": [
+            {
+              "id": "fighter-defense",
+              "name": "Оборона",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "armorClass",
+                  "mode": "add",
+                  "value": "1",
+                  "priority": 20,
+                  "condition": "self.armor === \"light\" || self.armor === \"medium\" || self.armor === \"heavy\""
+                }
+              ],
+              "flags": []
+            }
+          ]
+        },
+        {
+          "key": "dueling",
+          "name": "Дуэлянт"
+        },
+        {
+          "key": "great-weapon-fighting",
+          "name": "Сражение большим оружием"
+        },
+        {
+          "key": "protection",
+          "name": "Защита"
+        },
+        {
+          "key": "two-weapon-fighting",
+          "name": "Сражение двумя оружиями"
+        }
+      ],
+      "choiceConfig": {
+        "count": 1
+      },
+      "description": "Вы выбираете боевой стиль, отражающий вашу специализацию. Выберите один из вариантов ниже; повторно выбрать тот же вариант нельзя, даже если позже вы сможете выбрать стиль ещё раз.\n\n- **Стрельба.** Вы получаете бонус +2 к броскам атаки дальнобойным оружием.\n- **Дуэлянт.** Когда вы держите в одной руке рукопашное оружие и не держите другого оружия, вы получаете бонус +2 к броскам урона этим оружием.\n- **Оборона.** Пока вы носите доспех, вы получаете бонус +1 к Классу Доспеха.\n- **Сражение большим оружием.** Если при броске урона рукопашным оружием, которое вы держите двумя руками, выпало «1» или «2», вы можете перебросить эту кость и обязаны использовать новый результат. Оружие должно обладать свойством «двуручное» или «универсальное».\n- **Защита.** Если существо, которое вы видите, атакует цель в пределах 5 футов от вас и это не вы, вы можете реакцией наложить помеху на этот бросок атаки. Вы должны держать щит.\n- **Бой двумя оружиями.** Сражаясь двумя оружиями, вы можете добавлять модификатор характеристики к урону второй атаки."
+    },
+    {
+      "key": "fighter-1-1",
+      "name": "Второе дыхание",
+      "level": 1,
+      "sourcePage": 72,
+      "activeEffects": [
+        {
+          "id": "second-wind",
+          "name": "Второе дыхание",
+          "icon": "tabler:sparkles",
+          "disabled": true,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "instantaneous"
+          },
+          "changes": [],
+          "flags": [],
+          "activation": {
+            "mode": "use",
+            "cost": "bonus",
+            "counter": "second-wind"
+          },
+          "effectTarget": "self",
+          "triggers": [
+            {
+              "id": "second-wind-heal",
+              "event": "applied",
+              "actions": [
+                {
+                  "type": "damage",
+                  "parts": [
+                    {
+                      "formula": "1к10@heal + @classLevel"
+                    }
+                  ]
+                },
+                {
+                  "type": "removeSelf"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "У вас есть ограниченный запас выносливости, из которого вы можете черпать силы, чтобы защитить себя. В свой ход вы можете бонусным действием восстановить хиты, равные 1к10 + ваш уровень воина.\n\nИспользовав это умение, вы должны завершить короткий или продолжительный отдых, прежде чем сможете использовать его снова."
+    },
+    {
+      "key": "fighter-2-0",
+      "name": "Всплеск действий",
+      "level": 2,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Начиная со 2 уровня, вы можете на мгновение превзойти свои обычные возможности. В свой ход вы можете совершить одно дополнительное действие.\n\nИспользовав это умение, вы должны завершить короткий или продолжительный отдых, прежде чем сможете использовать его снова. Начиная с 17 уровня, вы можете использовать его дважды перед отдыхом, но только один раз за ход."
+    },
+    {
+      "key": "fighter-5-0",
+      "name": "Дополнительная атака",
+      "level": 5,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Начиная с 5 уровня, вы можете атаковать дважды вместо одного раза, когда в свой ход совершаете действие Атака.\n\nКоличество атак увеличивается до трёх на 11 уровне и до четырёх на 20 уровне."
+    },
+    {
+      "key": "fighter-9-0",
+      "name": "Упорный",
+      "level": 9,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Проваленный спасбросок можно перебросить и принять новый результат. Применений за продолжительный отдых — 1."
+    },
+    {
+      "key": "fighter-11-0",
+      "name": "Дополнительная атака (2)",
+      "level": 11,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Вы можете атаковать трижды, когда в свой ход совершаете действие Атака."
+    },
+    {
+      "key": "fighter-13-0",
+      "name": "Упорный (2)",
+      "level": 13,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Проваленный спасбросок можно перебросить и принять новый результат. Применений за продолжительный отдых — 2."
+    },
+    {
+      "key": "fighter-17-0",
+      "name": "Всплеск действий (2)",
+      "level": 17,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Теперь два применения между короткими или продолжительными отдыхами. В один ход по-прежнему можно получить таким способом только одно дополнительное действие."
+    },
+    {
+      "key": "fighter-17-1",
+      "name": "Упорный (3)",
+      "level": 17,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Проваленный спасбросок можно перебросить и принять новый результат. Применений за продолжительный отдых — 3."
+    },
+    {
+      "key": "fighter-20-0",
+      "name": "Дополнительная атака (3)",
+      "level": 20,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Вы можете атаковать четыре раза, когда в свой ход совершаете действие Атака."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-6",
+      "name": "Увеличение характеристик",
+      "level": 6,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-14",
+      "name": "Увеличение характеристик",
+      "level": 14,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 72,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "fighter-1-0",
+        "fighter-1-1"
+      ]
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "fighter-2-0"
+      ]
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": []
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ]
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "fighter-5-0"
+      ]
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-6"
+      ]
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": []
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-8"
+      ]
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "fighter-9-0"
+      ]
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": []
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "fighter-11-0"
+      ]
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ]
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "fighter-13-0"
+      ]
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-14"
+      ]
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": []
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ]
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "fighter-17-0",
+        "fighter-17-1"
+      ]
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": []
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ]
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "fighter-20-0"
+      ]
+    }
+  ],
+  "counters": [
+    {
+      "key": "second-wind",
+      "name": "Второе дыхание",
+      "startLevel": 1,
+      "recovery": "short",
+      "formula": "1"
+    },
+    {
+      "key": "action-surge",
+      "name": "Всплеск действий",
+      "startLevel": 2,
+      "recovery": "short",
+      "progression": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 2,
+        "18": 2,
+        "19": 2,
+        "20": 2
+      }
+    },
+    {
+      "key": "indomitable",
+      "name": "Упорный",
+      "startLevel": 9,
+      "recovery": "long",
+      "progression": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 3,
+        "18": 3,
+        "19": 3,
+        "20": 3
+      }
+    }
+  ],
+  "sourcePage": 70,
+  "description": "Кость хитов — к10. Выбор подкласса на уровне 3. Варианты — Чемпион, Мастер боевых искусств, Магический рыцарь."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "shortsword-phb",
+  "name": "Короткий меч",
+  "nameEn": "Shortsword",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "shortsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к6 (колющий). Свойства — лёгкое, фехтовальное. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "sglaz-phb",
+  "type": "spell",
+  "name": "Сглаз",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "окаменевший глаз тритона"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Атаки по проклятой цели при попадании добавляют 1к6 некротического урона. Выберите характеристику, проверки которой цель совершает с помехой."
+}

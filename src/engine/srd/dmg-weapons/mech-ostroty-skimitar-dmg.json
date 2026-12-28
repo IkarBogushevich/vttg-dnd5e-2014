@@ -1,0 +1,31 @@
+{
+  "id": "mech-ostroty-skimitar-dmg",
+  "name": "Меч остроты — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 184,
+  "srcUrl": "mech-ostroty-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "По предметам используй максимум костей урона оружия. Натуральная 20 против существа добавляет 14 рубящего урона. Брось к20 ещё раз, вторая 20 может отсечь конечность. По команде клинок светит ярко на 10 футов и тускло ещё на 10."
+}

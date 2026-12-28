@@ -1,0 +1,18 @@
+{
+  "id": "savage-attacker",
+  "name": "Дикий атакующий",
+  "nameEn": "Savage Attacker",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Раз за ход при определении урона рукопашной атаки оружием можешь повторно бросить кости урона самого оружия и выбрать один из двух результатов."
+}

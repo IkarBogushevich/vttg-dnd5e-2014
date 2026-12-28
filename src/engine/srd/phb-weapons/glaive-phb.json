@@ -1,0 +1,30 @@
+{
+  "id": "glaive-phb",
+  "name": "Глефа",
+  "nameEn": "Glaive",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "20 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "glaive",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "reach",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.slashing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 149,
+  "description": "Урон 1к10 (рубящий). Свойства — двуручное, досягаемость, тяжёлое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов. Существо Маленького размера атакует с помехой."
+}

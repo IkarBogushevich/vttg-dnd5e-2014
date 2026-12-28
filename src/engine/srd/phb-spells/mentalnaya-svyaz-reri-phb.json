@@ -1,0 +1,31 @@
+{
+  "id": "mentalnaya-svyaz-reri-phb",
+  "type": "spell",
+  "name": "Ментальная связь рэри",
+  "level": 5,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "кусочки яичной скорлупы двух разных видов существ"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Telepathic Bond",
+  "description": "Свяжите до восьми согласных существ для мысленного общения на одном плане существования."
+}

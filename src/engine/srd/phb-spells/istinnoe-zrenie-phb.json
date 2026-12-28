@@ -1,0 +1,38 @@
+{
+  "id": "istinnoe-zrenie-phb",
+  "type": "spell",
+  "name": "Истинное зрение",
+  "level": 6,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "глазная мазь из жира, шафрана и порошка грибов, 25 зм",
+    "materialCost": 25,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "True Seeing",
+  "description": "Вы касаетесь согласное существо и на длительность заклинания оно получает истинное зрение с дистанцией 120 футов."
+}

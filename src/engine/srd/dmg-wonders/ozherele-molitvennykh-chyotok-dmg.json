@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ozherele-molitvennykh-chyotok-dmg",
+  "name": "Ожерелье молитвенных чёток",
+  "sourceKey": "dmg",
+  "sourcePage": 186,
+  "srcUrl": "ozherele-molitvennykh-chyotok-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Определи набор бусин заранее. Каждая зачарованная бусина позволяет бонусным действием применить связанное заклинание с твоей Сл. Отметь её отдельно до следующего рассвета."
+}

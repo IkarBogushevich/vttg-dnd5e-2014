@@ -1,0 +1,43 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-komandovaniya-ognennymi-elementalyami-dmg",
+  "name": "Кольцо командования огненными элементалями",
+  "sourceKey": "dmg",
+  "sourcePage": 174,
+  "srcUrl": "koltso-komandovaniya-ognennymi-elementalyami-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 5,
+    "current": 5,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+1"
+  },
+  "activeEffects": [
+    {
+      "id": "koltso-komandovaniya-ognennymi-elementalyami-dmg-fx1",
+      "name": "Кольцо командования огненными элементалями",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Помогает атаковать огненных элементалей и защищает от их ударов, позволяет подчинить такого элементаля и даёт сопротивление огню. После победы над ним при настройке открой иммунитет к огню, Игнан и дополнительные огненные заклинания за заряды."
+}

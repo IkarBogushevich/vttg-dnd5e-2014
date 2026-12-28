@@ -1,0 +1,57 @@
+{
+  "id": "svyatoy-mstitel-skimitar-dmg",
+  "name": "Святой мститель — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    },
+    {
+      "formula": "2к10@dmg.radiant@target.type.undead",
+      "requiresAttunement": true
+    },
+    {
+      "formula": "2к10@dmg.radiant@target.type.fiend",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 200,
+  "srcUrl": "svyatoy-mstitel-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "activeEffects": [
+    {
+      "id": "svyatoy-mstitel-skimitar-dmg-fx1",
+      "name": "Святой мститель — скимитар",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsMagic",
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Меч +3 наносит дополнительно 2к10 излучения нежити и исчадиям. С обнажённым клинком ты и союзники в 10 футах получаете преимущество на спасброски от магии. С 17-го уровня паладина радиус растёт до 30 футов."
+}

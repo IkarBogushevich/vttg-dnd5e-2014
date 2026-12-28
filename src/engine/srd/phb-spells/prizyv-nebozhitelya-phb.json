@@ -1,0 +1,30 @@
+{
+  "id": "prizyv-nebozhitelya-phb",
+  "type": "spell",
+  "name": "Призыв небожителя",
+  "level": 7,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Conjure Celestial",
+  "description": "Небожитель с ПО до 4 появляется в свободном месте и исполняет ваши приказы. Ячейка 9 круга поднимает предел до 5."
+}

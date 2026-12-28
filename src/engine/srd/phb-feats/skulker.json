@@ -1,0 +1,18 @@
+{
+  "id": "skulker",
+  "name": "Проныра",
+  "nameEn": "Skulker",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Ловкость от 13. Можно прятаться уже при слабой заслонённости. Промах дальнобойным оружием не выдаёт укрытие. Тусклый свет не мешает проверкам Восприятия, основанным на зрении."
+}

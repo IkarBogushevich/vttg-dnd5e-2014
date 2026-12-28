@@ -1,0 +1,51 @@
+{
+  "id": "oruzhie-preduprezhdeniya-metatelnoe-kopyo-dmg",
+  "name": "Оружие предупреждения — метательное копьё",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "javelin",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-metatelnoe-kopyo-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-metatelnoe-kopyo-dmg-fx1",
+      "name": "Оружие предупреждения — метательное копьё",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — метательное."
+}

@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-molniy-dmg",
+  "name": "Волшебная палочка молний",
+  "sourceKey": "dmg",
+  "sourcePage": 153,
+  "srcUrl": "volshebnaya-palochka-molniy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "За действие и 1 заряд примени «Молнию» 3-го уровня, Сл 15. Каждый дополнительный заряд за то же применение повышает уровень на 1. При последнем заряде брось к20, на 1 палочка погибает."
+}

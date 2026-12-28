@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "krylatye-sapogi-dmg",
+  "name": "Крылатые сапоги",
+  "sourceKey": "dmg",
+  "sourcePage": 178,
+  "srcUrl": "krylatye-sapogi-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 240,
+    "current": 240,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Скорость полёта равна скорости ходьбы. Запас времени 4 часа, каждое включение занимает не меньше минуты запаса. За 12 часов без полёта восстанови 2 часа. При исчерпании в воздухе спускаешься на 30 футов за раунд."
+}

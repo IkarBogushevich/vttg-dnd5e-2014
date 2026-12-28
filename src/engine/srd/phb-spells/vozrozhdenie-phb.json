@@ -1,0 +1,35 @@
+{
+  "id": "vozrozhdenie-phb",
+  "type": "spell",
+  "name": "Возрождение",
+  "level": 3,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "алмазы на 300 зм",
+    "materialCost": 300,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Revivify",
+  "description": "Вы касаетесь мёртвого существа, которое умерло не более 1 минуты назад и не скончалось от старости. Существо возвращается к жизни с 1 хитом. Это заклинание не восстанавливает недостающие части тела."
+}

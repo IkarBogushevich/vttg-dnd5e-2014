@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "shlem-telepatii-dmg",
+  "name": "Шлем телепатии",
+  "sourceKey": "dmg",
+  "sourcePage": 212,
+  "srcUrl": "shlem-telepatii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием примени «Обнаружение мыслей» со Сл 13. Поддерживая его, можешь мысленно обращаться к цели и получать ответ. Раз до рассвета через эту связь доступно «Внушение» со Сл 13."
+}

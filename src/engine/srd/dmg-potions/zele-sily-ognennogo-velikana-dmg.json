@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-sily-ognennogo-velikana-dmg",
+  "name": "Зелье силы огненного великана",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-sily-ognennogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-sily-ognennogo-velikana-dmg-fx1",
+      "name": "Зелье силы огненного великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "25",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На час значение Силы становится 25. Если Сила уже 25 или выше, зелье ничего не изменяет."
+}

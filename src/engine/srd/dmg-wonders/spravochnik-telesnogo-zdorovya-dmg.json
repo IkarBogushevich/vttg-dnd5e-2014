@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "spravochnik-telesnogo-zdorovya-dmg",
+  "name": "Справочник телесного здоровья",
+  "sourceKey": "dmg",
+  "sourcePage": 202,
+  "srcUrl": "spravochnik-telesnogo-zdorovya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Чтение и упражнения требуют 48 часов в пределах 6 дней. Увеличь Телосложение и его предел на 2. Заряд книги восстанавливается через 100 лет."
+}

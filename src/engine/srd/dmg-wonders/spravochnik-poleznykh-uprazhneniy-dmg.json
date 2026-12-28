@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "spravochnik-poleznykh-uprazhneniy-dmg",
+  "name": "Справочник полезных упражнений",
+  "sourceKey": "dmg",
+  "sourcePage": 202,
+  "srcUrl": "spravochnik-poleznykh-uprazhneniy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "За период до 6 дней посвяти книге и упражнениям 48 часов. Сила и её максимум увеличатся на 2. Следующий читатель сможет получить эффект через столетие."
+}

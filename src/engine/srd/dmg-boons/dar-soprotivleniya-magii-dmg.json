@@ -1,0 +1,36 @@
+{
+  "id": "dar-soprotivleniya-magii-dmg",
+  "name": "Дар сопротивления магии",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-soprotivleniya-magii-dmg-fx1",
+      "name": "Дар сопротивления магии",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsMagic",
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Совершаешь с преимуществом спасброски от заклинаний и других магических эффектов."
+}

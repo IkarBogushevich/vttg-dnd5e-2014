@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "consumable": true,
+  "id": "svitok-zaklinaniya-6-uroven-dmg",
+  "name": "Свиток заклинания — 6 уровень",
+  "sourceKey": "dmg",
+  "sourcePage": 199,
+  "srcUrl": "svitok-zaklinaniya-6-uroven-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выбери заклинание из списка своего класса. Сл спасброска 17, бонус атаки +9. Если уровень выше доступного тебе, нужна проверка базовой характеристики заклинаний со Сл 16. Свиток расходуется и при неудаче. Время накладывания обычное, материальные компоненты не требуются."
+}

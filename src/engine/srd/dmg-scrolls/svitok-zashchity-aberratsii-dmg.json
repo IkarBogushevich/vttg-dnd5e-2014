@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "consumable": true,
+  "id": "svitok-zashchity-aberratsii-dmg",
+  "name": "Свиток защиты — аберрации",
+  "sourceKey": "dmg",
+  "sourcePage": 199,
+  "srcUrl": "svitok-zashchity-aberratsii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Прочти свиток действием. На 5 минут вокруг тебя возникает подвижный цилиндр радиусом 5 и высотой 10 футов. Существа указанного типа не могут войти и воздействовать на тех, кто внутри. Прорыв требует действия и проверки Харизмы Сл 15. Если накрыть существо движением барьера, защита исчезнет."
+}

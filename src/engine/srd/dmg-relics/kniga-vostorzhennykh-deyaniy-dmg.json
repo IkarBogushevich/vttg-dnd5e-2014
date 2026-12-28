@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kniga-vostorzhennykh-deyaniy-dmg",
+  "name": "Книга Восторженных Деяний",
+  "sourceKey": "dmg",
+  "sourcePage": 222,
+  "srcUrl": "kniga-vostorzhennykh-deyaniy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Добрый читатель тратит 80 часов за 10 дней. После изучения Мудрость растёт на 2 до 24. Заклинания жреца и паладина получают дополнительный уровень, появляется управляемый ореол. Для злого читателя попытка чтения опасна. Мастер отмечает случайные свойства и соблюдение условий дара."
+}

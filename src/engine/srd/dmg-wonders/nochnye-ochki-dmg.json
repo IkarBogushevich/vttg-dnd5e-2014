@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "nochnye-ochki-dmg",
+  "name": "Ночные очки",
+  "sourceKey": "dmg",
+  "sourcePage": 185,
+  "srcUrl": "nochnye-ochki-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "nochnye-ochki-dmg-fx1",
+      "name": "Ночные очки",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "sense.darkvision",
+          "value": "60",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Тёмное зрение на 60 футов. Если оно уже есть, прибавь 60 футов к существующей дальности."
+}

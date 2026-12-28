@@ -1,0 +1,61 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-otlichnogo-lecheniya-dmg",
+  "name": "Зелье отличного лечения",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-otlichnogo-lecheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-otlichnogo-lecheniya-dmg-fx1",
+      "name": "Зелье отличного лечения",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      },
+      "triggers": [
+        {
+          "id": "apply",
+          "event": "applied",
+          "actions": [
+            {
+              "type": "damage",
+              "parts": [
+                {
+                  "formula": "8к4@heal"
+                },
+                {
+                  "formula": "8@heal"
+                }
+              ]
+            },
+            {
+              "type": "removeSelf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Выпивший восстанавливает 8к4 + 8 хитов в пределах своего максимума."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "amulet-zashchity-ot-obnaruzheniya-i-poiska-dmg",
+  "name": "Амулет защиты от обнаружения и поиска",
+  "sourceKey": "dmg",
+  "sourcePage": 150,
+  "srcUrl": "amulet-zashchity-ot-obnaruzheniya-i-poiska-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Носитель недоступен для нацеленных на него заклинаний Прорицания. Магические сенсоры наблюдения тоже не могут его обнаружить."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kolodets-mnogikh-mirov-dmg",
+  "name": "Колодец многих миров",
+  "sourceKey": "dmg",
+  "sourcePage": 172,
+  "srcUrl": "kolodets-mnogikh-mirov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Разверни ткань на ровной твёрдой поверхности. Откроется двусторонний проход на выбранный Мастером план. Свернуть можно действием. Для нового открытия нужно выждать 1к8 часов."
+}

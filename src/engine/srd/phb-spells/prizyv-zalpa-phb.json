@@ -1,0 +1,30 @@
+{
+  "id": "prizyv-zalpa-phb",
+  "type": "spell",
+  "name": "Призыв залпа",
+  "level": 5,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "метательное оружие или один боеприпас"
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "В выбранной области обрушивается дождь снарядов. Урон 8к8 того же вида, что и у исходного оружия. Ловкость уменьшает его вдвое."
+}

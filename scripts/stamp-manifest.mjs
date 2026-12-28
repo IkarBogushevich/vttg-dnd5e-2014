@@ -54,10 +54,10 @@ const stamped = {
   download: `${releaseBase}/download/${tag}/${archiveName}`,
   // Постоянный адрес свежего манифеста — канал обновлений.
   manifest: `${releaseBase}/latest/download/system.json`,
-  readme: `https://github.com/${repository}/blob/main/README.md`,
+  readme: `https://github.com/${repository}/blob/${tag}/README.md`,
   bugs: `https://github.com/${repository}/issues`,
   changelog: `${releaseBase}`,
-  license: `https://github.com/${repository}/blob/main/LICENSE`,
+  license: `https://github.com/${repository}/blob/${tag}/LICENSE`,
 };
 
 writeFileSync(MANIFEST_PATH, `${JSON.stringify(stamped, null, 2)}\n`, 'utf-8');

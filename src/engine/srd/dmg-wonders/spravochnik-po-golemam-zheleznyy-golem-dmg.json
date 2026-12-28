@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "spravochnik-po-golemam-zheleznyy-golem-dmg",
+  "name": "Справочник по големам — железный голем",
+  "sourceKey": "dmg",
+  "sourcePage": 201,
+  "srcUrl": "spravochnik-po-golemam-zheleznyy-golem-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Для создания нужны как минимум две ячейки 5-го уровня. Для варианта «железный голем» приготовь 100 000 зм и выдели 120 дней работы. По окончании книга сгорает. Её пепел оживляет голема."
+}

@@ -1,0 +1,180 @@
+{
+  "id": "guild-artisan",
+  "key": "guild-artisan",
+  "type": "background",
+  "name": "Гильдейский ремесленник",
+  "nameEn": "Guild Artisan",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "abilityGrant": {
+    "abilities": []
+  },
+  "skillGrant": {
+    "skills": [
+      "insight",
+      "persuasion"
+    ]
+  },
+  "toolGrant": {
+    "items": [],
+    "choices": {
+      "count": 1,
+      "from": [
+        "alchemists-supplies",
+        "brewers-supplies",
+        "calligraphers-supplies",
+        "carpenters-tools",
+        "cartographers-tools",
+        "cobblers-tools",
+        "cooks-utensils",
+        "glassblowers-tools",
+        "jewelers-tools",
+        "leatherworkers-tools",
+        "masons-tools",
+        "painters-supplies",
+        "potters-tools",
+        "smiths-tools",
+        "tinkers-tools",
+        "weavers-tools",
+        "woodcarvers-tools"
+      ],
+      "label": "Инструменты ремесленника (на выбор)"
+    }
+  },
+  "featGrant": {
+    "featName": "Членство в гильдии",
+    "isBackgroundFeature": true,
+    "featureDescription": "Поддерживайте связь с гильдией для получения помощи, знакомств и защиты интересов. Не забывайте о взносах."
+  },
+  "featData": {
+    "type": "feat",
+    "choices": [
+      {
+        "key": "background-languages",
+        "type": "language",
+        "count": 1,
+        "label": "Языки"
+      }
+    ]
+  },
+  "equipmentOptions": [
+    {
+      "items": [
+        {
+          "name": "Инструменты ремесленника",
+          "alternatives": [
+            {
+              "name": "Инструменты алхимика",
+              "quantity": 1,
+              "url": "alchemists-supplies-phb"
+            },
+            {
+              "name": "Инструменты пивовара",
+              "quantity": 1,
+              "url": "brewers-supplies-phb"
+            },
+            {
+              "name": "Инструменты каллиграфа",
+              "quantity": 1,
+              "url": "calligraphers-supplies-phb"
+            },
+            {
+              "name": "Инструменты плотника",
+              "quantity": 1,
+              "url": "carpenters-tools-phb"
+            },
+            {
+              "name": "Инструменты картографа",
+              "quantity": 1,
+              "url": "cartographers-tools-phb"
+            },
+            {
+              "name": "Инструменты сапожника",
+              "quantity": 1,
+              "url": "cobblers-tools-phb"
+            },
+            {
+              "name": "Инструменты повара",
+              "quantity": 1,
+              "url": "cooks-utensils-phb"
+            },
+            {
+              "name": "Инструменты стеклодува",
+              "quantity": 1,
+              "url": "glassblowers-tools-phb"
+            },
+            {
+              "name": "Инструменты ювелира",
+              "quantity": 1,
+              "url": "jewelers-tools-phb"
+            },
+            {
+              "name": "Инструменты кожевника",
+              "quantity": 1,
+              "url": "leatherworkers-tools-phb"
+            },
+            {
+              "name": "Инструменты каменщика",
+              "quantity": 1,
+              "url": "masons-tools-phb"
+            },
+            {
+              "name": "Инструменты художника",
+              "quantity": 1,
+              "url": "painters-supplies-phb"
+            },
+            {
+              "name": "Инструменты гончара",
+              "quantity": 1,
+              "url": "potters-tools-phb"
+            },
+            {
+              "name": "Инструменты кузнеца",
+              "quantity": 1,
+              "url": "smiths-tools-phb"
+            },
+            {
+              "name": "Инструменты ремонтника",
+              "quantity": 1,
+              "url": "tinkers-tools-phb"
+            },
+            {
+              "name": "Инструменты ткача",
+              "quantity": 1,
+              "url": "weavers-tools-phb"
+            },
+            {
+              "name": "Инструменты резчика по дереву",
+              "quantity": 1,
+              "url": "woodcarvers-tools-phb"
+            }
+          ]
+        },
+        {
+          "name": "Рекомендательное письмо из гильдии",
+          "quantity": 1
+        },
+        {
+          "name": "Одежда путешественника",
+          "quantity": 1,
+          "url": "clothes-travelers-phb"
+        },
+        {
+          "name": "Поясной кошель",
+          "quantity": 1,
+          "url": "pouch-phb"
+        }
+      ],
+      "coins": 15,
+      "description": "Инструменты ремесленника, Рекомендательное письмо из гильдии, Одежда путешественника, Поясной кошель и 15 зм"
+    }
+  ],
+  "sourcePage": 132,
+  "description": "Какую вещь ты умеешь делать лучше других и кто поставил на ней своё клеймо?\n\nВарианты для отыгрыша от Ikarushka. Выбери подходящие детали или брось кости по одной на таблицу.\n\n| к8 | Черта характера |\n| --- | --- |\n| 1 | Разглядываю швы |\n| 2 | Ношу мерную ленту |\n| 3 | Беру образцы местной глины |\n| 4 | Люблю точные договоры |\n| 5 | Поправляю кривые вывески |\n| 6 | Запоминаю цвет металла |\n| 7 | Обсуждаю работу за едой |\n| 8 | Устанавливаю порядок у костра |\n\n| к6 | Идеал |\n| --- | --- |\n| 1 | Мастерство |\n| 2 | Достойная плата |\n| 3 | Верность цеху |\n| 4 | Право на изобретение |\n| 5 | Преемственность |\n| 6 | Доступное ремесло |\n\n| к6 | Привязанность |\n| --- | --- |\n| 1 | Первая мастерская |\n| 2 | Инструмент отца |\n| 3 | Ученик без наставника |\n| 4 | Заказ для города |\n| 5 | Чертёж конкурента |\n| 6 | Общий фонд гильдии |\n\n| к6 | Слабость |\n| --- | --- |\n| 1 | Затягиваю сдачу работ |\n| 2 | Меряю людей их заработком |\n| 3 | Не переношу критику |\n| 4 | Коплю ненужные материалы |\n| 5 | Ставлю печать без проверки |\n| 6 | Жалею денег на отдых |"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "spell-sniper",
+  "name": "Меткие заклинания",
+  "nameEn": "Spell Sniper",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Требуется умение накладывать заклинания. Удвой дистанцию заклинаний с броском атаки. Дальнобойные атаки заклинаниями игнорируют укрытия на половину и три четверти. Выучи один заговор с броском атаки из доступного списка классов."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "longbow-phb",
+  "name": "Длинный лук",
+  "nameEn": "Longbow",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "50 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "longbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 150,
+    "long": 600
+  },
+  "ammunitionType": "arrows",
+  "sourcePage": 149,
+  "description": "Урон 1к8 (колющий). Обычная дистанция 150 футов, с помехой — до 600 футов. Свойства — боеприпас, двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

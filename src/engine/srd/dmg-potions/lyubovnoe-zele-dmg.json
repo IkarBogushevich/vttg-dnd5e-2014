@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "lyubovnoe-zele-dmg",
+  "name": "Любовное зелье",
+  "sourceKey": "dmg",
+  "sourcePage": 179,
+  "srcUrl": "lyubovnoe-zele-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выпивший на час очаровывается первым существом, которое увидит в ближайшие 10 минут. Если такое существо обычно может его привлечь, он воспринимает это как влюблённость."
+}

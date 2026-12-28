@@ -1,0 +1,34 @@
+{
+  "id": "strazhi-phb",
+  "type": "spell",
+  "name": "Стражи",
+  "level": 6,
+  "school": "abjuration",
+  "castingTimeValue": 10,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "ладан, сера, масло, тетива с узлом, кровь бурого увальня и серебряный жезл от 10 зм",
+    "materialCost": 10
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Guards and Wards",
+  "description": "Защити до 2 500 квадратных футов помещений. Отметь туман и риск ошибиться на развилках, запертые двери и маскирующие их иллюзии, паутину на лестницах. Добавь один вид преграды из огоньков, говорящих ртов, зловонных облаков, ветра или внушения. Назначь пропуск и исключения."
+}

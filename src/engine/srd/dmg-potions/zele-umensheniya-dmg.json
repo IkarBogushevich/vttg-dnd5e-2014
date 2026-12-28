@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-umensheniya-dmg",
+  "name": "Зелье уменьшения",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-umensheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выпивший уменьшается на 1к4 часа, как при уменьшающей версии «Увеличения/уменьшения». Концентрация не нужна. Помни о помехе на Силу и вычитании к4 из урона уменьшенного оружия."
+}

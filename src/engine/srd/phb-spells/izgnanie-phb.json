@@ -1,0 +1,35 @@
+{
+  "id": "izgnanie-phb",
+  "type": "spell",
+  "name": "Изгнание",
+  "level": 4,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "неприятный для цели предмет"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "cleric",
+    "warlock",
+    "paladin",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Banishment",
+  "description": "При провале Харизмы цель исчезает до конца концентрации. У местного существа это безопасный демиплан с недееспособностью. Чужепланарное существо возвращается на родной план и остаётся там после полной минуты. За каждый уровень ячейки сверх 4-го можно выбрать дополнительную цель."
+}

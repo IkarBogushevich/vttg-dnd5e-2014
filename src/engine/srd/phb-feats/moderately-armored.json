@@ -1,0 +1,38 @@
+{
+  "id": "moderately-armored",
+  "name": "Знаток средних доспехов",
+  "nameEn": "Moderately Armored",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "armorProficiencies": [
+      "medium",
+      "shield"
+    ],
+    "abilityScoreIncrease": {
+      "choice": {
+        "amount": 1,
+        "count": 1,
+        "from": [
+          "strength",
+          "dexterity"
+        ]
+      },
+      "maximum": 20
+    },
+    "prerequisite": {
+      "armorProficiency": [
+        "light"
+      ]
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Требуется владение лёгкими доспехами. Подними Силу или Ловкость на 1 и добавь владение средними доспехами и щитами."
+}

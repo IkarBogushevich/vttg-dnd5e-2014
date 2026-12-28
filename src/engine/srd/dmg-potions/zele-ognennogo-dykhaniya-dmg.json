@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-ognennogo-dykhaniya-dmg",
+  "name": "Зелье огненного дыхания",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-ognennogo-dykhaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "До истечения часа можно трижды бонусным действием выдохнуть огонь по одной цели в 30 футах. Спасбросок Ловкости Сл 13 от 4к6 урона огнём, успех оставляет половину."
+}

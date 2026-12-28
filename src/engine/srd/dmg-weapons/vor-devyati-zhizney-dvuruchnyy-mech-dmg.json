@@ -1,0 +1,32 @@
+{
+  "id": "vor-devyati-zhizney-dvuruchnyy-mech-dmg",
+  "name": "Вор девяти жизней — двуручный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 157,
+  "srcUrl": "vor-devyati-zhizney-dvuruchnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Меч +2 с запасом 1к8 + 1 душ. При критическом попадании по существу с менее чем 100 хитами оно проверяет Телосложение Сл 15. Провал убивает и тратит заряд. Нежить и конструкты защищены. С последним зарядом остаётся обычный бонус +2."
+}

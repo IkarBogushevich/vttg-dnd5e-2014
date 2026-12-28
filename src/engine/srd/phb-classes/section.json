@@ -1,0 +1,10 @@
+{
+  "id": "phb-classes",
+  "name": "Классы",
+  "icon": "tabler:book",
+  "dataKind": "class",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

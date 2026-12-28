@@ -1,0 +1,30 @@
+{
+  "id": "strazh-very-phb",
+  "type": "spell",
+  "name": "Страж веры",
+  "level": 4,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Guardian of Faith",
+  "description": "Большой призрачный страж появляется и парит на протяжении действия заклинания в незанятом пространстве, которое вы видите в пределах дистанции. Страж занимает это пространство и является неуязвимым, принимая форму, соответствующую вашему божеству или пантеону.\nЛюбой враг, который впервые перемещается в пространство в пределах 10 футов от стража за ход или начинает свой ход там, совершает спасбросок Ловкости, получая 20 урона излучением при провале или половину этого урона при успехе. Страж исчезает, когда нанесёт в общей сложности 60 урона."
+}

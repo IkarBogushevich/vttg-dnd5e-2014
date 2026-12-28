@@ -1,0 +1,57 @@
+{
+  "id": "svyatoy-mstitel-dlinnyy-mech-dmg",
+  "name": "Святой мститель — длинный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    },
+    {
+      "formula": "2к10@dmg.radiant@target.type.undead",
+      "requiresAttunement": true
+    },
+    {
+      "formula": "2к10@dmg.radiant@target.type.fiend",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 200,
+  "srcUrl": "svyatoy-mstitel-dlinnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "activeEffects": [
+    {
+      "id": "svyatoy-mstitel-dlinnyy-mech-dmg-fx1",
+      "name": "Святой мститель — длинный меч",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsMagic",
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Меч +3 наносит дополнительно 2к10 излучения нежити и исчадиям. С обнажённым клинком ты и союзники в 10 футах получаете преимущество на спасброски от магии. С 17-го уровня паладина радиус растёт до 30 футов."
+}

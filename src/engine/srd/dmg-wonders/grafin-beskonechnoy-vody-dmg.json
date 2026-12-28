@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "grafin-beskonechnoy-vody-dmg",
+  "name": "Графин бесконечной воды",
+  "sourceKey": "dmg",
+  "sourcePage": 157,
+  "srcUrl": "grafin-beskonechnoy-vody-dmg",
+  "quantity": 1,
+  "weight": 2,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием выбери пресную или солёную воду и режим. До начала следующего хода выльется 1, 5 либо 30 галлонов. Сильную струю можно бонусным действием направить в цель с риском сбить её с ног, Сила Сл 13."
+}

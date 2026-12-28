@@ -1,0 +1,51 @@
+{
+  "id": "dubinka-phb",
+  "type": "spell",
+  "name": "Дубинка",
+  "level": 0,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "омела, лист клевера и дубинка или боевой посох"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "object",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 224,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "dubinka",
+      "name": "Дубинка",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbdubinka"
+    }
+  ],
+  "nameEn": "Shillelagh",
+  "description": "Дубинка или посох становятся магическими. Можно бить с боевой характеристикой заклинателя вместо Силы. Базовая кость оружия становится к8."
+}

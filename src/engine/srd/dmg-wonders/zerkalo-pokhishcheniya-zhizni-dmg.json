@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "zerkalo-pokhishcheniya-zhizni-dmg",
+  "name": "Зеркало похищения жизни",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zerkalo-pokhishcheniya-zhizni-dmg",
+  "quantity": 1,
+  "weight": 50,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Активированное зеркало может заточить увидевшее отражение существо в одной из 12 внепространственных камер. В пределах 30 футов нужна Харизма Сл 15. У каждой камеры свой номер. Разрушение зеркала выпускает узников."
+}

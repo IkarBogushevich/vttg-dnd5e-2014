@@ -1,0 +1,55 @@
+{
+  "id": "halfling",
+  "key": "halfling",
+  "type": "species",
+  "name": "Полурослик",
+  "nameEn": "Halfling",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "small"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий",
+        "Полуросликовский"
+      ]
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "dexterity": 2
+      }
+    }
+  },
+  "features": [
+    {
+      "key": "lucky",
+      "name": "Везучий",
+      "sourcePage": 28,
+      "description": "Единицу на к20 для атаки, проверки характеристики или спасброска можно перебросить один раз. Прими новый результат."
+    },
+    {
+      "key": "brave",
+      "name": "Храбрый",
+      "sourcePage": 28,
+      "description": "У тебя преимущество на спасброски от испуга."
+    },
+    {
+      "key": "nimble",
+      "name": "Проворство полуросликов",
+      "sourcePage": 28,
+      "description": "Можно проходить через пространство существа крупнее тебя. В конце движения освободи занятую им клетку."
+    }
+  ],
+  "sourcePage": 26,
+  "description": "Ловкость +2. Маленький размер, скорость 25 футов. Выбери легконогого или коренастого полурослика."
+}

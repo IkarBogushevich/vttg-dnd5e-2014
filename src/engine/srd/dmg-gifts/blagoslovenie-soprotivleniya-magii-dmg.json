@@ -1,0 +1,36 @@
+{
+  "id": "blagoslovenie-soprotivleniya-magii-dmg",
+  "name": "Благословение сопротивления магии",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "blagoslovenie-soprotivleniya-magii-dmg-fx1",
+      "name": "Благословение сопротивления магии",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsMagic",
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Соверши спасбросок с преимуществом, если его вызвало заклинание или иной магический эффект."
+}

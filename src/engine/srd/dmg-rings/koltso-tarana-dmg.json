@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-tarana-dmg",
+  "name": "Кольцо тарана",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-tarana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Действием потрать 1–3 заряда на силовой удар в 60 футах. Бонус атаки +7. За каждый заряд попадание наносит 2к10 силового урона и отбрасывает на 5 футов. Можно использовать для проламывания предметов."
+}

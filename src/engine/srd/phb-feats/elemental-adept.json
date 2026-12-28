@@ -1,0 +1,18 @@
+{
+  "id": "elemental-adept",
+  "name": "Стихийный адепт",
+  "nameEn": "Elemental Adept",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Нужно уметь накладывать заклинания. Выбери гром, кислоту, огонь, холод или электричество. Твои заклинания игнорируют сопротивление этому урону, а единицы на его костях можно считать двойками. Для другой стихии черту можно взять снова."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sling-phb",
+  "name": "Праща",
+  "nameEn": "Sling",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0.0,
+  "cost": "1 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "sling",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "ammunitionType": "sling-bullets",
+  "sourcePage": 149,
+  "description": "Урон 1к4 (дробящий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — боеприпас."
+}

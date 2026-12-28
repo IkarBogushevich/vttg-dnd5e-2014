@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "shapka-maskirovki-dmg",
+  "name": "Шапка маскировки",
+  "sourceKey": "dmg",
+  "sourcePage": 211,
+  "srcUrl": "shapka-maskirovki-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием применяй «Маскировку» без расхода ячейки. Когда снимаешь шапку, облик возвращается к исходному."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "javelin-phb",
+  "name": "Метательное копьё",
+  "nameEn": "Javelin",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "5 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "javelin",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "sourcePage": 149,
+  "description": "Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — метательное."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "vedmin-snaryad-phb",
+  "type": "spell",
+  "name": "Ведьмин снаряд",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "веточка дерева, в которое ударила молния"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Дальняя атака причиняет 1к12 урона электричеством. Пока связь сохраняется, действие позволяет повторить урон без броска атаки."
+}

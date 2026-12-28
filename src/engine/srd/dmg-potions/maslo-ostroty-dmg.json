@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "maslo-ostroty-dmg",
+  "name": "Масло остроты",
+  "sourceKey": "dmg",
+  "sourcePage": 181,
+  "srcUrl": "maslo-ostroty-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "За минуту покрой одно колющее или рубящее оружие либо до пяти таких боеприпасов. Час они считаются магическими и дают +3 к атаке и урону."
+}

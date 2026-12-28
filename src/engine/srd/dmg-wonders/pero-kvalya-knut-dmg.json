@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "pero-kvalya-knut-dmg",
+  "name": "Перо Кваля — Кнут",
+  "sourceKey": "dmg",
+  "sourcePage": 188,
+  "srcUrl": "pero-kvalya-knut-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Однократно создай на час парящий кнут. Атака +9 по цели в 10 футах наносит 1к6 + 5 силового урона. В следующие ходы можно бонусным действием передвигать кнут на 20 футов и атаковать."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "mech-kasa-dmg",
+  "name": "Меч Каса",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    },
+    {
+      "formula": "2к10@dmg.slashing@target.type.undead",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 224,
+  "srcUrl": "mech-kasa-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "weaponCritThreshold": 19,
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "mech-kasa-dmg-fx1",
+      "name": "Дух Каса — инициатива",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "initiative",
+          "value": "1к10",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Разумный длинный меч +3. Критический диапазон 19–20. По нежити прибавь 2к10 рубящего урона. Меч усиливает инициативу и позволяет перенести часть бонуса атаки в КД до начала следующего хода. После обнажения ему нужна кровь в течение минуты. Мастер отдельно определяет случайные свойства и волю клинка."
+}

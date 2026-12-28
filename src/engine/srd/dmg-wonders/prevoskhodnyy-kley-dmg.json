@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "prevoskhodnyy-kley-dmg",
+  "name": "Превосходный клей",
+  "sourceKey": "dmg",
+  "sourcePage": 196,
+  "srcUrl": "prevoskhodnyy-kley-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Унции хватает на квадратный фут. Через минуту соединение становится постоянным. Разделить поверхности помогут универсальный растворитель, масло эфирности либо «Исполнение желаний»."
+}

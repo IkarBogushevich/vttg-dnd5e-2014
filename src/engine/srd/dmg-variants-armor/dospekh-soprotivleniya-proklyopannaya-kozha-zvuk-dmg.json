@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-proklyopannaya-kozha-zvuk-dmg",
+  "name": "Доспех сопротивления — проклёпанная кожа, звук",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 13,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "studded-leather",
+  "equipmentCategory": "light",
+  "baseArmorAC": 12,
+  "stealthDisadvantage": false,
+  "maxDexBonus": null,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-proklyopannaya-kozha-zvuk-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-proklyopannaya-kozha-zvuk-dmg-fx1",
+      "name": "Доспех сопротивления — проклёпанная кожа, звук",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.thunder"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (звук). Делите такой урон пополам с округлением вниз. КД 12 + модификатор Ловкости. Надеть можно за 1 минуту, снять за 1 минуту."
+}

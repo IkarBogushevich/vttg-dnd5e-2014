@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-tepla-dmg",
+  "name": "Кольцо тепла",
+  "sourceKey": "dmg",
+  "sourcePage": 177,
+  "srcUrl": "koltso-tepla-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "koltso-tepla-dmg-fx1",
+      "name": "Кольцо тепла",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.cold"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Сопротивление урону холодом. Ты и твои вещи защищены от естественной стужи до −50 °F (около −46 °C)."
+}

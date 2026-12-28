@@ -1,0 +1,40 @@
+{
+  "id": "dar-skorosti-dmg",
+  "name": "Дар скорости",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-skorosti-dmg-fx1",
+      "name": "Дар скорости",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "movement.walk",
+          "value": "30",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Скорость ходьбы повышается на 30 футов. Раз за короткий или продолжительный отдых можно бонусным действием совершить Рывок или Отход."
+}

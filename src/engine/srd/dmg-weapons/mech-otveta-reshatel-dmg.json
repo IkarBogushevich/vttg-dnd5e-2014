@@ -1,0 +1,32 @@
+{
+  "id": "mech-otveta-reshatel-dmg",
+  "name": "Меч ответа — Решатель",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    }
+  ],
+  "sourcePage": 184,
+  "srcUrl": "mech-otveta-reshatel-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Меч +3. Получив урон от существа в досягаемости, можно реакцией атаковать его этим мечом с преимуществом. Для такого ответного удара игнорируй иммунитет и сопротивление его урону."
+}

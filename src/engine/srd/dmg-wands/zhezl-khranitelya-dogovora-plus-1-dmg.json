@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-khranitelya-dogovora-plus-1-dmg",
+  "name": "Жезл хранителя договора +1",
+  "sourceKey": "dmg",
+  "sourcePage": 161,
+  "srcUrl": "zhezl-khranitelya-dogovora-plus-1-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "longRest",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Пока колдун держит жезл, указанный бонус повышает и атаки, и Сл его заклинаний колдуна. Действием раз за продолжительный отдых можно вернуть одну ячейку колдуна."
+}

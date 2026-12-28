@@ -1,0 +1,30 @@
+{
+  "id": "krug-sily-phb",
+  "type": "spell",
+  "name": "Круг силы",
+  "level": 5,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (30-футовый радиус)",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Союзники вокруг вас получают преимущество на спасброски от магии. Если успешный спасбросок обычно оставляет половину урона, здесь урона не будет."
+}

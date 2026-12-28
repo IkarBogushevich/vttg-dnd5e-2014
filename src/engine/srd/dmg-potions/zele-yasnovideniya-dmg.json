@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-yasnovideniya-dmg",
+  "name": "Зелье ясновидения",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-yasnovideniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выпив содержимое, создаёшь удалённый сенсор по правилам «Ясновидения». Выбери слух или зрение."
+}

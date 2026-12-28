@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "sumka-pozhiraniya-dmg",
+  "name": "Сумка пожирания",
+  "sourceKey": "dmg",
+  "sourcePage": 204,
+  "srcUrl": "sumka-pozhiraniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Органика внутри исчезает. Если просунуть часть тела, есть риск быть втянутым. Изнутри нужна Сила Сл 15, для вытягивания снаружи Сл 20. Начавшее ход внутри существо пожирается."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "chain-mail-phb",
+  "name": "Кольчуга",
+  "nameEn": "Chain Mail",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 55,
+  "cost": "75 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "chain-mail",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 16,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 13,
+  "sourcePage": 145,
+  "description": "КД 16 без поправки за Ловкость. Надеть можно за 10 минут, снять за 5 минут. При Силе ниже 13 скорость снижается на 10 футов, если у персонажа нет подходящего исключения. Проверки Скрытности в этом доспехе идут с помехой."
+}

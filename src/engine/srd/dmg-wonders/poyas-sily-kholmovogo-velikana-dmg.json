@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "poyas-sily-kholmovogo-velikana-dmg",
+  "name": "Пояс силы холмового великана",
+  "sourceKey": "dmg",
+  "sourcePage": 196,
+  "srcUrl": "poyas-sily-kholmovogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "poyas-sily-kholmovogo-velikana-dmg-fx1",
+      "name": "Пояс силы холмового великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "21",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Для настроенного владельца Сила становится 21, если собственное значение ниже."
+}

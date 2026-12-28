@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-chteniya-mysley-dmg",
+  "name": "Зелье чтения мыслей",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-chteniya-mysley-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "После глотка применяешь «Обнаружение мыслей» со Сл спасброска 13."
+}

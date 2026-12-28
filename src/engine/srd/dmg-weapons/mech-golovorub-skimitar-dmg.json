@@ -1,0 +1,32 @@
+{
+  "id": "mech-golovorub-skimitar-dmg",
+  "name": "Меч головоруб — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-golovorub-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Меч +3 игнорирует сопротивление рубящему урону. Натуральная 20 отсекает голову подходящей цели. Если существо защищено от обезглавливания, вместо отсечения нанеси дополнительно 6к8 рубящего урона. Исход определяет Мастер с учётом анатомии цели."
+}

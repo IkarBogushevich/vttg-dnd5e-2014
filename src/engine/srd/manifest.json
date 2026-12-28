@@ -1,0 +1,95 @@
+{
+  "id": "ikarushka-2014",
+  "name": "Ikarushka · Правила 2014",
+  "readOnly": true,
+  "sections": [
+    {
+      "id": "phb",
+      "name": "Игрок · PHB",
+      "icon": "tabler:book",
+      "children": [
+        "phb-armor",
+        "phb-backgrounds",
+        "phb-classes",
+        "phb-feats",
+        "phb-species",
+        "phb-spells",
+        "phb-weapons"
+      ]
+    },
+    {
+      "id": "dmg",
+      "name": "Мастер · DMG",
+      "icon": "tabler:book",
+      "children": [
+        "dmg-ammunition",
+        "dmg-armor",
+        "dmg-artifact-weapons",
+        "dmg-boons",
+        "dmg-gifts",
+        "dmg-poisons",
+        "dmg-potions",
+        "dmg-relics",
+        "dmg-rings",
+        "dmg-scrolls",
+        "dmg-sentient",
+        "dmg-variants-armor",
+        "dmg-variants-weapons",
+        "dmg-wands",
+        "dmg-weapons",
+        "dmg-wonders",
+        "dmg-introduction",
+        "dmg-running-game",
+        "dmg-combat-options",
+        "dmg-treasure",
+        "dmg-loot",
+        "dmg-magic-rules",
+        "dmg-other-rewards"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "key": "phb",
+      "name": "Книга игрока",
+      "nameEn": "Player's Handbook",
+      "abbreviation": "PHB"
+    },
+    {
+      "key": "dmg",
+      "name": "Руководство мастера подземелий",
+      "nameEn": "Dungeon Master's Guide",
+      "abbreviation": "DMG"
+    },
+    {
+      "key": "mm",
+      "name": "Бестиарий",
+      "nameEn": "Monster Manual",
+      "abbreviation": "MM"
+    },
+    {
+      "key": "xge",
+      "name": "Руководство Ксанатара обо всём",
+      "nameEn": "Xanathar's Guide to Everything",
+      "abbreviation": "XGE"
+    },
+    {
+      "key": "tce",
+      "name": "Котёл Таши со всякой всячиной",
+      "nameEn": "Tasha's Cauldron of Everything",
+      "abbreviation": "TCE"
+    },
+    {
+      "key": "vgm",
+      "name": "Руководство Воло по монстрам",
+      "nameEn": "Volo's Guide to Monsters",
+      "abbreviation": "VGM"
+    },
+    {
+      "key": "hb",
+      "name": "Авторский контент",
+      "nameEn": "Homebrew",
+      "abbreviation": "HB"
+    }
+  ]
+}

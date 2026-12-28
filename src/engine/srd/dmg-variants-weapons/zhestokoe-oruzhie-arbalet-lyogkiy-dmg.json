@@ -1,0 +1,37 @@
+{
+  "id": "zhestokoe-oruzhie-arbalet-lyogkiy-dmg",
+  "name": "Жестокое оружие — арбалет лёгкий",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 5.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "light-crossbow",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 80,
+    "long": 320
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-arbalet-lyogkiy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к8 (колющий). Обычная дистанция 80 футов, с помехой — до 320 футов. Свойства — боеприпас, двуручное, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

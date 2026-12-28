@@ -1,0 +1,27 @@
+{
+  "id": "greatclub-phb",
+  "name": "Палица",
+  "nameEn": "Greatclub",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 10.0,
+  "cost": "2 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "greatclub",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 (дробящий). Свойства — двуручное."
+}

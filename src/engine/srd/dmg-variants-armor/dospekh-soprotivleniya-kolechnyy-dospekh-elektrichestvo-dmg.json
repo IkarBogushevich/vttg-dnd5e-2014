@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-kolechnyy-dospekh-elektrichestvo-dmg",
+  "name": "Доспех сопротивления — колечный доспех, электричество",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 40,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "ring-mail",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-kolechnyy-dospekh-elektrichestvo-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-kolechnyy-dospekh-elektrichestvo-dmg-fx1",
+      "name": "Доспех сопротивления — колечный доспех, электричество",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.lightning"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (электричество). Делите такой урон пополам с округлением вниз. КД 14 без поправки за Ловкость. Надеть можно за 10 минут, снять за 5 минут. Проверки Скрытности в этом доспехе идут с помехой."
+}

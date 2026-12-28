@@ -1,0 +1,32 @@
+{
+  "id": "tsvetnoy-sharik-phb",
+  "type": "spell",
+  "name": "Цветной шарик",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "алмаз от 50 зм",
+    "materialCost": 50
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "При попадании дальняя атака наносит 3к8 урона. Выберите кислоту, холод, огонь, электричество, яд или звук."
+}

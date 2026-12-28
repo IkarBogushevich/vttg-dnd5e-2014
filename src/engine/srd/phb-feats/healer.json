@@ -1,0 +1,18 @@
+{
+  "id": "healer",
+  "name": "Лекарь",
+  "nameEn": "Healer",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "При стабилизации комплектом целителя верни цели 1 хит. Также за действие и расход комплекта можно вылечить 1к6 + 4 + число Костей Хитов цели. Повторное лечение так возможно после её отдыха."
+}

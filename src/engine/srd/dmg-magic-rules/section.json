@@ -1,0 +1,10 @@
+{
+  "id": "dmg-magic-rules",
+  "name": "Магические предметы и артефакты",
+  "icon": "tabler:book",
+  "dataKind": "glossary",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

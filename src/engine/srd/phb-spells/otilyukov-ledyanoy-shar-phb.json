@@ -1,0 +1,31 @@
+{
+  "id": "otilyukov-ledyanoy-shar-phb",
+  "type": "spell",
+  "name": "Отилюков ледяной шар",
+  "level": 6,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "маленький хрустальный шар"
+  },
+  "range": 300,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Freezing Sphere",
+  "description": "Взрыв в радиусе 60 футов причиняет 10к6 урона холодом. Телосложение уменьшает его вдвое. Возможен отложенный взрыв."
+}

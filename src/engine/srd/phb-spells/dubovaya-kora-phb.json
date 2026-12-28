@@ -1,0 +1,33 @@
+{
+  "id": "dubovaya-kora-phb",
+  "type": "spell",
+  "name": "Дубовая кора",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "пригоршня дубовой коры"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Barkskin",
+  "description": "Вы касаетесь согласного существа. До окончания закнинания кожа цели становится грубой и похожей внешне на кору дуба, и цель имеет 17 КД, если её КД был ниже."
+}

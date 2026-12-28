@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-regeneratsii-dmg",
+  "name": "Кольцо регенерации",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-regeneratsii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Пока есть хотя бы 1 хит, восстанавливай 1к6 хитов каждые 10 минут. Если всё время сохранять это условие, за 1к6 + 1 дней восстанавливается утраченная часть тела."
+}

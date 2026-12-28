@@ -1,0 +1,62 @@
+{
+  "id": "sotvorenie-plameni-phb",
+  "type": "spell",
+  "name": "Сотворение пламени",
+  "level": 0,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "ranged",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "sourcePage": 280,
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.fire"
+    }
+  ],
+  "cantripScalingTiers": [
+    {
+      "level": 5,
+      "parts": [
+        {
+          "formula": "2к8@dmg.fire"
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "parts": [
+        {
+          "formula": "3к8@dmg.fire"
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "parts": [
+        {
+          "formula": "4к8@dmg.fire"
+        }
+      ]
+    }
+  ],
+  "nameEn": "Produce Flame",
+  "description": "Пламя в ладони даёт яркий свет на 10 футов и тусклый ещё на 10. Бросок пламени даёт дальнюю атаку с уроном огнём 1к8 и гасит свет."
+}

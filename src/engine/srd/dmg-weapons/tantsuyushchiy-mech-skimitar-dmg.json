@@ -1,0 +1,31 @@
+{
+  "id": "tantsuyushchiy-mech-skimitar-dmg",
+  "name": "Танцующий меч — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 207,
+  "srcUrl": "tantsuyushchiy-mech-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Бонусным действием отпусти меч. Он может перелететь на 30 футов и атаковать цель в 5 футах от себя с твоими параметрами. В следующие ходы управляй им бонусным действием. После четвёртой атаки меч пытается вернуться в руку."
+}

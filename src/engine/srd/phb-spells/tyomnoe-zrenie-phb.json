@@ -1,0 +1,35 @@
+{
+  "id": "tyomnoe-zrenie-phb",
+  "type": "spell",
+  "name": "Тёмное зрение",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного сушёной морковки или агат"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "ranger",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Darkvision",
+  "description": "На время действия заклинания согласное существо, которого вы коснулись, получает тёмное зрение в досягаемости 150 футов."
+}

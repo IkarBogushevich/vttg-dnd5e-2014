@@ -1,0 +1,37 @@
+{
+  "id": "zhestokoe-oruzhie-dlinnyy-luk-dmg",
+  "name": "Жестокое оружие — длинный лук",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 150,
+    "long": 600
+  },
+  "ammunitionType": "arrows",
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-dlinnyy-luk-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к8 (колющий). Обычная дистанция 150 футов, с помехой — до 600 футов. Свойства — боеприпас, двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mountain-dwarf",
+  "key": "mountain-dwarf",
+  "type": "species",
+  "name": "Горный дварф",
+  "nameEn": "Mountain Dwarf",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "strength": 2
+      }
+    },
+    "armorProficiencies": [
+      "light",
+      "medium"
+    ]
+  },
+  "features": [],
+  "parentKey": "dwarf",
+  "sourcePage": 20,
+  "description": "Подраса дварфов. Сила +2. Помимо общих владений дварфа добавь лёгкие и средние доспехи. Само по себе это умение не даёт владения щитами."
+}

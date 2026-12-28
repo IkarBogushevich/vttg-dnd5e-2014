@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "poroshok-chikhaniya-i-udushya-dmg",
+  "name": "Порошок чихания и удушья",
+  "sourceKey": "dmg",
+  "sourcePage": 191,
+  "srcUrl": "poroshok-chikhaniya-i-udushya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Облако в радиусе 30 футов. Дышащие существа проверяют Телосложение Сл 15. При неудаче они недееспособны и задыхаются. Повтори спасбросок в конце хода, пока цель в сознании. «Малое восстановление» снимает эффект."
+}

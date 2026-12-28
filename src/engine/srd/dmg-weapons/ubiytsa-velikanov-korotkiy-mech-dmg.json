@@ -1,0 +1,35 @@
+{
+  "id": "ubiytsa-velikanov-korotkiy-mech-dmg",
+  "name": "Убийца великанов — короткий меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shortsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    },
+    {
+      "formula": "2к6@dmg.piercing@target.type.giant"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-velikanov-korotkiy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. При попадании по великану добавь 2к6 урона оружия. Цель должна пройти спасбросок Силы Сл 15, иначе падает ничком."
+}

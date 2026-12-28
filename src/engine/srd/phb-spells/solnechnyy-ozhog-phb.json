@@ -1,0 +1,33 @@
+{
+  "id": "solnechnyy-ozhog-phb",
+  "type": "spell",
+  "name": "Солнечный ожог",
+  "level": 8,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "огонь и фрагмент солнечного камня"
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Sunburst",
+  "description": "Ослепительный солнечный свет вспыхивает в сфере радиусом 60 футов с центром в точке, выбранной вами в пределах дистанции. Каждое существо в сфере должно совершить спасбросок Телосложения. При провале существо получает 12к6 урона излучением и получает состояние ослеплённый на 1 минуту. При успешном спасброске оно получает половину урона. \nСущество, ослеплённое этим заклинанием, может совершать повторный спасбросок Телосложения в конце каждого своего хода, и при успехе состояние ослеплённый прекращается. \nЭто заклинание рассеивает тьму, созданную любым заклинанием, в своей области действия."
+}

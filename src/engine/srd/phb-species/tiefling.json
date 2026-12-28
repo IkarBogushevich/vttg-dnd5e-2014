@@ -1,0 +1,51 @@
+{
+  "id": "tiefling",
+  "key": "tiefling",
+  "type": "species",
+  "name": "Тифлинг",
+  "nameEn": "Tiefling",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий",
+        "Инфернальный"
+      ]
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "intelligence": 1,
+        "charisma": 2
+      }
+    },
+    "damageDefenses": [
+      {
+        "damageType": "fire",
+        "kind": "resistance"
+      }
+    ],
+    "darkvision": 60
+  },
+  "features": [
+    {
+      "key": "legacy",
+      "name": "Дьявольское наследие",
+      "sourcePage": 43,
+      "description": "Используй Харизму. Сразу доступен заговор «Чудотворство». На 3-м уровне получаешь «Адское возмездие» как заклинание 2-го уровня, на 5-м — «Тьму». Каждое из этих двух заклинаний можно применить раз за продолжительный отдых."
+    }
+  ],
+  "sourcePage": 42,
+  "description": "Интеллект +1, Харизма +2. Тифлинг сопротивляется огню, обладает тёмным зрением 60 футов и знает Инфернальный язык."
+}

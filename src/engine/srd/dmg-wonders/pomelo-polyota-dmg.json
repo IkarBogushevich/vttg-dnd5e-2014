@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "pomelo-polyota-dmg",
+  "name": "Помело полёта",
+  "sourceKey": "dmg",
+  "sourcePage": 191,
+  "srcUrl": "pomelo-polyota-dmg",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Командой подними помело в воздух. Полёт 50 футов при нагрузке до 200 фунтов и 30 при нагрузке до 400. Можно послать помело в знакомое место в пределах мили и позвать обратно."
+}

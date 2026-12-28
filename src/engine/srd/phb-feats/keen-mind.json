@@ -1,0 +1,24 @@
+{
+  "id": "keen-mind",
+  "name": "Отличная память",
+  "nameEn": "Keen Mind",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "intelligence": 1
+      },
+      "maximum": 20
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Интеллект +1. Ты знаешь направление на север, время до заката или рассвета и точно помнишь увиденное и услышанное за прошедший месяц."
+}

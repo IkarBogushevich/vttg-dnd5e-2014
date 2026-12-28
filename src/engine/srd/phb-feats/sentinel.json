@@ -1,0 +1,18 @@
+{
+  "id": "sentinel",
+  "name": "Страж",
+  "nameEn": "Sentinel",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Попадание провоцированной атакой обнуляет скорость до конца хода. Отход не защищает от твоей провоцированной атаки. Если противник в 5 футах бьёт другого без этой черты, можешь реакцией атаковать противника вблизи."
+}

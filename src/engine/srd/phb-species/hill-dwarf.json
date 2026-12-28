@@ -1,0 +1,45 @@
+{
+  "id": "hill-dwarf",
+  "key": "hill-dwarf",
+  "type": "species",
+  "name": "Холмовой дварф",
+  "nameEn": "Hill Dwarf",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "wisdom": 1
+      }
+    }
+  },
+  "features": [
+    {
+      "key": "toughness",
+      "name": "Дварфская выдержка",
+      "featData": {
+        "type": "feat",
+        "modifiers": {
+          "hitPoints": {
+            "perAcquisitionLevel": 1,
+            "perLevelAfterAcquisition": 1
+          }
+        }
+      },
+      "sourcePage": 20,
+      "description": "За каждый уровень персонажа, включая первый, получи дополнительно 1 к максимуму хитов."
+    }
+  ],
+  "parentKey": "dwarf",
+  "sourcePage": 20,
+  "description": "Подраса дварфов. Мудрость +1. Повышенный максимум хитов применяется с первого уровня."
+}

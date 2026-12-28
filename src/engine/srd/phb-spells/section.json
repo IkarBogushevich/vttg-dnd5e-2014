@@ -1,0 +1,39 @@
+{
+  "id": "phb-spells",
+  "name": "Заклинания",
+  "icon": "tabler:sparkles",
+  "dataKind": "spell",
+  "view": {
+    "layout": "filtered",
+    "groupBy": {
+      "path": "level",
+      "format": "spellLevel"
+    },
+    "filters": [
+      {
+        "id": "level",
+        "label": "Круг",
+        "type": "enum",
+        "path": "level",
+        "format": "spellLevel",
+        "style": "badges"
+      },
+      {
+        "id": "class",
+        "label": "Класс",
+        "type": "enum",
+        "path": "classKeys",
+        "format": "spellClass",
+        "style": "list"
+      },
+      {
+        "id": "school",
+        "label": "Школа",
+        "type": "enum",
+        "path": "school",
+        "format": "spellSchool",
+        "style": "list"
+      }
+    ]
+  }
+}

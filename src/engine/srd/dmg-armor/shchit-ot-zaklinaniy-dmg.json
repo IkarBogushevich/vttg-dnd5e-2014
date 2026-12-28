@@ -1,0 +1,41 @@
+{
+  "id": "shchit-ot-zaklinaniy-dmg",
+  "name": "Щит от заклинаний",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shield",
+  "equipmentCategory": "shield",
+  "baseArmorAC": 2,
+  "stealthDisadvantage": false,
+  "sourcePage": 213,
+  "srcUrl": "shchit-ot-zaklinaniy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "shchit-ot-zaklinaniy-dmg-fx1",
+      "name": "Щит от заклинаний",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsMagic",
+        "save.advantage.vsSpell",
+        "attacksAgainst.spell.disadvantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Спасброски от заклинаний и прочей магии идут с преимуществом. Атаки заклинаниями по тебе совершаются с помехой."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "mech-mesti-rapira-dmg",
+  "name": "Меч мести — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-mesti-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Меч +1 с проклятием. С другим оружием атаки совершаются с помехой. Если существо ранит тебя в бою, проверь Мудрость Сл 15. При провале преследуй и атакуй обидчика до разрешения конфликта по условиям проклятия."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-styoganyy-dospekh-psikhicheskaya-energiya-dmg",
+  "name": "Доспех сопротивления — стёганый доспех, психическая энергия",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 8,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "padded",
+  "equipmentCategory": "light",
+  "baseArmorAC": 11,
+  "stealthDisadvantage": true,
+  "maxDexBonus": null,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-styoganyy-dospekh-psikhicheskaya-energiya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-styoganyy-dospekh-psikhicheskaya-energiya-dmg-fx1",
+      "name": "Доспех сопротивления — стёганый доспех, психическая энергия",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.psychic"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (психическая энергия). Делите такой урон пополам с округлением вниз. КД 11 + модификатор Ловкости. Надеть можно за 1 минуту, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

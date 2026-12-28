@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "consumable": true,
+  "id": "svitok-zaklinaniya-zagovor-dmg",
+  "name": "Свиток заклинания — заговор",
+  "sourceKey": "dmg",
+  "sourcePage": 199,
+  "srcUrl": "svitok-zaklinaniya-zagovor-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выбери заклинание из списка своего класса. Сл спасброска 13, бонус атаки +5. Если уровень выше доступного тебе, нужна проверка базовой характеристики заклинаний со Сл 10. Свиток расходуется и при неудаче. Время накладывания обычное, материальные компоненты не требуются."
+}

@@ -1,0 +1,43 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "skarabey-zashchity-dmg",
+  "name": "Скарабей защиты",
+  "sourceKey": "dmg",
+  "sourcePage": 200,
+  "srcUrl": "skarabey-zashchity-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 12,
+    "current": 12,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "skarabey-zashchity-dmg-fx1",
+      "name": "Скарабей защиты",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "save.advantage.vsSpell"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Преимущество на спасброски от заклинаний. За один из 12 зарядов можно заменить провал спасброска от некромантии либо вредоносного эффекта нежити успехом. Когда зарядов больше нет, скарабей рассыпается."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "perchatki-lovli-snaryadov-dmg",
+  "name": "Перчатки ловли снарядов",
+  "sourceKey": "dmg",
+  "sourcePage": 189,
+  "srcUrl": "perchatki-lovli-snaryadov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Когда дальнобойная атака оружием попадает по тебе, реакцией уменьши урон на 1к10 + модификатор Ловкости. Если урон обнулился и есть свободная рука, поймай достаточно маленький снаряд."
+}

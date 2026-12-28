@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "rog-vzryva-dmg",
+  "name": "Рог взрыва",
+  "sourceKey": "dmg",
+  "sourcePage": 197,
+  "srcUrl": "rog-vzryva-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием издай звук в конусе 30 футов. Телосложение Сл 15 защищает от 5к6 звукового урона и глухоты на минуту, при успехе только половина урона. Каждое применение несёт 20% риска взрыва рога с 10к6 огня владельцу."
+}

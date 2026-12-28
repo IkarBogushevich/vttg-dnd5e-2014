@@ -1,0 +1,10 @@
+{
+  "id": "dmg-gifts",
+  "name": "Благословения и чары",
+  "icon": "tabler:sparkles",
+  "dataKind": "feat",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

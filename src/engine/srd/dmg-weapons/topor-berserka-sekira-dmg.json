@@ -1,0 +1,54 @@
+{
+  "id": "topor-berserka-sekira-dmg",
+  "name": "Топор берсерка — секира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 7.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greataxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.slashing"
+    }
+  ],
+  "sourcePage": 208,
+  "srcUrl": "topor-berserka-sekira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "topor-berserka-sekira-dmg-fx1",
+      "name": "Топор берсерка — секира",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "hitPoints.max",
+          "value": "@level",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Топор +1 увеличивает максимум хитов на 1 за каждый уровень. Проклятие привязывает к оружию. При уроне в бою проверь Мудрость Сл 15, иначе придётся нападать на ближайших существ, пока в 60 футах остаются доступные цели."
+}

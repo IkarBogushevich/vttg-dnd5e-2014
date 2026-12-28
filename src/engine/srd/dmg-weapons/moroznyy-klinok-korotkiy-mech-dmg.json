@@ -1,0 +1,51 @@
+{
+  "id": "moroznyy-klinok-korotkiy-mech-dmg",
+  "name": "Морозный клинок — короткий меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shortsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    },
+    {
+      "formula": "1к6@dmg.cold",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 185,
+  "srcUrl": "moroznyy-klinok-korotkiy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "moroznyy-klinok-korotkiy-mech-dmg-fx1",
+      "name": "Морозный клинок — короткий меч",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "При попадании добавь 1к6 холода. Пока держишь меч, получаешь сопротивление огню. Клинок светится на морозе. Раз в час при обнажении можно погасить немагическое пламя в 30 футах."
+}

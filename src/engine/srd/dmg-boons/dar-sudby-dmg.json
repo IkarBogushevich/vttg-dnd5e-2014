@@ -1,0 +1,19 @@
+{
+  "id": "dar-sudby-dmg",
+  "name": "Дар судьбы",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Когда другое видимое существо в пределах 60 футов проверяет характеристику, атакует или делает спасбросок, брось к10 и измени его результат на выпавшее число вверх или вниз. Для повторения нужен короткий или продолжительный отдых."
+}

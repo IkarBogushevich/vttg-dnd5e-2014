@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-kozhanyy-dospekh-zvuk-dmg",
+  "name": "Доспех сопротивления — кожаный доспех, звук",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 10,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "leather",
+  "equipmentCategory": "light",
+  "baseArmorAC": 11,
+  "stealthDisadvantage": false,
+  "maxDexBonus": null,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-kozhanyy-dospekh-zvuk-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-kozhanyy-dospekh-zvuk-dmg-fx1",
+      "name": "Доспех сопротивления — кожаный доспех, звук",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.thunder"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (звук). Делите такой урон пополам с округлением вниз. КД 11 + модификатор Ловкости. Надеть можно за 1 минуту, снять за 1 минуту."
+}

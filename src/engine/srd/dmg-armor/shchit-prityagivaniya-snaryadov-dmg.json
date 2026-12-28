@@ -1,0 +1,23 @@
+{
+  "id": "shchit-prityagivaniya-snaryadov-dmg",
+  "name": "Щит притягивания снарядов",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shield",
+  "equipmentCategory": "shield",
+  "baseArmorAC": 2,
+  "stealthDisadvantage": false,
+  "sourcePage": 213,
+  "srcUrl": "shchit-prityagivaniya-snaryadov-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "С щитом в руке получаешь сопротивление урону дальнобойных атак оружием. Проклятие перенаправляет на тебя такие атаки по целям в пределах 10 футов. Оно действует даже после снятия щита."
+}

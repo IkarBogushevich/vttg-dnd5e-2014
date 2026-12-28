@@ -1,0 +1,32 @@
+{
+  "id": "perst-smerti-phb",
+  "type": "spell",
+  "name": "Перст смерти",
+  "level": 7,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Finger of Death",
+  "description": "Вы высвобождаете негативную энергию в сторону существа, которое видите в пределах дистанции. Цель совершает спасбросок Телосложения, получая 7к8 + 30 урона некротической энергией при провале или половину этого урона при успешном спасброске. \nГуманоид, убитый этим заклинанием, восстаёт в начале вашего следующего хода как зомби (см. приложение Б), который подчиняется вашим вербальным приказам."
+}

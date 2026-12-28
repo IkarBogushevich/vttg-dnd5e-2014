@@ -1,0 +1,50 @@
+{
+  "id": "moroznyy-klinok-rapira-dmg",
+  "name": "Морозный клинок — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    },
+    {
+      "formula": "1к6@dmg.cold",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 185,
+  "srcUrl": "moroznyy-klinok-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "moroznyy-klinok-rapira-dmg-fx1",
+      "name": "Морозный клинок — рапира",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "При попадании добавь 1к6 холода. Пока держишь меч, получаешь сопротивление огню. Клинок светится на морозе. Раз в час при обнажении можно погасить немагическое пламя в 30 футах."
+}

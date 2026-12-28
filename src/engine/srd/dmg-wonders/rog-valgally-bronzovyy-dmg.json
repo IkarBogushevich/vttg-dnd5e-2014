@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "rog-valgally-bronzovyy-dmg",
+  "name": "Рог Валгаллы — бронзовый",
+  "sourceKey": "dmg",
+  "sourcePage": 197,
+  "srcUrl": "rog-valgally-bronzovyy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием призови в 60 футах 4к4 + 4 берсерков на час. Нужно владение всеми средними доспехами. Если условие не выполнено, они нападут на тебя. Повторное применение через 7 дней."
+}

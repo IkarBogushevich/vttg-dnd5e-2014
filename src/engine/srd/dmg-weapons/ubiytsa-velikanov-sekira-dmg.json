@@ -1,0 +1,35 @@
+{
+  "id": "ubiytsa-velikanov-sekira-dmg",
+  "name": "Убийца великанов — секира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 7.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greataxe",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.slashing"
+    },
+    {
+      "formula": "2к6@dmg.slashing@target.type.giant"
+    }
+  ],
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-velikanov-sekira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. При попадании по великану добавь 2к6 урона оружия. Цель должна пройти спасбросок Силы Сл 15, иначе падает ничком."
+}

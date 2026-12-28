@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "brosh-zashchity-dmg",
+  "name": "Брошь защиты",
+  "sourceKey": "dmg",
+  "sourcePage": 151,
+  "srcUrl": "brosh-zashchity-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "brosh-zashchity-dmg-fx1",
+      "name": "Брошь защиты",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.force"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Носитель сопротивляется силовому урону. «Волшебная стрела» не причиняет ему урона."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "podkovy-vetra-dmg",
+  "name": "Подковы ветра",
+  "sourceKey": "dmg",
+  "sourcePage": 190,
+  "srcUrl": "podkovy-vetra-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "В полном комплекте животное идёт на высоте до 4 дюймов над землёй или жидкостью, не оставляет следов и может без истощения идти до 12 часов в сутки."
+}

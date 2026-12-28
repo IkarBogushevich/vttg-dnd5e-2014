@@ -1,0 +1,57 @@
+{
+  "id": "svet-phb",
+  "type": "spell",
+  "name": "Свет",
+  "level": 0,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": true,
+    "materialDescription": "светлячок или фосфоресцирующий мох"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "object",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "sourcePage": 274,
+  "activeEffects": [
+    {
+      "id": "svet",
+      "name": "Свет",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbsvet",
+      "light": {
+        "bright": 20,
+        "dim": 20
+      }
+    }
+  ],
+  "nameEn": "Light",
+  "description": "Предмет испускает яркий свет в радиусе 20 футов и тусклый ещё на 20. Если враг держит предмет, он вправе пройти спасбросок Ловкости."
+}

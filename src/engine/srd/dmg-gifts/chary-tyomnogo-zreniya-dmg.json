@@ -1,0 +1,19 @@
+{
+  "id": "chary-tyomnogo-zreniya-dmg",
+  "name": "Чары тёмного зрения",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Доступны три применения «Тёмного зрения». Каждое занимает действие и не требует компонентов. После третьего чары исчерпаны."
+}

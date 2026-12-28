@@ -1,0 +1,32 @@
+{
+  "id": "molot-plus-1-dmg",
+  "name": "Молот +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 10.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "maul",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "molot-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 2к6 (дробящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

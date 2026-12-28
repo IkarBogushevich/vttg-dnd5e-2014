@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-podvodnogo-dykhaniya-dmg",
+  "name": "Зелье подводного дыхания",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-podvodnogo-dykhaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "В течение часа можно дышать под водой. Для скорости плавания используй обычные правила своего персонажа."
+}

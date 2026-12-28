@@ -1,0 +1,54 @@
+{
+  "id": "posokh-moroza-dmg",
+  "name": "Посох мороза",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 194,
+  "srcUrl": "posokh-moroza-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+4"
+  },
+  "activeEffects": [
+    {
+      "id": "posokh-moroza-dmg-fx1",
+      "name": "Посох мороза",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.cold"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "В руке даёт сопротивление холоду. За действие доступны «Туманное облако» за 1 заряд, «Град» или «Стена льда» за 4 и «Конус холода» за 5. Применяй свою Сл заклинаний."
+}

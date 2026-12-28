@@ -1,0 +1,53 @@
+{
+  "id": "zashchita-ot-oruzhiya-phb",
+  "type": "spell",
+  "name": "Защита от оружия",
+  "level": 0,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "round",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 227,
+  "durationTracking": true,
+  "activeEffects": [
+    {
+      "id": "zashchita-ot-oruzhiya",
+      "name": "Защита от оружия",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "turn",
+        "turnAnchor": "carrier",
+        "turnTiming": "end"
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbzashchitaotoruzhiya"
+    }
+  ],
+  "description": "До конца следующего хода вы получаете сопротивление рубящему, колющему и дробящему урону от атак оружием."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "yazyki-phb",
+  "type": "spell",
+  "name": "Языки",
+  "level": 3,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": true,
+    "materialDescription": "маленькая глиняная модель зиккурата"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Tongues",
+  "description": "Это заклинание дарует существу, которого вы касаетесь, способность понимать буквальный смысл всех услышанных речей или увиденных жестов на любых языках. Более того, если цель общается словами или жестами, то любое существо, которое знает хотя бы 1 язык, сможет понять её, если может слышать речь или видеть жесты."
+}

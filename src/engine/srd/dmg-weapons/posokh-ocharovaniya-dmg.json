@@ -1,0 +1,38 @@
+{
+  "id": "posokh-ocharovaniya-dmg",
+  "name": "Посох очарования",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 195,
+  "srcUrl": "posokh-ocharovaniya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 10,
+    "current": 10,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к8+2"
+  },
+  "automationStatus": "partial",
+  "description": "За заряд примени «Очарование личности», «Приказ» или «Понимание языков». Посох также помогает отразить направленную на тебя магию школы Очарования. Отдельно отмечай возможность заменить провал спасброска успехом."
+}

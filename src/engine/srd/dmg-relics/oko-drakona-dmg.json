@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "oko-drakona-dmg",
+  "name": "Око Дракона",
+  "sourceKey": "dmg",
+  "sourcePage": 225,
+  "srcUrl": "oko-drakona-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "artifact",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+3"
+  },
+  "automationStatus": "partial",
+  "description": "При настройке пройди проверку Харизмы Сл 15, иначе Око очарует тебя. Запас 7 зарядов, Сл заклинаний 18. Дневной свет стоит 1 заряд, защита от смерти — 2, лечение ран 5-го уровня и наблюдение — по 3. Раз в час действием можешь заставить злых драконов в 40 милях лететь к Оку. После прибытия они вполне могут атаковать."
+}

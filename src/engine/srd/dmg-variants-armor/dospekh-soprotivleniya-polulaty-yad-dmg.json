@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-polulaty-yad-dmg",
+  "name": "Доспех сопротивления — полулаты, яд",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 40,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "half-plate",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 15,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-polulaty-yad-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-polulaty-yad-dmg-fx1",
+      "name": "Доспех сопротивления — полулаты, яд",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.poison"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (яд). Делите такой урон пополам с округлением вниз. КД 15 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "dospekh-agatisa-phb",
+  "type": "spell",
+  "name": "Доспех агатиса",
+  "level": 1,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "чашка воды"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Даёт 5 временных хитов. Пока они держатся, попавший по вам вблизи противник получает 5 урона холодом. Оба значения растут на 5 за круг."
+}

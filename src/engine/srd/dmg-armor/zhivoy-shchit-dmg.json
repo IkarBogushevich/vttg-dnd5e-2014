@@ -1,0 +1,23 @@
+{
+  "id": "zhivoy-shchit-dmg",
+  "name": "Живой щит",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shield",
+  "equipmentCategory": "shield",
+  "baseArmorAC": 2,
+  "stealthDisadvantage": false,
+  "sourcePage": 162,
+  "srcUrl": "zhivoy-shchit-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Бонусным действием отпусти щит по команде. До 1 минуты он защищает тебя, оставляя обе руки свободными. Щит падает при недееспособности, смерти или досрочном завершении бонусным действием."
+}

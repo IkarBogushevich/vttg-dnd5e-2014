@@ -1,0 +1,40 @@
+{
+  "id": "lechashchee-slovo-phb",
+  "type": "spell",
+  "name": "Лечащее слово",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "basic",
+  "damageParts": [
+    {
+      "formula": "1к4@heal+@mod.spell"
+    }
+  ],
+  "scaling": {
+    "additionalDice": "1к4"
+  },
+  "nameEn": "Healing Word",
+  "description": "Выберите видимую живую цель. Она восстанавливает 1к4 хитов плюс модификатор вашей заклинательной характеристики. За каждый круг ячейки сверх первого добавляйте 1к4."
+}

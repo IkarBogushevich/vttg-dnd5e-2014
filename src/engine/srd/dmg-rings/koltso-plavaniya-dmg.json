@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-plavaniya-dmg",
+  "name": "Кольцо плавания",
+  "sourceKey": "dmg",
+  "sourcePage": 175,
+  "srcUrl": "koltso-plavaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "koltso-plavaniya-dmg-fx1",
+      "name": "Кольцо плавания",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "movement.swim",
+          "value": "40",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока кольцо надето, твоя скорость плавания равна 40 футам."
+}

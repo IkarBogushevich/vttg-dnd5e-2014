@@ -1,0 +1,33 @@
+{
+  "id": "leomundova-khizhina-phb",
+  "type": "spell",
+  "name": "Леомундова хижина",
+  "level": 3,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "маленькая кристаллическая бусина"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (полусфера с радиусом 10 футов)",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Tiny Hut",
+  "description": "Неподвижный купол радиусом 10 футов укрывает вас и спутников. Посторонние и заклинания не могут пройти сквозь стену."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "tma-phb",
+  "type": "spell",
+  "name": "Тьма",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": true,
+    "materialDescription": "мех летучей мыши и либо капля дёгтя, либо фрагмент угля"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Darkness",
+  "description": "Магическая тьма радиусом 15 футов огибает углы. Обычное тёмное зрение и немагические источники света её не преодолевают. Источник на предмете можно полностью закрыть непрозрачным материалом. При пересечении с заклинанием света до 2-го уровня включительно оно рассеивается."
+}

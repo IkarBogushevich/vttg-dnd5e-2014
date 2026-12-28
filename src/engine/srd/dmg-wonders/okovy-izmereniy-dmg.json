@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "okovy-izmereniy-dmg",
+  "name": "Оковы измерений",
+  "sourceKey": "dmg",
+  "sourcePage": 186,
+  "srcUrl": "okovy-izmereniy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Закрепи действием на недееспособной цели Маленького, Среднего или Большого размера. Оковы запрещают телепортацию и межплановый переход. Раз в 30 дней можно попытаться сломать их проверкой Силы Сл 30."
+}

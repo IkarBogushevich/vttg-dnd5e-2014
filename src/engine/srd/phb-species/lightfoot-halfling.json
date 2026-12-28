@@ -1,0 +1,36 @@
+{
+  "id": "lightfoot-halfling",
+  "key": "lightfoot-halfling",
+  "type": "species",
+  "name": "Легконогий полурослик",
+  "nameEn": "Lightfoot Halfling",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "small"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "charisma": 1
+      }
+    }
+  },
+  "features": [
+    {
+      "key": "stealth",
+      "name": "Естественная скрытность",
+      "sourcePage": 28,
+      "description": "Если от наблюдателя тебя закрывает только существо хотя бы на одну категорию крупнее, попытка Скрытности всё равно возможна."
+    }
+  ],
+  "parentKey": "halfling",
+  "sourcePage": 28,
+  "description": "Подраса полуросликов. Харизма +1. В толпе или бою союзник крупнее тебя может стать укрытием для попытки спрятаться."
+}

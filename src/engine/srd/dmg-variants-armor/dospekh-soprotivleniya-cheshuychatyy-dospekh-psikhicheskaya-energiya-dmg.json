@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-cheshuychatyy-dospekh-psikhicheskaya-energiya-dmg",
+  "name": "Доспех сопротивления — чешуйчатый доспех, психическая энергия",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 45,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scale-mail",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-cheshuychatyy-dospekh-psikhicheskaya-energiya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-cheshuychatyy-dospekh-psikhicheskaya-energiya-dmg-fx1",
+      "name": "Доспех сопротивления — чешуйчатый доспех, психическая энергия",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.psychic"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (психическая энергия). Делите такой урон пополам с округлением вниз. КД 14 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

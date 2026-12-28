@@ -1,0 +1,33 @@
+{
+  "id": "psevdozhizn-phb",
+  "type": "spell",
+  "name": "Псевдожизнь",
+  "level": 1,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "небольшое количество алкоголя или дистиллированного спирта"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "False Life",
+  "description": "На час получи 1к4 + 4 временных хита. За каждый уровень ячейки выше 1-го прибавь ещё 5 временных хитов. Два запаса временных хитов не складываются."
+}

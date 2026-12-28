@@ -1,0 +1,24 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "udobnyy-ryukzak-khevarda-dmg",
+  "name": "Удобный рюкзак Хеварда",
+  "sourceKey": "dmg",
+  "sourcePage": 209,
+  "srcUrl": "udobnyy-ryukzak-khevarda-dmg",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "container": {
+    "capacityWeight": 120,
+    "weightless": true
+  },
+  "automationStatus": "manual",
+  "description": "Основной карман вмещает 80 фунтов, два боковых — по 20. Весь рюкзак весит 5 фунтов. Нужный предмет оказывается сверху, достать его можно действием. Опасно совмещать с другими внепространственными хранилищами."
+}

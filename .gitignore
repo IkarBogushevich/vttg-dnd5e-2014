@@ -11,3 +11,6 @@
 AGENTS.md
 .codex/
 .agents/
+
+/.local/
+/.worktrees/

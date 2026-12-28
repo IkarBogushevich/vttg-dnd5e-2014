@@ -1,0 +1,52 @@
+{
+  "id": "oruzhie-preduprezhdeniya-lyogkiy-molot-dmg",
+  "name": "Оружие предупреждения — лёгкий молот",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "light-hammer",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-lyogkiy-molot-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-lyogkiy-molot-dmg-fx1",
+      "name": "Оружие предупреждения — лёгкий молот",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к4 (дробящий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — лёгкое, метательное."
+}

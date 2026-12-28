@@ -1,0 +1,32 @@
+{
+  "id": "boevoy-posokh-plus-2-dmg",
+  "name": "Боевой посох +2",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "boevoy-posokh-plus-2-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +2 и к броску атаки, и к урону. Урон 1к6 или 1к8 при хвате двумя руками (дробящий). Свойства — универсальное."
+}

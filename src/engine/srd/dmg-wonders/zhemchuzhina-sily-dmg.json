@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "zhemchuzhina-sily-dmg",
+  "name": "Жемчужина силы",
+  "sourceKey": "dmg",
+  "sourcePage": 162,
+  "srcUrl": "zhemchuzhina-sily-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Раз до следующего рассвета действием восстанови потраченную ячейку. Если выбрана ячейка 4-го уровня или выше, вместо неё возвращается ячейка 3-го уровня."
+}

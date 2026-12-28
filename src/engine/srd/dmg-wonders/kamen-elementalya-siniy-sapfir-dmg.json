@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-elementalya-siniy-sapfir-dmg",
+  "name": "Камень элементаля — Синий сапфир",
+  "sourceKey": "dmg",
+  "sourcePage": 168,
+  "srcUrl": "kamen-elementalya-siniy-sapfir-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Разломи камень действием, чтобы однократно призвать связанного с ним элементаля. Сапфир даёт воздух, бриллиант землю, корунд огонь, изумруд воду. Поддерживай концентрацию по правилам «Призыва элементаля»."
+}

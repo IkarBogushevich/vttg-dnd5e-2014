@@ -1,0 +1,33 @@
+{
+  "id": "otrazheniya-phb",
+  "type": "spell",
+  "name": "Отражения",
+  "level": 2,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Mirror Image",
+  "description": "Три иллюзорные копии вас появляются в вашем пространстве. Пока заклинание действует, копии движутся вместе с вами и повторяют ваши действия, перемещаясь так, что невозможно определить, какое изображение настоящее. \nКаждый раз, когда существо попадает по вам атакой во время действия заклинания, бросайте к6 за каждую из оставшихся копий. Если на любом из к6 выпадает 3 или больше, то одна из копий получает удар вместо вас, и копия уничтожается. В противном случае, копии игнорируют весь остальной урон и эффекты. Заклинание заканчивается, когда все 3 копии уничтожены. \nСущество не подвержено этому заклинанию, если оно в состоянии ослеплённый, имеет слепое зрение или истинное зрение."
+}

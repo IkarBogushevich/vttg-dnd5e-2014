@@ -1,0 +1,30 @@
+{
+  "id": "mech-raneniya-rapira-dmg",
+  "name": "Меч ранения — рапира",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "rapier",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 184,
+  "srcUrl": "mech-raneniya-rapira-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Причинённый мечом урон лечится только отдыхом. Раз за ход при попадании можно открыть рану. В начале своего хода цель получает 1к4 некротического урона за каждую рану, затем проверяет Телосложение Сл 15 для их закрытия. Действием можно помочь проверкой Медицины Сл 15."
+}

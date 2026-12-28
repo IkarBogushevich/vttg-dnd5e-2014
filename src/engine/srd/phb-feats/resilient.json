@@ -1,0 +1,29 @@
+{
+  "id": "resilient",
+  "name": "Устойчивый",
+  "nameEn": "Resilient",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "choices": [
+      {
+        "key": "ability",
+        "type": "savingThrow",
+        "count": 1
+      }
+    ],
+    "abilityScoreIncrease": {
+      "fromChoiceKey": "ability",
+      "maximum": 20
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Выбери одну характеристику. Увеличь её на 1 и получи владение соответствующими спасбросками."
+}

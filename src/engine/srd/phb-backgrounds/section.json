@@ -1,0 +1,10 @@
+{
+  "id": "phb-backgrounds",
+  "name": "Предыстории",
+  "icon": "tabler:book",
+  "dataKind": "background",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

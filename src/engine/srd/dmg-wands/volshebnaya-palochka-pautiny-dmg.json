@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-pautiny-dmg",
+  "name": "Волшебная палочка паутины",
+  "sourceKey": "dmg",
+  "sourcePage": 154,
+  "srcUrl": "volshebnaya-palochka-pautiny-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "Действием за 1 заряд создай «Паутину» со Сл спасброска 15. Для удержания области требуется концентрация."
+}

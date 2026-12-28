@@ -1,0 +1,31 @@
+{
+  "id": "kleymyashchaya-kara-phb",
+  "type": "spell",
+  "name": "Клеймящая кара",
+  "level": 2,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Branding Smite",
+  "description": "Попадание оружием добавляет 2к6 урона излучением. Цель становится заметной и не может пользоваться невидимостью."
+}

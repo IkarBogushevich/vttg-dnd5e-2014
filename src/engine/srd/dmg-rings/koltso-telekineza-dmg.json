@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-telekineza-dmg",
+  "name": "Кольцо телекинеза",
+  "sourceKey": "dmg",
+  "sourcePage": 177,
+  "srcUrl": "koltso-telekineza-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Можно по желанию накладывать «Телекинез», но перемещать только предметы, которые никто не носит и не держит."
+}

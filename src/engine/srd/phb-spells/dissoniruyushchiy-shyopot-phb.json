@@ -1,0 +1,29 @@
+{
+  "id": "dissoniruyushchiy-shyopot-phb",
+  "type": "spell",
+  "name": "Диссонирующий шёпот",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "При провале Мудрости цель получает 3к6 психического урона и тратит доступную реакцию на бегство. Успех уменьшает урон вдвое и отменяет движение."
+}

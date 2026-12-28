@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-padayushchikh-zvyozd-dmg",
+  "name": "Кольцо падающих звёзд",
+  "sourceKey": "dmg",
+  "sourcePage": 175,
+  "srcUrl": "koltso-padayushchikh-zvyozd-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 6,
+    "current": 6,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6"
+  },
+  "automationStatus": "partial",
+  "description": "В сумраке и темноте можно накладывать «Свет» и «Пляшущие огоньки». Расходуй заряды на «Огонь фей», шаровые молнии или падающие звёзды. Вместимость 6, на закате верни 1к6 зарядов."
+}

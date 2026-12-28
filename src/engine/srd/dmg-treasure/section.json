@@ -1,0 +1,10 @@
+{
+  "id": "dmg-treasure",
+  "name": "Сокровища и правила предметов",
+  "icon": "tabler:book",
+  "dataKind": "glossary",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

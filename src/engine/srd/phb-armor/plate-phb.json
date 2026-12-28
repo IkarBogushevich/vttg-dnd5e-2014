@@ -1,0 +1,22 @@
+{
+  "id": "plate-phb",
+  "name": "Латы",
+  "nameEn": "Plate",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 65,
+  "cost": "1500 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "plate",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 18,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 15,
+  "sourcePage": 145,
+  "description": "КД 18 без поправки за Ловкость. Надеть можно за 10 минут, снять за 5 минут. При Силе ниже 15 скорость снижается на 10 футов, если у персонажа нет подходящего исключения. Проверки Скрытности в этом доспехе идут с помехой."
+}

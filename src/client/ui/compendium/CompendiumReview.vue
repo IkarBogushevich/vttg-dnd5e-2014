@@ -192,8 +192,10 @@
       sections.value = [];
       const packs = await loadCompendiumManifests(props.socket);
       if (token !== generation) return;
+      const bundledId = 'ikarushka-2014';
+      const useBundle = packs.some(p => p.id === bundledId) && !books.every(id => packs.some(p => p.id === id));
       for (const pack of packs) {
-        if (!books.includes(pack.id)) continue;
+        if (useBundle ? pack.id !== bundledId : !books.includes(pack.id)) continue;
         for (const node of leaves(pack.tree)) {
           if (!node.dataFile) continue;
           status.value = 'Загрузка раздела ' + node.dataFile;
@@ -209,13 +211,20 @@
               if (!errors.value.includes(issue)) errors.value.push(issue);
               continue;
             }
-            const key = pack.id + '/' + kind + '/' + (entry.id || entry.key);
+            const book = useBundle ? entry.sourceKey + '-2014' : pack.id;
+            const key = book + '/' + kind + '/' + (entry.id || entry.key);
             if (lookup.has(key)) errors.value.push('Повтор ключа ' + key);
-            lookup.set(key, card(pack.id, kind, entry));
+            lookup.set(key, { ...card(pack.id, kind, entry), book });
           }
         }
       }
       const all = [...lookup.values()];
+      if (useBundle) {
+        const expected = { 'phb-2014': 497, 'dmg-2014': 1068 };
+        for (const [book, n] of Object.entries(expected)) {
+          if (all.filter(c => c.book === book).length !== n) errors.value.push('Неполный раздел ' + book);
+        }
+      }
       try {
         checks.value = checkLocalRules(all.filter(c => c.book === 'phb-2014').map(c => c.entry));
       } catch (e) { errors.value.push('Механики — ' + String(e).slice(0,150)); }
@@ -224,7 +233,13 @@
       }
       for (let i = 0; i < all.length;) {
         if (generation !== token) return;
-        const group = all.slice(i, i + (all[i].kind === 'class' ? 1 : 5));
+        // A class mounts all its subclasses. Keep it separate so a render error
+        // does not flag unrelated neighbours in the same frame.
+        let end = i + 1;
+        if (all[i].kind !== 'class') {
+          while (end < all.length && end < i + 5 && all[end].kind !== 'class') end++;
+        }
+        const group = all.slice(i, end);
         renderingError = '';
         status.value = 'Проверено ' + i + ' из ' + all.length + ' · ' + group[0].entry.name;
         current.value = group;
@@ -274,7 +289,7 @@
   <div class="flex min-h-0 flex-1 flex-col gap-2 p-3">
     <div class="flex flex-wrap items-center gap-2">
       <strong>Проверка карточек · 2014</strong>
-      <UButton v-if="!running" size="sm" @click="run">Проверить обе книги</UButton>
+      <UButton v-if="!running" size="sm" @click="run">Проверить карточки</UButton>
       <UButton v-else size="sm" @click="stop">Остановить</UButton>
       <UButton v-if="records.length && !running" size="sm" variant="outline" @click="save">Скачать отчёт</UButton>
       <UButton size="sm" color="neutral" variant="ghost" @click="$emit('close')">К списку</UButton>

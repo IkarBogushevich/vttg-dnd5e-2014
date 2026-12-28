@@ -1,0 +1,30 @@
+{
+  "id": "mnozhestvennoe-polnoe-istselenie-phb",
+  "type": "spell",
+  "name": "Множественное полное исцеление",
+  "level": 9,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Mass Heal",
+  "description": "Поток исцеляющей энергии исходит от вас к существам вокруг вас. Вы восстанавливаете до 700 хитов, распределяя их по вашему выбору среди любого числа существ, которых вы видите в пределах дистанции. У существ, исцелённых этим заклинанием, также снимаются состояния ослеплённый, оглохший и отравленный."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "rog-valgally-latunnyy-dmg",
+  "name": "Рог Валгаллы — латунный",
+  "sourceKey": "dmg",
+  "sourcePage": 197,
+  "srcUrl": "rog-valgally-latunnyy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием призови в 60 футах 3к4 + 3 берсерков на час. Нужно владение всем простым оружием. Если условие не выполнено, они нападут на тебя. Повторное применение через 7 дней."
+}

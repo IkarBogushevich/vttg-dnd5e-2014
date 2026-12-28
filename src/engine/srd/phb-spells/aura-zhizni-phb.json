@@ -1,0 +1,30 @@
+{
+  "id": "aura-zhizni-phb",
+  "type": "spell",
+  "name": "Аура жизни",
+  "level": 4,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (30-футовый радиус)",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Союзники в радиусе 30 футов получают сопротивление некротическому урону и защиту максимума хитов. Живой союзник с нулём хитов в начале своего хода восстанавливает 1 хит."
+}

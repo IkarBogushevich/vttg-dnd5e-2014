@@ -1,0 +1,29 @@
+{
+  "id": "zhezl-velichestvennoy-moshchi-dmg",
+  "name": "Жезл величественной мощи",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "mace",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 160,
+  "srcUrl": "zhezl-velichestvennoy-moshchi-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Базовая форма — булава +3. Кнопками меняй форму на пылающий клинок, топор +3, копьё +3, лестницу или таран, либо определяй направление и глубину. Отдельно учитывай разовые силы поглощения жизни, паралича и ужаса со Сл 17."
+}

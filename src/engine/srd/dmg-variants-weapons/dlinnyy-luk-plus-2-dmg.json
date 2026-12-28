@@ -1,0 +1,38 @@
+{
+  "id": "dlinnyy-luk-plus-2-dmg",
+  "name": "Длинный лук +2",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 150,
+    "long": 600
+  },
+  "ammunitionType": "arrows",
+  "sourcePage": 186,
+  "srcUrl": "dlinnyy-luk-plus-2-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +2 и к броску атаки, и к урону. Урон 1к8 (колющий). Обычная дистанция 150 футов, с помехой — до 600 футов. Свойства — боеприпас, двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "studded-leather-phb",
+  "name": "Проклёпанная кожа",
+  "nameEn": "Studded Leather",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 13,
+  "cost": "45 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "studded-leather",
+  "equipmentCategory": "light",
+  "baseArmorAC": 12,
+  "stealthDisadvantage": false,
+  "maxDexBonus": null,
+  "sourcePage": 145,
+  "description": "КД 12 + модификатор Ловкости. Надеть можно за 1 минуту, снять за 1 минуту."
+}

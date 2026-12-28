@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "consumable": true,
+  "id": "svitok-zaklinaniya-9-uroven-dmg",
+  "name": "Свиток заклинания — 9 уровень",
+  "sourceKey": "dmg",
+  "sourcePage": 199,
+  "srcUrl": "svitok-zaklinaniya-9-uroven-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выбери заклинание из списка своего класса. Сл спасброска 19, бонус атаки +11. Если уровень выше доступного тебе, нужна проверка базовой характеристики заклинаний со Сл 19. Свиток расходуется и при неудаче. Время накладывания обычное, материальные компоненты не требуются."
+}

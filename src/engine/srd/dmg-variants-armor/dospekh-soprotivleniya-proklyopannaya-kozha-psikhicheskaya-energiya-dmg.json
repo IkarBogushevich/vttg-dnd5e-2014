@@ -1,0 +1,40 @@
+{
+  "id": "dospekh-soprotivleniya-proklyopannaya-kozha-psikhicheskaya-energiya-dmg",
+  "name": "Доспех сопротивления — проклёпанная кожа, психическая энергия",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 13,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "studded-leather",
+  "equipmentCategory": "light",
+  "baseArmorAC": 12,
+  "stealthDisadvantage": false,
+  "maxDexBonus": null,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-soprotivleniya-proklyopannaya-kozha-psikhicheskaya-energiya-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-soprotivleniya-proklyopannaya-kozha-psikhicheskaya-energiya-dmg-fx1",
+      "name": "Доспех сопротивления — проклёпанная кожа, психическая энергия",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.psychic"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый доспех даёт сопротивление выбранному виду урона (психическая энергия). Делите такой урон пополам с округлением вниз. КД 12 + модификатор Ловкости. Надеть можно за 1 минуту, снять за 1 минуту."
+}

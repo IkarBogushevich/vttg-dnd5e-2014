@@ -1,0 +1,72 @@
+{
+  "id": "variant-human",
+  "key": "variant-human",
+  "type": "species",
+  "name": "Альтернативный человек",
+  "nameEn": "Variant Human",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий"
+      ],
+      "choices": {
+        "count": 1,
+        "from": [
+          "Общий",
+          "Дварфийский",
+          "Эльфийский",
+          "Гномский",
+          "Полуросликовский",
+          "Оркский",
+          "Гигантский",
+          "Гоблинский",
+          "Драконий",
+          "Небесный",
+          "Инфернальный",
+          "Абиссальный",
+          "Глубинная речь",
+          "Первоязык",
+          "Сильван",
+          "Подземный"
+        ]
+      }
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "choice": {
+        "amount": 1,
+        "count": 2
+      }
+    },
+    "choices": [
+      {
+        "key": "skill",
+        "type": "skill",
+        "count": 1,
+        "label": "Навык"
+      }
+    ]
+  },
+  "features": [
+    {
+      "key": "variant-asi",
+      "name": "Увеличение характеристик",
+      "sourcePage": 31,
+      "description": "Выбери две разные характеристики и добавь каждой по 1."
+    }
+  ],
+  "sourcePage": 31,
+  "description": "Вариант для столов, где используются черты. Выбери одну черту, один навык и второй язык помимо Общего. Обычная прибавка ко всем характеристикам заменяется приведённым ниже выбором."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "vysshaya-nevidimost-phb",
+  "type": "spell",
+  "name": "Высшая невидимость",
+  "level": 4,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Greater Invisibility",
+  "description": "Существо, которого вы коснулись, получает состояние невидимый до окончания длительности заклинания."
+}

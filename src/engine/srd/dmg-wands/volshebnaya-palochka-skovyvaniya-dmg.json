@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-skovyvaniya-dmg",
+  "name": "Волшебная палочка сковывания",
+  "sourceKey": "dmg",
+  "sourcePage": 155,
+  "srcUrl": "volshebnaya-palochka-skovyvaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "Действием можно потратить 2 заряда на «Удержание личности» либо 5 на «Удержание чудовища», Сл 17. За 1 заряд реакцией получи преимущество на спасбросок от паралича или опутывания либо на попытку выйти из захвата."
+}

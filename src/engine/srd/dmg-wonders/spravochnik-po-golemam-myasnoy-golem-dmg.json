@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "spravochnik-po-golemam-myasnoy-golem-dmg",
+  "name": "Справочник по големам — мясной голем",
+  "sourceKey": "dmg",
+  "sourcePage": 201,
+  "srcUrl": "spravochnik-po-golemam-myasnoy-golem-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Для создания нужны как минимум две ячейки 5-го уровня. Для варианта «мясной голем» приготовь 50 000 зм и выдели 60 дней работы. По окончании книга сгорает. Её пепел оживляет голема."
+}

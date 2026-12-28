@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "khrustalnyy-shar-chteniya-mysley-dmg",
+  "name": "Хрустальный шар чтения мыслей",
+  "sourceKey": "dmg",
+  "sourcePage": 210,
+  "srcUrl": "khrustalnyy-shar-chteniya-mysley-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Смотри через «Наблюдение» со Сл 17. Через сенсор можно дополнительно читать мысли видимых существ в радиусе 30 футов от него без отдельной концентрации на чтении."
+}

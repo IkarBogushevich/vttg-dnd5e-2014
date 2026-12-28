@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-komandovaniya-vodyanymi-elementalyami-dmg",
+  "name": "Кольцо командования водяными элементалями",
+  "sourceKey": "dmg",
+  "sourcePage": 174,
+  "srcUrl": "koltso-komandovaniya-vodyanymi-elementalyami-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 5,
+    "current": 5,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к4+1"
+  },
+  "automationStatus": "partial",
+  "description": "Даёт преимущество против водяных элементалей, позволяет ими управлять и ходить по воде. Победа над водяным элементалем при настройке открывает подводное дыхание, плавание, Акван и дополнительные водные заклинания."
+}

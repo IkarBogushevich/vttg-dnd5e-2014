@@ -1,0 +1,40 @@
+{
+  "id": "shchit-chasovogo-dmg",
+  "name": "Щит часового",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shield",
+  "equipmentCategory": "shield",
+  "baseArmorAC": 2,
+  "stealthDisadvantage": false,
+  "sourcePage": 213,
+  "srcUrl": "shchit-chasovogo-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "shchit-chasovogo-dmg-fx1",
+      "name": "Щит часового",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage",
+        "skill.perception.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока щит в руке, бросай инициативу и проверки Мудрости (Восприятие) с преимуществом."
+}

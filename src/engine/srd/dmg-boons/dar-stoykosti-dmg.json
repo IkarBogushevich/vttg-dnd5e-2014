@@ -1,0 +1,40 @@
+{
+  "id": "dar-stoykosti-dmg",
+  "name": "Дар стойкости",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "dar-stoykosti-dmg-fx1",
+      "name": "Дар стойкости",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "hitPoints.max",
+          "value": "40",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Увеличь максимум хитов персонажа на 40. Этот дар меняет верхний предел независимо от уровня и Телосложения."
+}

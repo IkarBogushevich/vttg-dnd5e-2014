@@ -1,0 +1,32 @@
+{
+  "id": "ochishchenie-pishchi-i-pitya-phb",
+  "type": "spell",
+  "name": "Очищение пищи и питья",
+  "level": 1,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 10,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Purify Food and Drink",
+  "description": "Вы очищаете немагическую пищу и питьё в сфере с радиусом 5 футов с центром в пределах дистанции от яда и гнили."
+}

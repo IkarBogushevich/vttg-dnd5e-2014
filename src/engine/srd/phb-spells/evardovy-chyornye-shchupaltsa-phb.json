@@ -1,0 +1,31 @@
+{
+  "id": "evardovy-chyornye-shchupaltsa-phb",
+  "type": "spell",
+  "name": "Эвардовы чёрные щупальца",
+  "level": 4,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "фрагмент щупальца гигантского кальмара или осьминога"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Black Tentacles",
+  "description": "Зона 20 на 20 футов становится труднопроходимой. Щупальца опутывают и причиняют 3к6 дробящего урона при провале спасброска Ловкости."
+}

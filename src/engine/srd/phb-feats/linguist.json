@@ -1,0 +1,31 @@
+{
+  "id": "linguist",
+  "name": "Языковед",
+  "nameEn": "Linguist",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "intelligence": 1
+      },
+      "maximum": 20
+    },
+    "choices": [
+      {
+        "key": "languages",
+        "type": "language",
+        "count": 3
+      }
+    ]
+  },
+  "automationStatus": "partial",
+  "description": "Интеллект +1. Выучи три языка. Вскрыть созданный тобой шифр без ключа и магии можно проверкой Интеллекта против твоего значения Интеллекта плюс бонус мастерства."
+}

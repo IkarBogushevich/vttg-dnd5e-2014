@@ -1,0 +1,34 @@
+{
+  "id": "izolyatsiya-phb",
+  "type": "spell",
+  "name": "Изоляция",
+  "level": 7,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "пыль из изумруда, сапфира, алмаза и рубина от 5 000 зм",
+    "materialCost": 5000,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "until-dispelled",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Sequester",
+  "description": "Касанием вы магическим образом скрываете объект или согласное существо. На время действия цель получает состояние невидимый и не может быть целью заклинаний прорицания, обнаружена магией или видима удалённо с помощью магии. \nЕсли цель является существом, то оно входит в состояние приостановленной жизнедеятельности; оно получает состояние бессознательный, не стареет и не нуждается в пище, воде или воздухе. \nВы можете установить условие для досрочного окончания заклинания. Условие может быть любым, но оно должно произойти или быть видимым в пределах 1 мили от цели. Примеры включают «через 1000 лет» или «когда проснется тараск». Это заклинание также заканчивается, если цель получает любой урон."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "mnozhestvennoe-lechashchee-slovo-phb",
+  "type": "spell",
+  "name": "Множественное лечащее слово",
+  "level": 3,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Mass Healing Word",
+  "description": "До шести видимых существ восстанавливают 1к4 хитов плюс модификатор заклинателя. За каждый дополнительный круг добавьте 1к4."
+}

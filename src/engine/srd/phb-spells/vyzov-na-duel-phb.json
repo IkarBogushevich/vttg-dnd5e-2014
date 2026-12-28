@@ -1,0 +1,29 @@
+{
+  "id": "vyzov-na-duel-phb",
+  "type": "spell",
+  "name": "Вызов на дуэль",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Провал Мудрости мешает противнику атаковать других существ и удаляться от вас. Вмешательство союзников способно прервать дуэль."
+}

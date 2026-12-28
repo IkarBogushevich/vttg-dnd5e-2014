@@ -1,0 +1,32 @@
+{
+  "id": "prizyv-lesnykh-obitateley-phb",
+  "type": "spell",
+  "name": "Призыв лесных обитателей",
+  "level": 4,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "по одной ягоде падуба за каждое призываемое существо"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Conjure Woodland Beings",
+  "description": "Призовите фей в свободные места. Выберите предел опасности и численность группы. Призванные действуют в порядке инициативы и исполняют устные приказы."
+}

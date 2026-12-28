@@ -1,0 +1,31 @@
+{
+  "id": "iskusstvo-druidov-phb",
+  "type": "spell",
+  "name": "Искусство друидов",
+  "level": 0,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "point",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 230,
+  "nameEn": "Druidcraft",
+  "description": "Предскажите местную погоду, раскройте цветок, вызовите небольшой природный эффект или зажгите и погасите маленький огонь."
+}

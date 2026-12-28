@@ -1,0 +1,34 @@
+{
+  "id": "snyatie-proklyatya-phb",
+  "type": "spell",
+  "name": "Снятие проклятья",
+  "level": 3,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "cleric",
+    "warlock",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Remove Curse",
+  "description": "С вашим прикосновением все проклятия, действующие на одно существо или предмет, заканчиваются. Если предмет является проклятым магическим предметом, то его проклятье остаётся, но заклинание нарушает настройку владельца на предмет, и его можно снять или выбросить."
+}

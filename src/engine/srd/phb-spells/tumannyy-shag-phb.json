@@ -1,0 +1,33 @@
+{
+  "id": "tumannyy-shag-phb",
+  "type": "spell",
+  "name": "Туманный шаг",
+  "level": 2,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Misty Step",
+  "description": "Вас на мгновение окружает серебристый туман и вы телепортируетесь на расстояние до 30 футов в незанятое пространство, которое видите."
+}

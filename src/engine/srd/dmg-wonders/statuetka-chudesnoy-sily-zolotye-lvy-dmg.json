@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "statuetka-chudesnoy-sily-zolotye-lvy-dmg",
+  "name": "Статуэтка чудесной силы — Золотые львы",
+  "sourceKey": "dmg",
+  "sourcePage": 202,
+  "srcUrl": "statuetka-chudesnoy-sily-zolotye-lvy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Одна или обе фигурки становятся львами на 1 час. Для каждой использованной фигурки отдельно отсчитай 7 дней до восстановления. Для активации действием произнеси команду и брось фигурку в свободное место в 60 футах. Когда хиты существа опускаются до 0, оно снова становится фигуркой."
+}

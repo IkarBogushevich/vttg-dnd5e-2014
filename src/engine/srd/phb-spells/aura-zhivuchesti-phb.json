@@ -1,0 +1,30 @@
+{
+  "id": "aura-zhivuchesti-phb",
+  "type": "spell",
+  "name": "Аура живучести",
+  "level": 3,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (30-футовый радиус)",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Бонусным действием восстановите 2к6 хитов выбранному существу в пределах 30 футов."
+}

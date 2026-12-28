@@ -1,0 +1,28 @@
+{
+  "id": "greatsword-phb",
+  "name": "Двуручный меч",
+  "nameEn": "Greatsword",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "50 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 2к6 (рубящий). Свойства — двуручное, тяжёлое. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "rock-gnome",
+  "key": "rock-gnome",
+  "type": "species",
+  "name": "Скальный гном",
+  "nameEn": "Rock Gnome",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "small"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "constitution": 1
+      }
+    }
+  },
+  "features": [
+    {
+      "key": "lore",
+      "name": "Ремесленные знания",
+      "sourcePage": 37,
+      "description": "В вопросах о магических предметах, алхимии и механике проверяй Историю с удвоенным бонусом мастерства, даже если обычно не владеешь навыком."
+    },
+    {
+      "key": "tinker",
+      "name": "Жестянщик",
+      "sourcePage": 37,
+      "description": "За 1 час и 10 зм собери заводную игрушку, зажигалку или музыкальную шкатулку. Одновременно работают до трёх устройств. Через сутки механизму нужен час обслуживания. При разборке можно вернуть материалы."
+    }
+  ],
+  "parentKey": "gnome",
+  "sourcePage": 37,
+  "description": "Подраса гномов. Телосложение +1. Ты умеешь разбираться в механизмах и владеешь инструментами ремонтника."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "podsmatrivanie-phb",
+  "type": "spell",
+  "name": "Подсматривание",
+  "level": 3,
+  "school": "divination",
+  "castingTimeValue": 10,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "фокусировка от 100 зм — украшенный рог для слуха или стеклянный глаз для зрения",
+    "materialCost": 100
+  },
+  "range": 1,
+  "rangeUnit": "mi",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Clairvoyance",
+  "description": "Вы создаёте сенсор в пределах дистанции в известном вам месте (месте, которое вы уже видели или посещали) или очевидном месте, но незнакомом вам (например, за дверью, за углом, или в роще деревьев). Сенсор неуязвимый, неосязаемый, невидимый и остаётся на месте.\nПри накладывании заклинания выберите зрение или слух. Вы можете использовать выбранное чувство через сенсор так, как если бы находились на его месте. Бонусным действием вы можете переключаться между зрением и слухом.\nСущество, которое видит сенсор (например, существо, обладающее способностью видеть невидимое или с истинным зрением), видит светящийся шар размером с ваш кулак."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kovyor-samolyot-4-ft-6-ft-dmg",
+  "name": "Ковёр-самолёт — 4 фт. × 6 фт.",
+  "sourceKey": "dmg",
+  "sourcePage": 169,
+  "srcUrl": "kovyor-samolyot-4-ft-6-ft-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Управляй ковром голосом в пределах 30 футов. До 400 фунтов скорость полёта равна 60 футам. При большей нагрузке вплоть до 800 фунтов она снижается до 30 футов."
+}

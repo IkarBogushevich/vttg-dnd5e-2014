@@ -1,0 +1,32 @@
+{
+  "id": "zhestokoe-oruzhie-dlinnoe-kopyo-dmg",
+  "name": "Жестокое оружие — длинное копьё",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "lance",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "reach",
+    "special"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.piercing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-dlinnoe-kopyo-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. По цели в пределах 5 футов бей с помехой. Если ты не в седле, копьё нужно держать обеими руками. Урон 1к12 (колющий). Свойства — досягаемость, особое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов."
+}

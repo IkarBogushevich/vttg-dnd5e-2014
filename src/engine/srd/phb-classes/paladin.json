@@ -1,0 +1,872 @@
+{
+  "id": "paladin",
+  "key": "paladin",
+  "type": "class",
+  "name": "Паладин",
+  "nameEn": "Paladin",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 10,
+  "primaryAbilities": [
+    "strength",
+    "charisma"
+  ],
+  "armorProficiencies": [
+    "light",
+    "medium",
+    "heavy",
+    "shield"
+  ],
+  "weaponProficiencies": [
+    "simple",
+    "martial"
+  ],
+  "toolProficiencies": [],
+  "savingThrowProficiencies": [
+    "wisdom",
+    "charisma"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "from": [
+      "athletics",
+      "insight",
+      "intimidation",
+      "medicine",
+      "persuasion",
+      "religion"
+    ]
+  },
+  "spellcasting": {
+    "type": "half",
+    "ability": "charisma",
+    "startLevel": 2
+  },
+  "subclassLevel": 3,
+  "subclassLabel": "Священная клятва",
+  "subclasses": [
+    {
+      "key": "devotion",
+      "name": "Клятва преданности",
+      "nameEn": "Oath of Devotion",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "devotion-3-0",
+          "name": "Заклинания клятвы",
+          "level": 3,
+          "subclassKey": "devotion",
+          "sourcePage": 86,
+          "automationStatus": "manual",
+          "description": "На уровнях 3, 5, 9, 13 и 17 открываются пары постоянно подготовленных заклинаний клятвы сверх лимита."
+        },
+        {
+          "key": "devotion-3-1",
+          "name": "Божественный канал",
+          "level": 3,
+          "subclassKey": "devotion",
+          "sourcePage": 86,
+          "automationStatus": "manual",
+          "description": "Канал освящает оружие на минуту, добавляя Харизму к атакам, либо изгоняет нежить и исчадий."
+        },
+        {
+          "key": "devotion-7-0",
+          "name": "Аура преданности",
+          "level": 7,
+          "subclassKey": "devotion",
+          "sourcePage": 86,
+          "activeEffects": [
+            {
+              "id": "aura-devotion",
+              "name": "Аура преданности",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [],
+              "flags": [],
+              "aura": {
+                "radius": 10,
+                "radiusFormula": "10 + 20 * floor(@classLevel / 18)",
+                "whileCapable": true,
+                "target": "allies",
+                "applyToSelf": true,
+                "visible": true
+              },
+              "conditionImmunities": [
+                "charmed"
+              ]
+            }
+          ],
+          "automationStatus": "partial",
+          "description": "Пока ты в сознании, ты и союзники в 10 футах защищены от очарования. С 18-го уровня радиус 30 футов."
+        },
+        {
+          "key": "devotion-15-0",
+          "name": "Чистота духа",
+          "level": 15,
+          "subclassKey": "devotion",
+          "sourcePage": 86,
+          "automationStatus": "manual",
+          "description": "На тебе постоянно действует «Защита от добра и зла»."
+        },
+        {
+          "key": "devotion-20-0",
+          "name": "Священный нимб",
+          "level": 20,
+          "subclassKey": "devotion",
+          "sourcePage": 86,
+          "automationStatus": "manual",
+          "description": "Раз за продолжительный отдых на минуту окружи себя светом. Враг, начинающий ход в яркой области, получает 10 излучения. Спасброски против магии исчадий и нежити идут с преимуществом."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 85,
+      "description": "Умения по уровням — Заклинания клятвы, Божественный канал, Аура преданности, Чистота духа, Священный нимб."
+    },
+    {
+      "key": "ancients",
+      "name": "Клятва древних",
+      "nameEn": "Oath of the Ancients",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "ancients-3-0",
+          "name": "Заклинания клятвы",
+          "level": 3,
+          "subclassKey": "ancients",
+          "sourcePage": 87,
+          "automationStatus": "manual",
+          "description": "Заклинания клятвы доступны парами с уровней 3, 5, 9, 13 и 17 и всегда подготовлены сверх лимита."
+        },
+        {
+          "key": "ancients-3-1",
+          "name": "Божественный канал",
+          "level": 3,
+          "subclassKey": "ancients",
+          "sourcePage": 87,
+          "automationStatus": "manual",
+          "description": "Канал позволяет опутать ближайшую цель лозами либо изгнать фей и исчадий."
+        },
+        {
+          "key": "ancients-7-0",
+          "name": "Аура опеки",
+          "level": 7,
+          "subclassKey": "ancients",
+          "sourcePage": 87,
+          "automationStatus": "manual",
+          "description": "Ты и товарищи в 10 футах получаете сопротивление урону заклинаний. С 18-го уровня радиус 30 футов."
+        },
+        {
+          "key": "ancients-15-0",
+          "name": "Нетленная душа",
+          "level": 15,
+          "subclassKey": "ancients",
+          "sourcePage": 87,
+          "automationStatus": "manual",
+          "description": "Раз за продолжительный отдых при падении до нуля хитов без мгновенной гибели можно сохранить 1 хит. Старение не ослабляет тебя."
+        },
+        {
+          "key": "ancients-20-0",
+          "name": "Древний чемпион",
+          "level": 20,
+          "subclassKey": "ancients",
+          "sourcePage": 87,
+          "automationStatus": "manual",
+          "description": "На минуту получи восстановление 10 хитов в начале хода, ускорение заклинаний паладина и помеху врагам в 10 футах на спасброски от твоих заклинаний и канала."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 86,
+      "description": "Умения по уровням — Заклинания клятвы, Божественный канал, Аура опеки, Нетленная душа, Древний чемпион."
+    },
+    {
+      "key": "vengeance",
+      "name": "Клятва мести",
+      "nameEn": "Oath of Vengeance",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "vengeance-3-0",
+          "name": "Заклинания клятвы",
+          "level": 3,
+          "subclassKey": "vengeance",
+          "sourcePage": 88,
+          "automationStatus": "manual",
+          "description": "С уровней 3, 5, 9, 13 и 17 получи по два постоянно подготовленных заклинания сверх лимита."
+        },
+        {
+          "key": "vengeance-3-1",
+          "name": "Божественный канал",
+          "level": 3,
+          "subclassKey": "vengeance",
+          "sourcePage": 88,
+          "automationStatus": "manual",
+          "description": "Выбери устрашение врага или обет мести с преимуществом атак по выбранной цели в течение минуты."
+        },
+        {
+          "key": "vengeance-7-0",
+          "name": "Неумолимый мститель",
+          "level": 7,
+          "subclassKey": "vengeance",
+          "sourcePage": 88,
+          "automationStatus": "manual",
+          "description": "Попав провоцированной атакой, реакцией в рамках этой же атаки пройди до половины скорости без провокаций."
+        },
+        {
+          "key": "vengeance-15-0",
+          "name": "Душа мести",
+          "level": 15,
+          "subclassKey": "vengeance",
+          "sourcePage": 88,
+          "automationStatus": "manual",
+          "description": "Если цель обета атакует, реакцией можно совершить по ней рукопашную атаку при нахождении в досягаемости."
+        },
+        {
+          "key": "vengeance-20-0",
+          "name": "Ангел мести",
+          "level": 20,
+          "subclassKey": "vengeance",
+          "sourcePage": 88,
+          "automationStatus": "manual",
+          "description": "На час получи крылья со скоростью полёта 60 футов и ауру страха радиусом 30 футов. Вновь доступно после продолжительного отдыха."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 87,
+      "description": "Умения по уровням — Заклинания клятвы, Божественный канал, Неумолимый мститель, Душа мести, Ангел мести."
+    }
+  ],
+  "features": [
+    {
+      "key": "paladin-1-0",
+      "name": "Божественное чувство",
+      "level": 1,
+      "sourcePage": 84,
+      "activeEffects": [
+        {
+          "id": "divine-sense",
+          "name": "Божественное чувство (60 фт.)",
+          "icon": "tabler:sparkles",
+          "disabled": true,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "rounds",
+            "value": 1
+          },
+          "changes": [],
+          "flags": [],
+          "activation": {
+            "mode": "toggle",
+            "cost": "action",
+            "counter": "divine-sense"
+          }
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Присутствие сильного зла ощущается вами как неприятный запах, а могучее добро звучит как небесная музыка. Вы можете действием до конца своего следующего хода узнать местоположение любого исчадия, небожителя или нежити в пределах 60 футов, если они не находятся за полным укрытием. Вы также определяете, освящено ли место или предмет.\n\nВы можете использовать это умение количество раз, равное 1 + модификатор Харизмы. Все использования восстанавливаются после продолжительного отдыха."
+    },
+    {
+      "key": "paladin-1-1",
+      "name": "Наложение рук",
+      "level": 1,
+      "sourcePage": 84,
+      "activeEffects": [
+        {
+          "id": "lay-on-hands-heal",
+          "name": "Исцелить хиты",
+          "icon": "tabler:sparkles",
+          "disabled": true,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "instantaneous"
+          },
+          "changes": [],
+          "flags": [],
+          "activation": {
+            "mode": "use",
+            "cost": "action"
+          },
+          "effectTarget": "target",
+          "triggers": [
+            {
+              "id": "lay-on-hands-heal-heal",
+              "event": "applied",
+              "actions": [
+                {
+                  "type": "damage",
+                  "parts": [
+                    {
+                      "formula": "@paid.counter@heal"
+                    }
+                  ]
+                },
+                {
+                  "type": "removeSelf"
+                }
+              ]
+            }
+          ],
+          "pay": [
+            {
+              "kind": "counter",
+              "counter": "lay-on-hands",
+              "amount": "1",
+              "max": "100"
+            }
+          ],
+          "variant": {
+            "group": "Наложение рук",
+            "label": "Исцелить хиты"
+          },
+          "landingCondition": "self.creatureType !== \"undead\" && self.creatureType !== \"construct\""
+        },
+        {
+          "id": "lay-on-hands-cure",
+          "name": "Нейтрализовать яд",
+          "icon": "tabler:sparkles",
+          "disabled": true,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "instantaneous"
+          },
+          "changes": [],
+          "flags": [],
+          "activation": {
+            "mode": "use",
+            "cost": "action"
+          },
+          "effectTarget": "target",
+          "pay": [
+            {
+              "kind": "counter",
+              "counter": "lay-on-hands",
+              "amount": "5"
+            }
+          ],
+          "variant": {
+            "group": "Наложение рук",
+            "label": "Нейтрализовать яд"
+          },
+          "triggers": [
+            {
+              "id": "cure-poison",
+              "event": "applied",
+              "actions": [
+                {
+                  "type": "removeCondition",
+                  "conditionKey": "poisoned"
+                },
+                {
+                  "type": "removeSelf"
+                }
+              ]
+            }
+          ],
+          "landingCondition": "self.creatureType !== \"undead\" && self.creatureType !== \"construct\""
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "После продолжительного отдыха доступен запас лечения 5 × уровень паладина. Действием при касании восстанови любое число хитов из запаса, либо потрать 5 на одну болезнь или яд. Нежить и конструкты исключены."
+    },
+    {
+      "key": "paladin-2-0",
+      "name": "Боевой стиль",
+      "level": 2,
+      "sourcePage": 84,
+      "automationStatus": "partial",
+      "choices": [
+        {
+          "key": "defense",
+          "name": "Оборона",
+          "activeEffects": [
+            {
+              "id": "paladin-defense",
+              "name": "Оборона",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "armorClass",
+                  "mode": "add",
+                  "value": "1",
+                  "priority": 20,
+                  "condition": "self.armor === \"light\" || self.armor === \"medium\" || self.armor === \"heavy\""
+                }
+              ],
+              "flags": []
+            }
+          ]
+        },
+        {
+          "key": "dueling",
+          "name": "Дуэлянт"
+        },
+        {
+          "key": "great-weapon-fighting",
+          "name": "Сражение большим оружием"
+        },
+        {
+          "key": "protection",
+          "name": "Защита"
+        }
+      ],
+      "choiceConfig": {
+        "count": 1
+      },
+      "description": "Начиная со 2 уровня вы выбираете боевой стиль: Дуэлянт, Оборона, Защита или Сражение большим оружием. Повторно выбрать тот же вариант нельзя."
+    },
+    {
+      "key": "paladin-2-1",
+      "name": "Использование заклинаний",
+      "level": 2,
+      "sourcePage": 84,
+      "automationStatus": "partial",
+      "grantedClassSpells": [
+        {
+          "classKeys": [
+            "paladin"
+          ],
+          "classPackId": "phb-2014",
+          "spellPackIds": [
+            "phb-2014"
+          ],
+          "fromSlots": true,
+          "alwaysPrepared": false
+        }
+      ],
+      "description": "Начиная со 2 уровня вы черпаете магию из своей священной клятвы и творите заклинания паладина.\n\nВы готовите список заклинаний паладина, выбирая из списка класса количество заклинаний, равное модификатору Харизмы + половина уровня паладина, округляя вниз (минимум одно). Список меняется по завершении продолжительного отдыха.\n\nБазовая характеристика — Харизма. Сл спасброска = 8 + бонус мастерства + модификатор Харизмы; бонус атаки заклинанием = бонус мастерства + модификатор Харизмы. Вы можете использовать священный символ как фокусировку."
+    },
+    {
+      "key": "paladin-2-2",
+      "name": "Божественная кара",
+      "level": 2,
+      "sourcePage": 85,
+      "activeEffects": [
+        {
+          "id": "divine-smite",
+          "name": "Божественная кара",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [],
+          "flags": [],
+          "triggers": [
+            {
+              "id": "smite-normal",
+              "event": "attackRoll",
+              "actions": [
+                {
+                  "type": "damage",
+                  "parts": [
+                    {
+                      "formula": "min(5, 1 + @paid.slotLevel)к8",
+                      "type": "radiant"
+                    }
+                  ]
+                }
+              ],
+              "role": "attacker",
+              "recipient": "other",
+              "condition": "attack.landed === true && weapon.rangeType === \"melee\" && target.creatureType !== \"undead\" && target.creatureType !== \"fiend\"",
+              "pay": [
+                {
+                  "kind": "spellSlot"
+                }
+              ]
+            },
+            {
+              "id": "smite-evil",
+              "event": "attackRoll",
+              "actions": [
+                {
+                  "type": "damage",
+                  "parts": [
+                    {
+                      "formula": "min(6, 2 + @paid.slotLevel)к8",
+                      "type": "radiant"
+                    }
+                  ]
+                }
+              ],
+              "role": "attacker",
+              "recipient": "other",
+              "condition": "attack.landed === true && weapon.rangeType === \"melee\" && target.creatureType === \"undead\" || attack.landed === true && weapon.rangeType === \"melee\" && target.creatureType === \"fiend\"",
+              "pay": [
+                {
+                  "kind": "spellSlot"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Начиная со 2 уровня, попав по существу рукопашной атакой оружием, вы можете потратить ячейку заклинаний, чтобы нанести цели дополнительный урон излучением помимо урона оружия.\n\nДополнительный урон равен 2к8 за ячейку 1 круга плюс 1к8 за каждый круг выше первого, но не больше 5к8. Урон увеличивается на 1к8, если цель — нежить или исчадие."
+    },
+    {
+      "key": "paladin-3-0",
+      "name": "Божественное здоровье",
+      "level": 3,
+      "sourcePage": 85,
+      "automationStatus": "partial",
+      "description": "Начиная с 3 уровня божественная магия в вашей крови делает вас невосприимчивым к болезням."
+    },
+    {
+      "key": "paladin-5-0",
+      "name": "Дополнительная атака",
+      "level": 5,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Начиная с 5 уровня вы можете атаковать дважды вместо одного раза, когда в свой ход совершаете действие Атака."
+    },
+    {
+      "key": "paladin-6-0",
+      "name": "Аура защиты",
+      "level": 6,
+      "sourcePage": 85,
+      "activeEffects": [
+        {
+          "id": "aura-protection",
+          "name": "Аура защиты",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [
+            {
+              "key": "save.strength",
+              "mode": "add",
+              "value": "max(1, @mod.cha)",
+              "priority": 20
+            },
+            {
+              "key": "save.dexterity",
+              "mode": "add",
+              "value": "max(1, @mod.cha)",
+              "priority": 20
+            },
+            {
+              "key": "save.constitution",
+              "mode": "add",
+              "value": "max(1, @mod.cha)",
+              "priority": 20
+            },
+            {
+              "key": "save.intelligence",
+              "mode": "add",
+              "value": "max(1, @mod.cha)",
+              "priority": 20
+            },
+            {
+              "key": "save.wisdom",
+              "mode": "add",
+              "value": "max(1, @mod.cha)",
+              "priority": 20
+            },
+            {
+              "key": "save.charisma",
+              "mode": "add",
+              "value": "max(1, @mod.cha)",
+              "priority": 20
+            }
+          ],
+          "flags": [],
+          "aura": {
+            "radius": 10,
+            "radiusFormula": "10 + 20 * floor(@classLevel / 18)",
+            "whileCapable": true,
+            "target": "allies",
+            "applyToSelf": true,
+            "visible": true
+          }
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Начиная с 6 уровня вы и дружественные существа в пределах 10 футов от вас получаете бонус ко всем спасброскам, равный модификатору вашей Харизмы (минимум +1). Вы должны быть в сознании.\n\nНа 18 уровне радиус ауры увеличивается до 30 футов."
+    },
+    {
+      "key": "paladin-10-0",
+      "name": "Аура отваги",
+      "level": 10,
+      "sourcePage": 85,
+      "activeEffects": [
+        {
+          "id": "aura-courage",
+          "name": "Аура отваги",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [],
+          "flags": [],
+          "aura": {
+            "radius": 10,
+            "radiusFormula": "10 + 20 * floor(@classLevel / 18)",
+            "whileCapable": true,
+            "target": "allies",
+            "applyToSelf": true,
+            "visible": true
+          },
+          "conditionImmunities": [
+            "frightened"
+          ]
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Начиная с 10 уровня вы и дружественные существа в пределах 10 футов от вас не можете быть испуганы, пока вы в сознании.\n\nНа 18 уровне радиус ауры увеличивается до 30 футов."
+    },
+    {
+      "key": "paladin-11-0",
+      "name": "Улучшенная божественная кара",
+      "level": 11,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Начиная с 11 уровня вы настолько наполнены праведной мощью, что все ваши попадания рукопашным оружием наносят дополнительно 1к8 урона излучением."
+    },
+    {
+      "key": "paladin-14-0",
+      "name": "Очищающее касание",
+      "level": 14,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Действием прекрати одно заклинание на себе или согласном существе, которого касаешься. За продолжительный отдых доступно число применений по модификатору Харизмы, минимум одно."
+    },
+    {
+      "key": "paladin-18-0",
+      "name": "Улучшение аур",
+      "level": 18,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Дальность аур защиты и отваги вырастает с 10 до 30 футов. Для ауры клятвы проверь её собственное описание."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 85,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "paladin-1-0",
+        "paladin-1-1"
+      ]
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "paladin-2-0",
+        "paladin-2-1",
+        "paladin-2-2"
+      ]
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "paladin-3-0"
+      ]
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ]
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "paladin-5-0"
+      ]
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "paladin-6-0"
+      ]
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": []
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-8"
+      ]
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": []
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "paladin-10-0"
+      ]
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "paladin-11-0"
+      ]
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ]
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": []
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "paladin-14-0"
+      ]
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": []
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ]
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": []
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "paladin-18-0"
+      ]
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ]
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": []
+    }
+  ],
+  "counters": [
+    {
+      "key": "lay-on-hands",
+      "name": "Наложение рук",
+      "startLevel": 1,
+      "recovery": "long",
+      "formula": "level * 5",
+      "featureKey": "paladin-1-1"
+    },
+    {
+      "key": "divine-sense",
+      "name": "Божественное чувство",
+      "startLevel": 1,
+      "recovery": "long",
+      "formula": "1 + chaMod",
+      "min": 1,
+      "featureKey": "paladin-1-0"
+    },
+    {
+      "key": "channel-divinity",
+      "name": "Божественный канал",
+      "startLevel": 3,
+      "recovery": "short",
+      "formula": "1"
+    }
+  ],
+  "preparationRule": "half-level-plus-ability",
+  "sourcePage": 82,
+  "description": "Кость хитов — к10. Выбор подкласса на уровне 3. Варианты — Клятва преданности, Клятва древних, Клятва мести."
+}

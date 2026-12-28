@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "veryovka-oputyvaniya-dmg",
+  "name": "Верёвка опутывания",
+  "sourceKey": "dmg",
+  "sourcePage": 153,
+  "srcUrl": "veryovka-oputyvaniya-dmg",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием направь конец в видимое существо в 20 футах. Ловкость Сл 15 защищает от опутывания. Для освобождения требуется действие и проверка Силы или Ловкости Сл 15."
+}

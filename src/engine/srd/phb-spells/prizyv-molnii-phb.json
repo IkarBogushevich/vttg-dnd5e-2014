@@ -1,0 +1,30 @@
+{
+  "id": "prizyv-molnii-phb",
+  "type": "spell",
+  "name": "Призыв молнии",
+  "level": 3,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Call Lightning",
+  "description": "Под облаком радиусом 60 футов выбери точку. Существа в 5 футах от неё проверяют Ловкость против 3к10 электричества с половиной при успехе. Повторный удар в следующие ходы требует действия. В подходящей природной буре добавь ещё 1к10. За каждый уровень ячейки выше 3-го добавь 1к10."
+}

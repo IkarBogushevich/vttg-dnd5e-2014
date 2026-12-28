@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kub-vrat-dmg",
+  "name": "Куб врат",
+  "sourceKey": "dmg",
+  "sourcePage": 178,
+  "srcUrl": "kub-vrat-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Каждая из шести граней связана с одним планом, одна с Материальным. Нажми грань один раз для «Врат», дважды для «Ухода в иной мир». Применение расходует заряд."
+}

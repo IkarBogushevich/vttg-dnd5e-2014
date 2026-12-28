@@ -1,0 +1,25 @@
+{
+  "id": "flail-phb",
+  "name": "Цеп",
+  "nameEn": "Flail",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "flail",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 (дробящий)."
+}

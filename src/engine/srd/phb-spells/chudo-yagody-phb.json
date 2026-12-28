@@ -1,0 +1,33 @@
+{
+  "id": "chudo-yagody-phb",
+  "type": "spell",
+  "name": "Чудо-ягоды",
+  "level": 1,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "ветка омелы"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Goodberry",
+  "description": "10 ягод появляются у вас в руке и наполняются магией на время действия заклинания. Существо может бонусным действием съесть одну ягоду. Съеденная ягода восстанавливает 1 хит и обеспечивает существо достаточным питанием на 1 день. Несъеденные ягоды исчезают, когда длительность заклинания заканчивается."
+}

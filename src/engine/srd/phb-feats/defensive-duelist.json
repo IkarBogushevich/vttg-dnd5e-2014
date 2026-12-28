@@ -1,0 +1,18 @@
+{
+  "id": "defensive-duelist",
+  "name": "Оборонительный дуэлянт",
+  "nameEn": "Defensive Duelist",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Нужна Ловкость 13. При попадании по тебе в ближнем бою реакцией прибавь бонус мастерства к КД против этого удара. В руке должно быть фехтовальное оружие, которым ты владеешь."
+}

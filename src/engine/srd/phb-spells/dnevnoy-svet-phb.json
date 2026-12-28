@@ -1,0 +1,34 @@
+{
+  "id": "dnevnoy-svet-phb",
+  "type": "spell",
+  "name": "Дневной свет",
+  "level": 3,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric",
+    "paladin",
+    "ranger",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Daylight",
+  "description": "Точка излучает яркий свет на 60 футов и тусклый ещё на 60. Свет можно привязать к доступному предмету, прикрывая его непрозрачной преградой. Наложение области на магическую тьму заклинания 3-го уровня или ниже прекращает такое заклинание. В редакции 2014 этот свет сам по себе не считается солнечным."
+}

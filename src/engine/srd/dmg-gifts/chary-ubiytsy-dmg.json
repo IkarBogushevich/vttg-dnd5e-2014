@@ -1,0 +1,19 @@
+{
+  "id": "chary-ubiytsy-dmg",
+  "name": "Чары убийцы",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "На девять дней один твой меч приобретает свойства оружия против драконов или великанов. Вид врага выбирает Мастер. По истечении срока убери эти свойства."
+}

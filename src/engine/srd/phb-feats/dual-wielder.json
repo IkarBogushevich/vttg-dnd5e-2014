@@ -1,0 +1,18 @@
+{
+  "id": "dual-wielder",
+  "name": "Использование двух оружий",
+  "nameEn": "Dual Wielder",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Два одноручных оружия ближнего боя в разных руках дают КД +1. Для боя двумя оружиями подойдут и нелёгкие образцы. Оба можно извлечь или убрать одновременно."
+}

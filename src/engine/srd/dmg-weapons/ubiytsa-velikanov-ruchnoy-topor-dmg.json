@@ -1,0 +1,39 @@
+{
+  "id": "ubiytsa-velikanov-ruchnoy-topor-dmg",
+  "name": "Убийца великанов — ручной топор",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "handaxe",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    },
+    {
+      "formula": "2к6@dmg.slashing@target.type.giant"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 209,
+  "srcUrl": "ubiytsa-velikanov-ruchnoy-topor-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Оружие +1. При попадании по великану добавь 2к6 урона оружия. Цель должна пройти спасбросок Силы Сл 15, иначе падает ничком."
+}

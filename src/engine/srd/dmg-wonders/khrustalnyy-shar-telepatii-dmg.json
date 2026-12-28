@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "khrustalnyy-shar-telepatii-dmg",
+  "name": "Хрустальный шар телепатии",
+  "sourceKey": "dmg",
+  "sourcePage": 210,
+  "srcUrl": "khrustalnyy-shar-telepatii-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "При «Наблюдении» со Сл 17 можно мысленно обращаться к существам в 30 футах от сенсора и через него применять «Внушение» с отдельным ограничением на повтор."
+}

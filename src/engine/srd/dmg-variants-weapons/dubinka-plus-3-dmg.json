@@ -1,0 +1,31 @@
+{
+  "id": "dubinka-plus-3-dmg",
+  "name": "Дубинка +3",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "club",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "dubinka-plus-3-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +3 и к броску атаки, и к урону. Урон 1к4 (дробящий). Свойства — лёгкое."
+}

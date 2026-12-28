@@ -1,0 +1,31 @@
+{
+  "id": "kabinet-mordenkaynena-phb",
+  "type": "spell",
+  "name": "Кабинет морденкайнена",
+  "level": 4,
+  "school": "abjuration",
+  "castingTimeValue": 10,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "лист свинца, матовое стекло, вата или ткань и порошок хризолита"
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Private Sanctum",
+  "description": "Оградите область от наблюдения, шума, телепортации или перехода между планами. Выберите нужные ограничения при создании."
+}

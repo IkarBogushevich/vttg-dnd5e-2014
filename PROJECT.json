@@ -4,7 +4,8 @@
   "upstreamUrl": "https://github.com/TTG-Club/dnd5e-2024",
   "upstreamCommit": "8d8a29adf7657732303f8c666feaa7f008b8d0b5",
   "projectUrl": "https://github.com/IkarBogushevich/vttg-dnd5e-2014",
-  "publicationStatus": "code-only-release",
+  "publicationStatus": "bundled-compendium",
   "systemId": "dnd5e-2014-ikarushka",
-  "licenseEvidence": "https://github.com/TTG-Club/vttg-system-dnd5e-2014/blob/main/LICENSE"
+  "licenseEvidence": "https://github.com/TTG-Club/vttg-system-dnd5e-2014/blob/v0.1.11/LICENSE",
+  "bundledEntries": 1565
 }

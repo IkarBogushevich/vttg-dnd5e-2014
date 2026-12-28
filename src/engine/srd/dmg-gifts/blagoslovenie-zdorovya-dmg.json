@@ -1,0 +1,40 @@
+{
+  "id": "blagoslovenie-zdorovya-dmg",
+  "name": "Благословение здоровья",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "blagoslovenie-zdorovya-dmg-fx1",
+      "name": "Благословение здоровья",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.constitution",
+          "value": "max(0, min(2, 22 - @con))",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Телосложение растёт на 2, вплоть до 22. При изменении модификатора пересчитай максимум хитов за все уровни."
+}

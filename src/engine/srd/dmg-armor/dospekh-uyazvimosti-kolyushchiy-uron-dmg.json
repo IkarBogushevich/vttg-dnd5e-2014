@@ -1,0 +1,41 @@
+{
+  "id": "dospekh-uyazvimosti-kolyushchiy-uron-dmg",
+  "name": "Доспех уязвимости — колющий урон",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 65,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "plate",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 18,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 15,
+  "sourcePage": 159,
+  "srcUrl": "dospekh-uyazvimosti-kolyushchiy-uron-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "dospekh-uyazvimosti-kolyushchiy-uron-dmg-fx1",
+      "name": "Доспех уязвимости — колющий урон",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.piercing"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Надетые латы дают сопротивление указанному физическому урону. После настройки проклятие делает тебя уязвимым для двух других видов из тройки дробящий, колющий, рубящий. Простое снятие лат проклятие не снимает."
+}

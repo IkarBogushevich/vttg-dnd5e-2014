@@ -1,0 +1,58 @@
+{
+  "id": "dospekhi-maga-phb",
+  "type": "spell",
+  "name": "Доспехи мага",
+  "level": 1,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "фрагмент выделанной кожи"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "activeEffects": [
+    {
+      "id": "mage-armor",
+      "name": "Доспехи мага",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "hours",
+        "value": 8
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "3",
+          "mode": "add",
+          "priority": 20,
+          "condition": "self.armor === \"none\""
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "sourcePage": 222,
+  "nameEn": "Mage Armor",
+  "description": "Вы касаетесь согласного существа, не носящего доспехи. Пока заклинание активно, базовый КД цели становится 13 + модификатор Ловкости цели. Заклинание оканчивается, если цель надевает доспехи."
+}

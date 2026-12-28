@@ -1,0 +1,43 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-bditelnosti-dmg",
+  "name": "Жезл бдительности",
+  "sourceKey": "dmg",
+  "sourcePage": 159,
+  "srcUrl": "zhezl-bditelnosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "activeEffects": [
+    {
+      "id": "zhezl-bditelnosti-dmg-fx1",
+      "name": "Жезл бдительности",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage",
+        "skill.perception.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Преимущество на инициативу и Восприятие. Доступны обнаружение магии, зла и добра, ядов и болезней, а также видение невидимого. Действием установи жезл в земле на 10 минут. В освещённой зоне союзники получают +1 к КД и спасброскам и замечают невидимых противников."
+}

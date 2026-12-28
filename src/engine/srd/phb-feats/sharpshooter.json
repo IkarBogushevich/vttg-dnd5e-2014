@@ -1,0 +1,18 @@
+{
+  "id": "sharpshooter",
+  "name": "Меткий стрелок",
+  "nameEn": "Sharpshooter",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Дальняя дистанция не даёт помеху, а половинное и трёхчетвертное укрытия не мешают выстрелам из дальнобойного оружия. Перед атакой освоенным дальнобойным оружием можно взять −5 к броску ради +10 к урону."
+}

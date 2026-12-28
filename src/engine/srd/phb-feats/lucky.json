@@ -1,0 +1,18 @@
+{
+  "id": "lucky",
+  "name": "Везунчик",
+  "nameEn": "Lucky",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "После продолжительного отдыха есть 3 очка удачи. До объявления результата потрать очко на дополнительный к20 и выбери, какой к20 использовать для своей атаки, проверки, спасброска или атаки по тебе."
+}

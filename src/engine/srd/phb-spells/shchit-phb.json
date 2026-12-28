@@ -1,0 +1,58 @@
+{
+  "id": "shchit-phb",
+  "type": "spell",
+  "name": "Щит",
+  "level": 1,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "reaction",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "round",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "activeEffects": [
+    {
+      "id": "shield",
+      "name": "Щит",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "self",
+      "duration": {
+        "type": "turn",
+        "turnAnchor": "source",
+        "turnTiming": "start"
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "5",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "sourcePage": 288,
+  "nameEn": "Shield",
+  "description": "Незаметный барьер из магической силы защищает вас. До начала вашего следующего хода у вас есть бонус +5 к КД, в том числе против атаки, которая спровоцировала эту реакцию, и вы не получаете урон от заклинания Волшебная стрела [Magic Missile].",
+  "reactionTrigger": "Попадание атакой или выбор вас целью Волшебной стрелы"
+}

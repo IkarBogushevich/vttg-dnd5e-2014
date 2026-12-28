@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kadilo-kontrolirovaniya-vozdushnykh-elementaley-dmg",
+  "name": "Кадило контролирования воздушных элементалей",
+  "sourceKey": "dmg",
+  "sourcePage": 167,
+  "srcUrl": "kadilo-kontrolirovaniya-vozdushnykh-elementaley-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Зажги благовония и действием произнеси команду. Воздушный элементаль появляется по правилам «Призыва элементаля». Следующее применение доступно на рассвете."
+}

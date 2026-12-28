@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-ognennykh-sharov-dmg",
+  "name": "Волшебная палочка огненных шаров",
+  "sourceKey": "dmg",
+  "sourcePage": 154,
+  "srcUrl": "volshebnaya-palochka-ognennykh-sharov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "За действие потрать 1 заряд на «Огненный шар» 3-го уровня со Сл 15. Дополнительные заряды прибавляют по уровню. При расходовании последнего заряда на 1 на к20 палочка разрушается."
+}

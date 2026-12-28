@@ -1,0 +1,31 @@
+{
+  "id": "sozdanie-prokhoda-phb",
+  "type": "spell",
+  "name": "Создание прохода",
+  "level": 5,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного кунжутного семени"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Passwall",
+  "description": "Проход появляется в точке, которую вы видите на деревянной, оштукатуренной или каменной поверхности (например, на стене, потолке или полу) в пределах дистанции и существует в течение длительности заклинания. Вы выбираете размеры прохода: до 5 футов в ширину, 8 футов в высоту и 20 футов в глубину. Проход не дестабилизирует окружающую его конструкцию. Когда проход исчезает, то любые существа или объекты, оставшиеся в созданном заклинанием проходе, безопасно перемещаются в ближайшее незанятое пространство к поверхности, на которой вы наложили заклинание."
+}

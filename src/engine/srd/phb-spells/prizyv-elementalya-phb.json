@@ -1,0 +1,32 @@
+{
+  "id": "prizyv-elementalya-phb",
+  "type": "spell",
+  "name": "Призыв элементаля",
+  "level": 5,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "по стихии — вода с песком, горящее благовоние, сырая глина либо сера с фосфором"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Conjure Elemental",
+  "description": "Из выбранного участка стихии появляется элементаль с ПО до 5. Потеря концентрации может сделать его враждебным."
+}

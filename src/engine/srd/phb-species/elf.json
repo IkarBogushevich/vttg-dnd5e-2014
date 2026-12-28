@@ -1,0 +1,53 @@
+{
+  "id": "elf",
+  "key": "elf",
+  "type": "species",
+  "name": "Эльф",
+  "nameEn": "Elf",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 30
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий",
+        "Эльфийский"
+      ]
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "dexterity": 2
+      }
+    },
+    "skillProficiencies": [
+      "perception"
+    ],
+    "darkvision": 60
+  },
+  "features": [
+    {
+      "key": "fey-ancestry",
+      "name": "Наследие фей",
+      "sourcePage": 23,
+      "description": "Спасброски против очарования идут с преимуществом. Магия не может погрузить тебя в сон."
+    },
+    {
+      "key": "trance",
+      "name": "Транс",
+      "sourcePage": 23,
+      "description": "Четыре часа медитации дают такой же отдых, какой обычный человек получает за восемь часов сна."
+    }
+  ],
+  "sourcePage": 21,
+  "description": "Ловкость +2. Эльф замечает детали в сумерках и видит в темноте на 60 футов. Получи владение Восприятием и выбери подрасу. Высший эльф изучает заговор, лесной быстрее идёт по следу, а дроу видит вдвое дальше в темноте."
+}

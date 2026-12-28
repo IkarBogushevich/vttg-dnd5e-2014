@@ -1,0 +1,33 @@
+{
+  "id": "plyashushchaya-molniya-phb",
+  "type": "spell",
+  "name": "Пляшущая молния",
+  "level": 6,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "мех, три серебряные булавки и янтарь, стекло либо хрустальный стержень"
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Chain Lightning",
+  "description": "Вы выпускаете молнию в цель, которую видите в пределах дистанции. Затем 3 молнии прыгают от этой цели к 3 другим целям по вашему выбору, каждая из которых должна находиться в пределах 30 футов от первой цели. Целью может быть существо или объект, и 1 молния может поразить только 1 цель. \nКаждая цель совершает спасбросок Ловкости, получая 10к8 урона электричеством при провале или половину этого урона при успехе.",
+  "higherLevelDescription": "Дополнительная молния прыгает от первой цели к другой цели за каждую ячейку заклинания выше 6."
+}

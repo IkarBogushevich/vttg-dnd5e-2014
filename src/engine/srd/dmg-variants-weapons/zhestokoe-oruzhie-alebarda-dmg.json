@@ -1,0 +1,33 @@
+{
+  "id": "zhestokoe-oruzhie-alebarda-dmg",
+  "name": "Жестокое оружие — алебарда",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "halberd",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "reach",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.slashing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-alebarda-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к10 (рубящий). Свойства — двуручное, досягаемость, тяжёлое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов. Существо Маленького размера атакует с помехой."
+}

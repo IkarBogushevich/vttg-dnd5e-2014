@@ -1,0 +1,145 @@
+{
+  "id": "entertainer",
+  "key": "entertainer",
+  "type": "background",
+  "name": "Артист",
+  "nameEn": "Entertainer",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "abilityGrant": {
+    "abilities": []
+  },
+  "skillGrant": {
+    "skills": [
+      "acrobatics",
+      "performance"
+    ]
+  },
+  "toolGrant": {
+    "items": [
+      "disguise-kit"
+    ],
+    "choices": {
+      "count": 1,
+      "from": [
+        "bagpipes",
+        "drum",
+        "dulcimer",
+        "flute",
+        "lute",
+        "lyre",
+        "horn",
+        "pan-flute",
+        "shawm",
+        "viol"
+      ],
+      "label": "Музыкальный инструмент (на выбор)"
+    }
+  },
+  "featGrant": {
+    "featName": "По многочисленным просьбам",
+    "isBackgroundFeature": true,
+    "featureDescription": "Договоритесь о выступлениях в подходящем заведении, чтобы получить еду и ночлег. После удачного представления вас узнают местные жители."
+  },
+  "featData": {
+    "type": "feat"
+  },
+  "equipmentOptions": [
+    {
+      "items": [
+        {
+          "name": "Музыкальный инструмент",
+          "alternatives": [
+            {
+              "name": "Волынка",
+              "quantity": 1,
+              "url": "bagpipes-phb"
+            },
+            {
+              "name": "Барабан",
+              "quantity": 1,
+              "url": "drum-phb"
+            },
+            {
+              "name": "Цимбалы",
+              "quantity": 1,
+              "url": "dulcimer-phb"
+            },
+            {
+              "name": "Флейта",
+              "quantity": 1,
+              "url": "flute-phb"
+            },
+            {
+              "name": "Лютня",
+              "quantity": 1,
+              "url": "lute-phb"
+            },
+            {
+              "name": "Лира",
+              "quantity": 1,
+              "url": "lyre-phb"
+            },
+            {
+              "name": "Рожок",
+              "quantity": 1,
+              "url": "horn-phb"
+            },
+            {
+              "name": "Флейта Пана",
+              "quantity": 1,
+              "url": "pan-flute-phb"
+            },
+            {
+              "name": "Шалмей",
+              "quantity": 1,
+              "url": "shawm-phb"
+            },
+            {
+              "name": "Виола",
+              "quantity": 1,
+              "url": "viol-phb"
+            }
+          ]
+        },
+        {
+          "name": "Подарок от поклонницы",
+          "alternatives": [
+            {
+              "name": "Любовное письмо",
+              "quantity": 1
+            },
+            {
+              "name": "Локон волос",
+              "quantity": 1
+            },
+            {
+              "name": "Безделушка",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "name": "Костюм",
+          "quantity": 1,
+          "url": "clothes-costume-phb"
+        },
+        {
+          "name": "Поясной кошель",
+          "quantity": 1,
+          "url": "pouch-phb"
+        }
+      ],
+      "coins": 15,
+      "description": "Музыкальный инструмент, Подарок от поклонницы, Костюм, Поясной кошель и 15 зм"
+    }
+  ],
+  "sourcePage": 130,
+  "description": "Где публика впервые запомнила твоё имя и что произошло за кулисами в тот вечер?\n\nВарианты для отыгрыша от Ikarushka. Выбери подходящие детали или брось кости по одной на таблицу.\n\n| к8 | Черта характера |\n| --- | --- |\n| 1 | Проверяю эхо в каждом зале |\n| 2 | Репетирую перед зеркалом |\n| 3 | Ловлю ритм шагов |\n| 4 | Запоминаю лица в первом ряду |\n| 5 | Завожу знакомых за ужином |\n| 6 | Отвечаю цитатой из пьесы |\n| 7 | Учу детей фокусам |\n| 8 | Подбираю музыку под погоду |\n\n| к6 | Идеал |\n| --- | --- |\n| 1 | Честность на сцене |\n| 2 | Смех как лекарство |\n| 3 | Свобода слова |\n| 4 | Совершенная техника |\n| 5 | Общая слава труппы |\n| 6 | Искусство для всех |\n\n| к6 | Привязанность |\n| --- | --- |\n| 1 | Инструмент учителя |\n| 2 | Безвестный автор пьесы |\n| 3 | Мой первый поклонник |\n| 4 | Осиротевшая труппа |\n| 5 | Песня пропавшей семьи |\n| 6 | Недостроенный театр |\n\n| к6 | Слабость |\n| --- | --- |\n| 1 | Плохо переношу тишину |\n| 2 | Завидую ученикам |\n| 3 | Беру лишний поклон |\n| 4 | Верю восторженным отзывам |\n| 5 | Преувеличиваю опасность ради сюжета |\n| 6 | Срываю голос в споре |"
+}

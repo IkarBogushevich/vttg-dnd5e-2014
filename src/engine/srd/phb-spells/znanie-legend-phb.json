@@ -1,0 +1,36 @@
+{
+  "id": "znanie-legend-phb",
+  "type": "spell",
+  "name": "Знание легенд",
+  "level": 5,
+  "school": "divination",
+  "castingTimeValue": 10,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "расходуемые благовония от 250 зм и 4 пластинки слоновой кости по 50 зм",
+    "materialCost": 250,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Legend Lore",
+  "description": "Назовите или опишите известного человека, место или объект. Заклинание вызывает в вашем разуме краткое изложение значимой информации о предмете, как описывает Мастер. \nЭта информация может состоять из важных деталей, забавных откровений или даже секретных сведений, которые ранее не были широко известны. Чем больше информации вы уже знаете о предмете, тем более точную и детализированную информацию вы получаете. Эта информация точна, но может быть изложена в иносказательной форме или поэтическом языке, как решит Мастер. \nЕсли выбранный вами предмет не является действительно известным, то вы слышите печальные музыкальные ноты, сыгранные на тромбоне, и заклинание проваливается."
+}

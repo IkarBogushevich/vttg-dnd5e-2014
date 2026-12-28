@@ -1,0 +1,31 @@
+{
+  "id": "otilyukov-uprugiy-shar-phb",
+  "type": "spell",
+  "name": "Отилюков упругий шар",
+  "level": 4,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "равные полусферы из прозрачного кристалла и гуммиарабика"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Resilient Sphere",
+  "description": "Сфера силового поля изолирует существо или предмет не крупнее Большого. Несогласное существо может уклониться спасброском Ловкости."
+}

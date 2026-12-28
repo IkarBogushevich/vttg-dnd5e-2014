@@ -1,0 +1,32 @@
+{
+  "id": "obnaruzhenie-dobra-i-zla-phb",
+  "type": "spell",
+  "name": "Обнаружение добра и зла",
+  "level": 1,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "cleric",
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Detect Evil and Good",
+  "description": "На время действия заклинания вы ощущаете местоположение любой аберрации, небожителя, элементаля, феи, исчадия или нежити в радиусе 30 фт. от себя. Вы также ощущаете, действует ли в этом месте заклинание Святилище [Hallow], и если да — то где именно.\nЗаклинание блокируется 1 футом камня, земли или дерева; 1 дюймом металла или тонким листом свинца."
+}

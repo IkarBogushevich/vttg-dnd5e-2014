@@ -1,0 +1,30 @@
+{
+  "id": "tsunami-phb",
+  "type": "spell",
+  "name": "Цунами",
+  "level": 8,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Видимость",
+  "durationValue": 6,
+  "durationUnit": "round",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "sight",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Создайте движущуюся стену воды, которая захватывает существ и причиняет убывающий дробящий урон."
+}

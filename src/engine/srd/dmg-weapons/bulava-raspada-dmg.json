@@ -1,0 +1,36 @@
+{
+  "id": "bulava-raspada-dmg",
+  "name": "Булава распада",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "mace",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning"
+    },
+    {
+      "formula": "2к6@dmg.radiant@target.type.undead",
+      "requiresAttunement": true
+    },
+    {
+      "formula": "2к6@dmg.radiant@target.type.fiend",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 152,
+  "srcUrl": "bulava-raspada-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Попадание по нежити или исчадию добавляет 2к6 излучения. Если после удара у такой цели не более 25 хитов, она делает спасбросок Мудрости Сл 15. При провале цель уничтожена, при успехе испугана до конца твоего следующего хода."
+}

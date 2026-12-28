@@ -1,0 +1,23 @@
+{
+  "id": "mobile",
+  "name": "Подвижный",
+  "nameEn": "Mobile",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "modifiers": {
+      "speed": {
+        "walkBonus": 10
+      }
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Скорость +10 футов. В ход Рывка труднопроходимые участки не замедляют движение. После рукопашной атаки цель до конца хода не может совершить против тебя провоцированную атаку, даже если ты промахнулся."
+}

@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-soprotivleniya-kislota-zhemchuzhina-dmg",
+  "name": "Кольцо сопротивления — Кислота (жемчужина)",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-soprotivleniya-kislota-zhemchuzhina-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "koltso-soprotivleniya-kislota-zhemchuzhina-dmg-fx1",
+      "name": "Кольцо сопротивления — Кислота (жемчужина)",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.acid"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки кольцо даёт сопротивление виду урона из названия. Деление выполняется один раз, даже если на персонаже несколько источников такого же сопротивления."
+}

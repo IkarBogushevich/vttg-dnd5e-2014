@@ -1,0 +1,25 @@
+{
+  "id": "morningstar-phb",
+  "name": "Моргенштерн",
+  "nameEn": "Morningstar",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "15 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "morningstar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к8 (колющий)."
+}

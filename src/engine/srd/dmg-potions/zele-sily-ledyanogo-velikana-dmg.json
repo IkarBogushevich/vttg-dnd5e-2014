@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-sily-ledyanogo-velikana-dmg",
+  "name": "Зелье силы ледяного великана",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-sily-ledyanogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-sily-ledyanogo-velikana-dmg-fx1",
+      "name": "Зелье силы ледяного великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "23",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На час значение Силы становится 23. Если Сила уже 23 или выше, зелье ничего не изменяет."
+}

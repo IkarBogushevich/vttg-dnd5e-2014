@@ -1,0 +1,18 @@
+{
+  "id": "athlete",
+  "name": "Атлетичный",
+  "nameEn": "Athlete",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat"
+  },
+  "automationStatus": "manual",
+  "description": "Сила или Ловкость +1. Встать можно за 5 футов движения. Лазание идёт без доплаты за каждый фут, а разбега в 5 футов хватает для прыжка."
+}

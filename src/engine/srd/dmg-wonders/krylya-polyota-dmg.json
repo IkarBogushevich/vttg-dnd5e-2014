@@ -1,0 +1,46 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "krylya-polyota-dmg",
+  "name": "Крылья полёта",
+  "sourceKey": "dmg",
+  "sourcePage": 178,
+  "srcUrl": "krylya-polyota-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "krylya-polyota-dmg-fx1",
+      "name": "Крылья полёта",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "movement.fly",
+          "value": "60",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Действием преврати плащ в крылья. На час получаешь скорость полёта 60 футов. По окончании отсчитай 1к12 часов до следующего применения."
+}

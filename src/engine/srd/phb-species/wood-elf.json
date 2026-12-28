@@ -1,0 +1,42 @@
+{
+  "id": "wood-elf",
+  "key": "wood-elf",
+  "type": "species",
+  "name": "Лесной эльф",
+  "nameEn": "Wood Elf",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "medium"
+  ],
+  "speed": {
+    "walk": 35
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "wisdom": 1
+      }
+    },
+    "weaponProficiencies": [
+      "longsword",
+      "shortsword",
+      "shortbow",
+      "longbow"
+    ]
+  },
+  "features": [
+    {
+      "key": "mask",
+      "name": "Маскировка в дикой местности",
+      "sourcePage": 24,
+      "description": "Для попытки спрятаться достаточно слабой заслонённости от листвы, осадков, тумана или другого природного явления."
+    }
+  ],
+  "parentKey": "elf",
+  "sourcePage": 24,
+  "description": "Подраса эльфов. Мудрость +1. Скорость 35 футов. Освоены длинный и короткий луки, длинный и короткий мечи."
+}

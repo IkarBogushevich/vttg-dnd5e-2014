@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kub-silovogo-polya-dmg",
+  "name": "Куб силового поля",
+  "sourceKey": "dmg",
+  "sourcePage": 178,
+  "srcUrl": "kub-silovogo-polya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 36,
+    "current": 36,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к20"
+  },
+  "automationStatus": "partial",
+  "description": "Действием выбери грань. До минуты вокруг тебя движется куб со стороной 15 футов. За 1–5 зарядов он преграждает путь газам, неживой материи, живому, магии или всему сразу. Шестая грань снимает поле без расхода."
+}

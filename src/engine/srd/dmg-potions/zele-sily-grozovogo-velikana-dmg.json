@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-sily-grozovogo-velikana-dmg",
+  "name": "Зелье силы грозового великана",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-sily-grozovogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-sily-grozovogo-velikana-dmg-fx1",
+      "name": "Зелье силы грозового великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "29",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На час Сила становится 29, если до приёма она была ниже. По окончании верни исходное значение."
+}

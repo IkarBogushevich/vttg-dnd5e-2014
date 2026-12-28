@@ -1,0 +1,31 @@
+{
+  "id": "mech-krazhi-zhizni-skimitar-dmg",
+  "name": "Меч кражи жизни — скимитар",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scimitar",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-krazhi-zhizni-skimitar-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Если на к20 атаки выпало 20 и цель не относится к нежити или конструктам, добавь 10 некротического урона и получи 10 временных хитов."
+}

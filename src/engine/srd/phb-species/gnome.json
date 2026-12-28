@@ -1,0 +1,44 @@
+{
+  "id": "gnome",
+  "key": "gnome",
+  "type": "species",
+  "name": "Гном",
+  "nameEn": "Gnome",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "small"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [
+    {
+      "type": "language",
+      "items": [
+        "Общий",
+        "Гномский"
+      ]
+    }
+  ],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "intelligence": 2
+      }
+    },
+    "darkvision": 60
+  },
+  "features": [
+    {
+      "key": "cunning",
+      "name": "Гномья хитрость",
+      "sourcePage": 37,
+      "description": "Против магии совершай спасброски Интеллекта, Мудрости и Харизмы с преимуществом."
+    }
+  ],
+  "sourcePage": 35,
+  "description": "Интеллект +2. Маленький размер, скорость 25 футов и тёмное зрение 60 футов. Лесной гном получает иллюзию, скальный учится мастерить устройства."
+}

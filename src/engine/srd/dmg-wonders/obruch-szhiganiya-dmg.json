@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "obruch-szhiganiya-dmg",
+  "name": "Обруч сжигания",
+  "sourceKey": "dmg",
+  "sourcePage": 185,
+  "srcUrl": "obruch-szhiganiya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Раз до следующего рассвета действием примени «Палящий луч». Для каждого луча отдельно брось дальнобойную атаку заклинанием с бонусом +5."
+}

@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "tom-ponimaniya-dmg",
+  "name": "Том понимания",
+  "sourceKey": "dmg",
+  "sourcePage": 208,
+  "srcUrl": "tom-ponimaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Прочти том и выполни упражнения за 48 часов в пределах 6 дней. Мудрость и её максимум растут на 2. Следующее применение доступно через 100 лет."
+}

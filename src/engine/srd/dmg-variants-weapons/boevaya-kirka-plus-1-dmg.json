@@ -1,0 +1,29 @@
+{
+  "id": "boevaya-kirka-plus-1-dmg",
+  "name": "Боевая кирка +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "war-pick",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "boevaya-kirka-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 1к8 (колющий)."
+}

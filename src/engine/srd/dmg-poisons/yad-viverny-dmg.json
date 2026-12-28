@@ -1,0 +1,23 @@
+{
+  "id": "yad-viverny-dmg",
+  "srcUrl": "yad-viverny-dmg",
+  "name": "Яд виверны",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 1200,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Доставляется через рану. Спасбросок Телосложения Сл 15 против 7к6 урона ядом. При успехе засчитай половину."
+}

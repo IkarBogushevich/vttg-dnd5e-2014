@@ -1,0 +1,34 @@
+{
+  "id": "solnechnyy-luch-phb",
+  "type": "spell",
+  "name": "Солнечный луч",
+  "level": 6,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "увеличительное стекло"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (60-футовая линия)",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Sunbeam",
+  "description": "Вы выпускаете линией солнечный луч шириной 5 футов и длиной 60 футов. Каждое существо в линии должно совершить спасбросок Телосложения. При провале существо получает 6к8 урона излучением и получает состояние ослеплённый до начала вашего следующего хода. При успешном спасброске существо получает половину урона. \nДо окончания длительности заклинания вы можете действием магия создать новую линию луча. \nНа время длительности заклинания над вами сияет частица яркого света, излучающая яркий свет в радиусе 30 футов и тусклый свет ещё на 30 футов. Этот свет является солнечным."
+}

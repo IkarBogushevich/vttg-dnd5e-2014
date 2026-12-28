@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-skorosti-dmg",
+  "name": "Зелье скорости",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-skorosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "На 1 минуту получи эффект «Ускорения» без концентрации. Отметь удвоенную скорость, +2 к КД, преимущество на спасброски Ловкости и дополнительное действие с ограниченным выбором. Учти заторможенность по окончании."
+}

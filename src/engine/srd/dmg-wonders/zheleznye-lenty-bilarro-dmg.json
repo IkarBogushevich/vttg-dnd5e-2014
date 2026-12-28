@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "zheleznye-lenty-bilarro-dmg",
+  "name": "Железные ленты Биларро",
+  "sourceKey": "dmg",
+  "sourcePage": 162,
+  "srcUrl": "zheleznye-lenty-bilarro-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием брось шар в цель не крупнее Огромной в 60 футах. К дальнобойной атаке добавь Ловкость и бонус мастерства. Попадание опутывает. Вырваться можно Силой Сл 20, после провала нужно ждать сутки до следующей попытки."
+}

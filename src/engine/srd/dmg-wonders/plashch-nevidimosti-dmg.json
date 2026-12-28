@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "plashch-nevidimosti-dmg",
+  "name": "Плащ невидимости",
+  "sourceKey": "dmg",
+  "sourcePage": 189,
+  "srcUrl": "plashch-nevidimosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 120,
+    "current": 120,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Подними капюшон действием, чтобы исчезнуть вместе со снаряжением. Суммарный запас 2 часа, счёт веди минутами. За каждые 12 часов без использования восстанавливается 1 час."
+}

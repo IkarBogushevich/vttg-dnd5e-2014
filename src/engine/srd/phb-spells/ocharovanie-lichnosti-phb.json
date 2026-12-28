@@ -1,0 +1,35 @@
+{
+  "id": "ocharovanie-lichnosti-phb",
+  "type": "spell",
+  "name": "Очарование личности",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Charm Person",
+  "description": "1 гуманоид, которого вы видите в пределах дистанции, совершает спасбросок Мудрости. Он делает это с преимуществом, если вы или ваши союзники сражаетесь с ним. В случае провала спасброска цель получает состояние очарованный до окончания действия заклинания или до тех пор, пока вы или ваши союзники не нанесёте ей урон. Очарованный гуманоид становится дружественным по отношению к вам. Когда заклинание заканчивается, то цель осознаёт, что была очарована вами.",
+  "higherLevelDescription": "Вы можете выбрать 1 дополнительное существо за каждый уровень ячейки выше 1."
+}

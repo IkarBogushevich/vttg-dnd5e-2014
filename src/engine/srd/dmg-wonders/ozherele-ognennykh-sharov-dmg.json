@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ozherele-ognennykh-sharov-dmg",
+  "name": "Ожерелье огненных шаров",
+  "sourceKey": "dmg",
+  "sourcePage": 186,
+  "srcUrl": "ozherele-ognennykh-sharov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием брось бусину на 60 футов, чтобы вызвать «Огненный шар» 3-го уровня со Сл 15. Каждая дополнительная бусина в одном броске повышает уровень на 1. Потраченные бусины не возвращаются."
+}

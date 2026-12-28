@@ -1,0 +1,21 @@
+{
+  "id": "hide-phb",
+  "name": "Шкурный доспех",
+  "nameEn": "Hide",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 12,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "hide",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 12,
+  "stealthDisadvantage": false,
+  "maxDexBonus": 2,
+  "sourcePage": 145,
+  "description": "КД 12 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту."
+}

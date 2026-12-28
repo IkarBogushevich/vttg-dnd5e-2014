@@ -1,0 +1,54 @@
+{
+  "id": "oruzhie-preduprezhdeniya-arbalet-lyogkiy-dmg",
+  "name": "Оружие предупреждения — арбалет лёгкий",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 5.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "light-crossbow",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "loading"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 80,
+    "long": 320
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 187,
+  "srcUrl": "oruzhie-preduprezhdeniya-arbalet-lyogkiy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "oruzhie-preduprezhdeniya-arbalet-lyogkiy-dmg-fx1",
+      "name": "Оружие предупреждения — арбалет лёгкий",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "initiative.advantage"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки, пока носишь оружие, совершаешь бросок инициативы с преимуществом. Ты и товарищи в 30 футах защищены от внезапности, кроме недееспособности по иной причине, чем обычный сон. При начале боя оружие будит спящих. Урон 1к8 (колющий). Обычная дистанция 80 футов, с помехой — до 320 футов. Свойства — боеприпас, двуручное, перезарядка. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак."
+}

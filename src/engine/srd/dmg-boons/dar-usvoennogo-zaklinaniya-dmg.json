@@ -1,0 +1,19 @@
+{
+  "id": "dar-usvoennogo-zaklinaniya-dmg",
+  "name": "Дар усвоенного заклинания",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Выбери одно доступное тебе заклинание волшебника, колдуна или чародея. Применяй его на минимальном для этого заклинания уровне без расхода ячейки."
+}

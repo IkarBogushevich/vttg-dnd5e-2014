@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "talisman-sfery-dmg",
+  "name": "Талисман сферы",
+  "sourceKey": "dmg",
+  "sourcePage": 207,
+  "srcUrl": "talisman-sfery-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Держа талисман, удвой бонус мастерства при проверке Магии для управления сферой аннигиляции. Если контролируешь её в начале хода, действием передвинь на 10 футов плюс 10 футов за единицу модификатора Интеллекта."
+}

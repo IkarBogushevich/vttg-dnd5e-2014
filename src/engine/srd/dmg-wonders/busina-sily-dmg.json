@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "busina-sily-dmg",
+  "name": "Бусина силы",
+  "sourceKey": "dmg",
+  "sourcePage": 152,
+  "srcUrl": "busina-sily-dmg",
+  "quantity": 1,
+  "weight": 0.0625,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Действием брось бусину на расстояние до 60 футов. В радиусе 10 футов проверка Ловкости Сл 15 защищает от 5к4 силового урона и заключения в сферу на минуту. Сфера с содержимым весит 1 фунт."
+}

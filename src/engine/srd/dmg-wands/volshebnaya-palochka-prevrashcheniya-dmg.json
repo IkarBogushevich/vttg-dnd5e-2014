@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-prevrashcheniya-dmg",
+  "name": "Волшебная палочка превращения",
+  "sourceKey": "dmg",
+  "sourcePage": 154,
+  "srcUrl": "volshebnaya-palochka-prevrashcheniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "Действием потрать 1 заряд на «Превращение». Для сопротивляющейся цели Сл спасброска Мудрости 15. Поддерживай концентрацию."
+}

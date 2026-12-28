@@ -1,0 +1,40 @@
+{
+  "id": "blagoslovenie-ponimaniya-dmg",
+  "name": "Благословение понимания",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "blagoslovenie-ponimaniya-dmg-fx1",
+      "name": "Благословение понимания",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.wisdom",
+          "value": "max(0, min(2, 22 - @wis))",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Повысь Мудрость на 2. Для этой прибавки верхняя граница равна 22."
+}

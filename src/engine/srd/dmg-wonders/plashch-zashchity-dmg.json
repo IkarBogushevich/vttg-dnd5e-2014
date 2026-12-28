@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "plashch-zashchity-dmg",
+  "name": "Плащ защиты",
+  "sourceKey": "dmg",
+  "sourcePage": 189,
+  "srcUrl": "plashch-zashchity-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "plashch-zashchity-dmg-fx1",
+      "name": "Плащ защиты",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки надетый плащ повышает КД и все спасброски на 1."
+}

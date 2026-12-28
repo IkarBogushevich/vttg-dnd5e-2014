@@ -1,0 +1,33 @@
+{
+  "id": "zhestokoe-oruzhie-pika-dmg",
+  "name": "Жестокое оружие — пика",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 18.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "pike",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "reach",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.piercing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-pika-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к10 (колющий). Свойства — двуручное, досягаемость, тяжёлое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов. Существо Маленького размера атакует с помехой."
+}

@@ -1,0 +1,556 @@
+{
+  "id": "ranger",
+  "key": "ranger",
+  "type": "class",
+  "name": "Следопыт",
+  "nameEn": "Ranger",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 10,
+  "primaryAbilities": [
+    "dexterity",
+    "wisdom"
+  ],
+  "armorProficiencies": [
+    "light",
+    "medium",
+    "shield"
+  ],
+  "weaponProficiencies": [
+    "simple",
+    "martial"
+  ],
+  "toolProficiencies": [],
+  "savingThrowProficiencies": [
+    "strength",
+    "dexterity"
+  ],
+  "skillChoices": {
+    "count": 3,
+    "from": [
+      "animalHandling",
+      "athletics",
+      "insight",
+      "investigation",
+      "nature",
+      "perception",
+      "stealth",
+      "survival"
+    ]
+  },
+  "spellcasting": {
+    "type": "half",
+    "ability": "wisdom",
+    "startLevel": 2
+  },
+  "subclassLevel": 3,
+  "subclassLabel": "Архетип следопыта",
+  "subclasses": [
+    {
+      "key": "hunter",
+      "name": "Охотник",
+      "nameEn": "Hunter",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "hunter-3-0",
+          "name": "Добыча охотника",
+          "level": 3,
+          "subclassKey": "hunter",
+          "sourcePage": 92,
+          "automationStatus": "manual",
+          "description": "Выбери усиление против уже раненой цели, крупного противника или нескольких врагов рядом."
+        },
+        {
+          "key": "hunter-7-0",
+          "name": "Оборонительная тактика",
+          "level": 7,
+          "subclassKey": "hunter",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Выбери защиту от провоцированных атак, серии ударов одного врага или испуга."
+        },
+        {
+          "key": "hunter-11-0",
+          "name": "Мультиатака",
+          "level": 11,
+          "subclassKey": "hunter",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Выбери залп по области в 10 футах от точки или круговой удар по целям в 5 футах от себя. Для каждой цели нужен отдельный бросок."
+        },
+        {
+          "key": "hunter-15-0",
+          "name": "Улучшенная защита охотника",
+          "level": 15,
+          "subclassKey": "hunter",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Выбери Увёртливость, перенаправление промаха на соседнюю цель или Невероятное уклонение."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 92,
+      "description": "Умения по уровням — Добыча охотника, Оборонительная тактика, Мультиатака, Улучшенная защита охотника."
+    },
+    {
+      "key": "beast-master",
+      "name": "Повелитель зверей",
+      "nameEn": "Beast Master",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "beast-master-3-0",
+          "name": "Спутник следопыта",
+          "level": 3,
+          "subclassKey": "beast-master",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Выбери зверя не крупнее Среднего с ПО до 1/4. Учитывай бонус мастерства следопыта, минимум 4 хита за уровень и команды действием по правилам 2014 года."
+        },
+        {
+          "key": "beast-master-7-0",
+          "name": "Исключительная тренировка",
+          "level": 7,
+          "subclassKey": "beast-master",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Если зверь не атакует, бонусным действием можно приказать ему ускориться, отойти, уклониться или помочь."
+        },
+        {
+          "key": "beast-master-11-0",
+          "name": "Звериная ярость",
+          "level": 11,
+          "subclassKey": "beast-master",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Получив приказ атаковать, спутник может совершить две атаки."
+        },
+        {
+          "key": "beast-master-15-0",
+          "name": "Общие заклинания",
+          "level": 15,
+          "subclassKey": "beast-master",
+          "sourcePage": 93,
+          "automationStatus": "manual",
+          "description": "Когда применяешь заклинание к себе, можешь также затронуть спутника в 30 футах."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 93,
+      "description": "Умения по уровням — Спутник следопыта, Исключительная тренировка, Звериная ярость, Общие заклинания."
+    }
+  ],
+  "features": [
+    {
+      "key": "ranger-1-0",
+      "name": "Избранный враг",
+      "level": 1,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Начиная с 1 уровня у вас есть значительный опыт изучения, выслеживания и убийства определённого вида врагов.\n\nВыберите тип избранного врага: аберрации, великаны, драконы, звери, исчадия, конструкты, монстры, небожители, нежить, растения, слизи, феи или элементали. Вместо этого вы можете выбрать две расы гуманоидов.\n\nВы совершаете с преимуществом проверки Мудрости (Выживание) для выслеживания избранных врагов и проверки Интеллекта, чтобы вспомнить о них информацию. Вы также изучаете один язык на ваш выбор, на котором говорит выбранный вид.\n\nНа 6 и 14 уровнях вы выбираете ещё по одному виду избранного врага и по одному языку."
+    },
+    {
+      "key": "ranger-1-1",
+      "name": "Исследователь природы",
+      "level": 1,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Начиная с 1 уровня вы особенно хорошо знакомы с одним видом местности: арктика, болото, горы, леса, побережье, пустыня, Подземье или равнины.\n\nНаходясь на избранной местности, вы удваиваете бонус мастерства для проверок Интеллекта и Мудрости с навыками, которыми владеете. Кроме того, при путешествии по ней в течение часа и дольше вы получаете следующие преимущества:\n\n- Труднопроходимая местность не замедляет путешествие группы.\n- Группа не может заблудиться, кроме как из-за магии.\n- Вы всегда знаете, где находитесь и который час, даже занимаясь другим делом.\n- При путешествии в одиночку вы двигаетесь скрытно в нормальном темпе.\n- Собирая пищу, вы находите вдвое больше обычного.\n- Выслеживая других существ, вы узнаёте их точное количество, размеры и давность прохождения.\n\nНа 6 и 10 уровнях вы выбираете ещё по одному виду местности."
+    },
+    {
+      "key": "ranger-2-0",
+      "name": "Боевой стиль",
+      "level": 2,
+      "sourcePage": 91,
+      "automationStatus": "partial",
+      "choices": [
+        {
+          "key": "archery",
+          "name": "Стрельба",
+          "activeEffects": [
+            {
+              "id": "ranger-archery",
+              "name": "Стрельба",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "attack.ranged",
+                  "mode": "add",
+                  "value": "2",
+                  "priority": 20
+                }
+              ],
+              "flags": []
+            }
+          ]
+        },
+        {
+          "key": "defense",
+          "name": "Оборона",
+          "activeEffects": [
+            {
+              "id": "ranger-defense",
+              "name": "Оборона",
+              "icon": "tabler:sparkles",
+              "disabled": false,
+              "origin": "feature",
+              "transfer": false,
+              "duration": {
+                "type": "permanent"
+              },
+              "changes": [
+                {
+                  "key": "armorClass",
+                  "mode": "add",
+                  "value": "1",
+                  "priority": 20,
+                  "condition": "self.armor === \"light\" || self.armor === \"medium\" || self.armor === \"heavy\""
+                }
+              ],
+              "flags": []
+            }
+          ]
+        },
+        {
+          "key": "dueling",
+          "name": "Дуэлянт"
+        },
+        {
+          "key": "two-weapon-fighting",
+          "name": "Сражение двумя оружиями"
+        }
+      ],
+      "choiceConfig": {
+        "count": 1
+      },
+      "description": "Начиная со 2 уровня вы выбираете боевой стиль: Стрельба, Оборона, Дуэлянт или Бой двумя оружиями. Повторно выбрать тот же вариант нельзя."
+    },
+    {
+      "key": "ranger-2-1",
+      "name": "Использование заклинаний",
+      "level": 2,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Начиная со 2 уровня вы учитесь использовать магическую сущность природы для сотворения заклинаний.\n\nВы знаете фиксированное количество заклинаний следопыта (см. столбец «Известные заклинания»). При получении уровня вы можете заменить одно известное заклинание другим.\n\nБазовая характеристика — Мудрость. Сл спасброска = 8 + бонус мастерства + модификатор Мудрости; бонус атаки заклинанием = бонус мастерства + модификатор Мудрости."
+    },
+    {
+      "key": "ranger-3-0",
+      "name": "Первозданная осведомлённость",
+      "level": 3,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Действием потрать ячейку. На каждую единицу её уровня минуту ощущай присутствие аберраций, драконов, исчадий, небожителей, нежити, фей и элементалей в миле, в избранной местности до 6 миль. Количество и направление остаются неизвестны."
+    },
+    {
+      "key": "ranger-5-0",
+      "name": "Дополнительная атака",
+      "level": 5,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Начиная с 5 уровня вы можете атаковать дважды вместо одного раза, когда в свой ход совершаете действие Атака."
+    },
+    {
+      "key": "ranger-6-0",
+      "name": "Избранный враг",
+      "level": 6,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Выбери ещё один вид врагов и связанный с ним язык. Распространи на него преимущества выслеживания и проверок знаний."
+    },
+    {
+      "key": "ranger-6-1",
+      "name": "Исследователь природы",
+      "level": 6,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Расширь область действия способностей исследователя ещё на один тип местности по выбору."
+    },
+    {
+      "key": "ranger-8-0",
+      "name": "Тропа земли",
+      "level": 8,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Обычная трудная местность и немагические заросли не замедляют движение. Получи преимущество на спасброски против магических растений, мешающих передвижению."
+    },
+    {
+      "key": "ranger-10-0",
+      "name": "Исследователь природы",
+      "level": 10,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Расширь область действия способностей исследователя ещё на один тип местности по выбору."
+    },
+    {
+      "key": "ranger-10-1",
+      "name": "Скрытие на виду",
+      "level": 10,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Минута подготовки с природными материалами позволяет замаскироваться у подходящей поверхности. Сохраняя неподвижность и не предпринимая действий и реакций, добавляй 10 к Скрытности."
+    },
+    {
+      "key": "ranger-14-0",
+      "name": "Избранный враг",
+      "level": 14,
+      "sourcePage": 91,
+      "automationStatus": "manual",
+      "description": "Выбери ещё один вид врагов и связанный с ним язык. Распространи на него преимущества выслеживания и проверок знаний."
+    },
+    {
+      "key": "ranger-14-1",
+      "name": "Исчезновение",
+      "level": 14,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Начиная с 14 уровня вы можете использовать действие Засада бонусным действием в свой ход. Кроме того, вас нельзя выследить немагическими средствами, если вы сами этого не захотите."
+    },
+    {
+      "key": "ranger-18-0",
+      "name": "Дикие чувства",
+      "level": 18,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Невидимость для тебя сама по себе больше не даёт помеху твоей атаке по цели. Если ты не ослеплён и не оглох, замечаешь местоположение нескрытого невидимого существа в 30 футах."
+    },
+    {
+      "key": "ranger-20-0",
+      "name": "Убийца врагов",
+      "level": 20,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "На 20 уровне вы становитесь непревзойдённым охотником. Один раз в каждый свой ход вы можете добавить модификатор Мудрости к броску атаки или к броску урона по избранному врагу. Вы можете сделать это до или после броска, но до применения его эффектов."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 92,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "ranger-1-0",
+        "ranger-1-1"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 0
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "ranger-2-0",
+        "ranger-2-1"
+      ],
+      "newSpells": 2,
+      "preparedSpells": 2
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "ranger-3-0"
+      ],
+      "newSpells": 1,
+      "preparedSpells": 3
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 3
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "ranger-5-0"
+      ],
+      "newSpells": 1,
+      "preparedSpells": 4
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "ranger-6-0",
+        "ranger-6-1"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 4
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": [],
+      "newSpells": 1,
+      "preparedSpells": 5
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "ranger-8-0",
+        "asi-8"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 5
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newSpells": 1,
+      "preparedSpells": 6
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "ranger-10-0",
+        "ranger-10-1"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 6
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [],
+      "newSpells": 1,
+      "preparedSpells": 7
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 7
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newSpells": 1,
+      "preparedSpells": 8
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "ranger-14-0",
+        "ranger-14-1"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 8
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": [],
+      "newSpells": 1,
+      "preparedSpells": 9
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 9
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": [],
+      "newSpells": 1,
+      "preparedSpells": 10
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "ranger-18-0"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 10
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ],
+      "newSpells": 1,
+      "preparedSpells": 11
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "ranger-20-0"
+      ],
+      "newSpells": 0,
+      "preparedSpells": 11
+    }
+  ],
+  "counters": [],
+  "sourcePage": 89,
+  "description": "Кость хитов — к10. Выбор подкласса на уровне 3. Варианты — Охотник, Повелитель зверей."
+}

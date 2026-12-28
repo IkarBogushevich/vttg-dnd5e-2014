@@ -1,0 +1,31 @@
+{
+  "id": "pregrada-zhizni-phb",
+  "type": "spell",
+  "name": "Преграда жизни",
+  "level": 5,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (10-футовый радиус)",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Antilife Shell",
+  "description": "Вокруг тебя движется барьер радиусом 10 футов. Через него не проходят и не дотягиваются живые существа, кроме нежити и конструктов. Магия и выстрелы проходят. Если двинуть барьер так, что он вынудит существо пройти сквозь него, эффект закончится."
+}

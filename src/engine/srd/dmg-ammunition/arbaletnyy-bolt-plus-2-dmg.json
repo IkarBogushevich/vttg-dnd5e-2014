@@ -1,0 +1,23 @@
+{
+  "ammunitionType": "bolts",
+  "consumable": true,
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "id": "arbaletnyy-bolt-plus-2-dmg",
+  "name": "Арбалетный болт +2",
+  "sourceKey": "dmg",
+  "sourcePage": 151,
+  "srcUrl": "arbaletnyy-bolt-plus-2-dmg",
+  "quantity": 1,
+  "weight": 0.075,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "При выстреле этим боеприпасом получаешь +2 к попаданию и +2 к урону. После попадания магия боеприпаса иссякает."
+}

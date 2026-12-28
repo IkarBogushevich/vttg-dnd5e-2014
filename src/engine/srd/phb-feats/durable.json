@@ -1,0 +1,24 @@
+{
+  "id": "durable",
+  "name": "Крепкий",
+  "nameEn": "Tough",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "modifiers": {
+      "hitPoints": {
+        "perAcquisitionLevel": 2,
+        "perLevelAfterAcquisition": 2
+      }
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Максимум хитов сразу вырастает на удвоенный текущий уровень персонажа. Каждый следующий уровень приносит ещё 2 хита сверх обычного прироста."
+}

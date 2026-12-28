@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "chasha-komandovaniya-vodyanymi-elementalyami-dmg",
+  "name": "Чаша командования водяными элементалями",
+  "sourceKey": "dmg",
+  "sourcePage": 211,
+  "srcUrl": "chasha-komandovaniya-vodyanymi-elementalyami-dmg",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Заполни чашу водой. Действием произнеси команду, чтобы призвать водяного элементаля по правилам «Призыва элементаля». До следующего рассвета повторный призыв невозможен."
+}

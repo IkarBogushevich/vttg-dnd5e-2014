@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "poyas-sily-ledyanogo-velikana-dmg",
+  "name": "Пояс силы ледяного великана",
+  "sourceKey": "dmg",
+  "sourcePage": 196,
+  "srcUrl": "poyas-sily-ledyanogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "poyas-sily-ledyanogo-velikana-dmg-fx1",
+      "name": "Пояс силы ледяного великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "23",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Для настроенного владельца Сила становится 23, если собственное значение ниже."
+}

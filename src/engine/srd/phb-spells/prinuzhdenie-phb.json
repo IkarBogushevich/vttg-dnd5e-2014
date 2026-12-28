@@ -1,0 +1,30 @@
+{
+  "id": "prinuzhdenie-phb",
+  "type": "spell",
+  "name": "Принуждение",
+  "level": 4,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Compulsion",
+  "description": "Каждое существо на ваш выбор, которое вы видите в пределах дистанции, должно преуспеть в спасброске Мудрости или оказаться под воздействием состояния очарованный до окончания действия заклинания.\nНа протяжении длительности заклинания вы можете совершать бонусное действие, чтобы указать направление, горизонтальное вам. Каждая очарованная цель должна использовать всю свою скорость для передвижения в этом направлении в свой следующий ход, выбирая самый безопасный путь. После того как существо переместится таким образом, оно повторяет спасбросок. При успешном спасброске заклинание для этого существа заканчивается."
+}

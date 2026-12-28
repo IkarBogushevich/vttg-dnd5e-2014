@@ -1,0 +1,67 @@
+{
+  "id": "soprotivlenie-phb",
+  "type": "spell",
+  "name": "Сопротивление",
+  "level": 0,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "крошечный плащ"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "sourcePage": 279,
+  "activeEffects": [
+    {
+      "id": "soprotivlenie",
+      "name": "Сопротивление",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbsoprotivlenie",
+      "triggers": [
+        {
+          "id": "phb-d4",
+          "event": "activate",
+          "actions": [
+            {
+              "type": "notify",
+              "text": "Бонус к спасброску",
+              "roll": "1d4"
+            },
+            {
+              "type": "removeSelf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nameEn": "Resistance",
+  "description": "Одно согласное существо получает 1к4 к одному спасброску до окончания заклинания. После броска бонус расходуется."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kolchuga-ifritov-dmg",
+  "name": "Кольчуга ифритов",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 55,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "chain-mail",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 16,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 13,
+  "sourcePage": 177,
+  "srcUrl": "kolchuga-ifritov-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "activeEffects": [
+    {
+      "id": "kolchuga-ifritov-dmg-fx1",
+      "name": "Кольчуга ифритов",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "immunity.fire"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Кольчуга +3 даёт иммунитет к огню, знание языка Игнан и возможность идти по расплавленной породе как по твёрдой поверхности."
+}

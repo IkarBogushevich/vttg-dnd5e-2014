@@ -1,0 +1,21 @@
+{
+  "id": "padded-phb",
+  "name": "Стёганый доспех",
+  "nameEn": "Padded",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 8,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "padded",
+  "equipmentCategory": "light",
+  "baseArmorAC": 11,
+  "stealthDisadvantage": true,
+  "maxDexBonus": null,
+  "sourcePage": 145,
+  "description": "КД 11 + модификатор Ловкости. Надеть можно за 1 минуту, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

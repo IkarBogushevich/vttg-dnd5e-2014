@@ -1,0 +1,33 @@
+{
+  "id": "trident-phb",
+  "name": "Трезубец",
+  "nameEn": "Trident",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "trident",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "thrown",
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing",
+      "versatileFormula": "1к8@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 149,
+  "description": "Урон 1к6 или 1к8 при хвате двумя руками (колющий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — метательное, универсальное."
+}

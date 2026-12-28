@@ -1,0 +1,36 @@
+{
+  "id": "pryzhok-phb",
+  "type": "spell",
+  "name": "Прыжок",
+  "level": 1,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "задняя лапка кузнечика"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "ranger",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Jump",
+  "description": "Вы касаетесь согласного существа. Один раз в каждый свой ход до окончания действия заклинания это существо может прыгнуть на расстояние до 30 футов, потратив 10 футов перемещения.",
+  "higherLevelDescription": "Вы можете выбрать одну дополнительную цель за каждый уровень ячейки заклинания выше 1."
+}

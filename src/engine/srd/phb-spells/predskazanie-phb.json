@@ -1,0 +1,34 @@
+{
+  "id": "predskazanie-phb",
+  "type": "spell",
+  "name": "Предсказание",
+  "level": 4,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "благовоние и приношение божеству от 25 зм",
+    "materialCost": 25,
+    "materialConsumed": true
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Divination",
+  "description": "Это заклинание устанавливает контакт с богом или его слугой. Вы задаёте 1 вопрос о конкретной цели, событии или деятельности, которые должны произойти в течение 7 дней. Мастер даёт честный ответ, который может быть короткой фразой или загадочным стихом. Заклинание не учитывает обстоятельства, которые могут изменить ответ, такие как наложение других заклинаний.\nЕсли вы накладываете это заклинание несколько раз до завершения продолжительного отдыха, то существует накопительный шанс 25% за каждое использование, начиная со второго, что вы не получите ответ."
+}

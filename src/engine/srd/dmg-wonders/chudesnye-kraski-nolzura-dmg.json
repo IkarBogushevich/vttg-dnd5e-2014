@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "chudesnye-kraski-nolzura-dmg",
+  "name": "Чудесные краски Нолзура",
+  "sourceKey": "dmg",
+  "sourcePage": 211,
+  "srcUrl": "chudesnye-kraski-nolzura-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Нарисованные на поверхности неодушевлённые предметы становятся настоящими. Один горшок покрывает до 1 000 квадратных футов. Учитывай доступный объём и предел ценности созданного предмета в 25 зм. Для качественной детали Мастер может потребовать проверку."
+}

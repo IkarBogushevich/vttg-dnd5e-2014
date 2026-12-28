@@ -1,0 +1,66 @@
+{
+  "id": "ukazanie-phb",
+  "type": "spell",
+  "name": "Указание",
+  "level": 0,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "sourcePage": 285,
+  "activeEffects": [
+    {
+      "id": "ukazanie",
+      "name": "Указание",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [],
+      "tag": "phbukazanie",
+      "triggers": [
+        {
+          "id": "phb-d4",
+          "event": "activate",
+          "actions": [
+            {
+              "type": "notify",
+              "text": "Бонус к проверке характеристики",
+              "roll": "1d4"
+            },
+            {
+              "type": "removeSelf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nameEn": "Guidance",
+  "description": "Согласная цель может добавить 1к4 к одной проверке характеристики. Выбрать момент можно до или после броска."
+}

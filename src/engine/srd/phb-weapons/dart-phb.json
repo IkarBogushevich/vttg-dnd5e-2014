@@ -1,0 +1,32 @@
+{
+  "id": "dart-phb",
+  "name": "Дротик",
+  "nameEn": "Dart",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0.25,
+  "cost": "5 мм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "dart",
+  "weaponCategory": "simple",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "thrown",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 149,
+  "description": "Урон 1к4 (колющий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — метательное, фехтовальное. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "prizyv-zagrazhdeniya-phb",
+  "type": "spell",
+  "name": "Призыв заграждения",
+  "level": 3,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "метательное оружие или один боеприпас"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (60-футовый конус)",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Создайте конус из копий боеприпаса или метательного оружия. Спасбросок Ловкости уменьшает 3к8 урона вдвое."
+}

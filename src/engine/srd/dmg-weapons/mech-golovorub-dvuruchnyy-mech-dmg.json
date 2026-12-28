@@ -1,0 +1,32 @@
+{
+  "id": "mech-golovorub-dvuruchnyy-mech-dmg",
+  "name": "Меч головоруб — двуручный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "2к6@dmg.slashing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-golovorub-dvuruchnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 3,
+  "automationStatus": "partial",
+  "description": "Меч +3 игнорирует сопротивление рубящему урону. Натуральная 20 отсекает голову подходящей цели. Если существо защищено от обезглавливания, вместо отсечения нанеси дополнительно 6к8 рубящего урона. Исход определяет Мастер с учётом анатомии цели."
+}

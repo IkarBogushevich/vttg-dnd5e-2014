@@ -1,0 +1,37 @@
+{
+  "id": "solnechnyy-klinok-dmg",
+  "name": "Солнечный клинок",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.radiant",
+      "versatileFormula": "1к10@dmg.radiant"
+    },
+    {
+      "formula": "1к8@dmg.radiant@target.type.undead",
+      "requiresAttunement": true
+    }
+  ],
+  "sourcePage": 201,
+  "srcUrl": "solnechnyy-klinok-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Бонусным действием включай или гаси клинок. Активный меч +2 с фехтовальным свойством наносит излучение, по нежити ещё 1к8. Владения коротким или длинным мечом достаточно. Солнечный свет по умолчанию яркий в 15 футах и тусклый ещё в 15."
+}

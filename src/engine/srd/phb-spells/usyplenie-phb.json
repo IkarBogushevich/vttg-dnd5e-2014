@@ -1,0 +1,33 @@
+{
+  "id": "usyplenie-phb",
+  "type": "spell",
+  "name": "Усыпление",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "немного мелкого песка, лепестки розы или сверчок"
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Sleep",
+  "description": "Распределите 5к8 хитов сна в радиусе 20 футов, начиная с наименьших текущих хитов. Нежить и невосприимчивые к очарованию не засыпают. За дополнительный круг добавьте 2к8."
+}

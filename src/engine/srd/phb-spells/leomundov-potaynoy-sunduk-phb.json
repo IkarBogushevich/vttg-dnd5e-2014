@@ -1,0 +1,33 @@
+{
+  "id": "leomundov-potaynoy-sunduk-phb",
+  "type": "spell",
+  "name": "Леомундов потайной сундук",
+  "level": 4,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "сундук 90 × 60 × 60 см от 5 000 зм и его миниатюрная копия от 50 зм из того же материала",
+    "materialCost": 5050
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Secret Chest",
+  "description": "Спрячьте сундук на Эфирном плане. Для возвращения понадобится его миниатюрная копия."
+}

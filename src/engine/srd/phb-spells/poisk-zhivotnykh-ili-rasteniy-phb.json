@@ -1,0 +1,34 @@
+{
+  "id": "poisk-zhivotnykh-ili-rasteniy-phb",
+  "type": "spell",
+  "name": "Поиск животных или растений",
+  "level": 2,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "фрагмент меха ищейки"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Locate Animals or Plants",
+  "description": "Опишите или назовите конкретный вид зверя, растения (существа) или немагического растения. Вы узнаете направление и расстояние до ближайшего существа или растения этого вида в пределах 5 миль, если таковые имеются."
+}

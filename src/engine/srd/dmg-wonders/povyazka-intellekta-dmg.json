@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "povyazka-intellekta-dmg",
+  "name": "Повязка интеллекта",
+  "sourceKey": "dmg",
+  "sourcePage": 190,
+  "srcUrl": "povyazka-intellekta-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "povyazka-intellekta-dmg-fx1",
+      "name": "Повязка интеллекта",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.intelligence",
+          "value": "19",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока носишь настроенную повязку, Интеллект равен 19, если без неё он был ниже."
+}

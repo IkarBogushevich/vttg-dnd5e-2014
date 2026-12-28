@@ -1,0 +1,32 @@
+{
+  "id": "mech-mesti-dlinnyy-mech-dmg",
+  "name": "Меч мести — длинный меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    }
+  ],
+  "sourcePage": 183,
+  "srcUrl": "mech-mesti-dlinnyy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Меч +1 с проклятием. С другим оружием атаки совершаются с помехой. Если существо ранит тебя в бою, проверь Мудрость Сл 15. При провале преследуй и атакуй обидчика до разрешения конфликта по условиям проклятия."
+}

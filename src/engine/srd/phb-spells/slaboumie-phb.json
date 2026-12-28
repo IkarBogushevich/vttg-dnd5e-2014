@@ -1,0 +1,34 @@
+{
+  "id": "slaboumie-phb",
+  "type": "spell",
+  "name": "Слабоумие",
+  "level": 8,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "стеклянные, глиняные, хрустальные либо каменные шарики"
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "druid",
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Feeblemind",
+  "description": "Цель получает 4к6 психического урона. При провале спасброска Интеллекта Интеллект и Харизма падают до 1. Новая попытка возможна каждые 30 дней."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dar-vosstanovleniya-zaklinaniy-dmg",
+  "name": "Дар восстановления заклинаний",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "При применении любого известного или подготовленного заклинания можно сохранить ячейку. Восстанови эту возможность продолжительным отдыхом."
+}

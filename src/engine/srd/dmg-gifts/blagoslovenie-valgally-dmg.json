@@ -1,0 +1,19 @@
+{
+  "id": "blagoslovenie-valgally-dmg",
+  "name": "Благословение Валгаллы",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Призови на час 2к4 + 2 духов берсерков, как у серебряного рога Валгаллы. Между призывами должно пройти не меньше семи суток."
+}

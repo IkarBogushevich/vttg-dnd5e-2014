@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-ukloneniya-dmg",
+  "name": "Кольцо уклонения",
+  "sourceKey": "dmg",
+  "sourcePage": 177,
+  "srcUrl": "koltso-ukloneniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "Если провалил спасбросок Ловкости, реакцией потрать заряд и замени результат успехом. Запас 3 заряда, на рассвете восстанавливается 1к3."
+}

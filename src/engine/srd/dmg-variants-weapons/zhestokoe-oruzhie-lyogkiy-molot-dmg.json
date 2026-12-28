@@ -1,0 +1,35 @@
+{
+  "id": "zhestokoe-oruzhie-lyogkiy-molot-dmg",
+  "name": "Жестокое оружие — лёгкий молот",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "light-hammer",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-lyogkiy-molot-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к4 (дробящий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — лёгкое, метательное."
+}

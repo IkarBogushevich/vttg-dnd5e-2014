@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "medalon-mysley-dmg",
+  "name": "Медальон мыслей",
+  "sourceKey": "dmg",
+  "sourcePage": 183,
+  "srcUrl": "medalon-mysley-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к3"
+  },
+  "automationStatus": "partial",
+  "description": "За 1 заряд действием наложи «Обнаружение мыслей» со Сл 13. Поддерживай концентрацию, пока считываешь мысли."
+}

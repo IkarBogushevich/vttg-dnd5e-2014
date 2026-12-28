@@ -1,0 +1,48 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "mantiya-zvyozd-dmg",
+  "name": "Мантия звёзд",
+  "sourceKey": "dmg",
+  "sourcePage": 180,
+  "srcUrl": "mantiya-zvyozd-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 6,
+    "current": 6,
+    "recovery": "manual",
+    "cost": 1,
+    "formula": "1к6"
+  },
+  "activeEffects": [
+    {
+      "id": "mantiya-zvyozd-dmg-fx1",
+      "name": "Мантия звёзд",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Даёт +1 к спасброскам. Оторванная крупная звезда выпускает «Волшебную стрелу» 5-го уровня. На закате возвращается 1к6 звёзд из шести. Также позволяет действием переходить на Астральный план и обратно."
+}

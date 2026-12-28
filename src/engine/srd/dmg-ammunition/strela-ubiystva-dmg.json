@@ -1,0 +1,22 @@
+{
+  "ammunitionType": "arrows",
+  "consumable": true,
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "id": "strela-ubiystva-dmg",
+  "name": "Стрела убийства",
+  "sourceKey": "dmg",
+  "sourcePage": 204,
+  "srcUrl": "strela-ubiystva-dmg",
+  "quantity": 1,
+  "weight": 0.05,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Перед выдачей укажи вид существ. Если стрела ранит такую цель, та совершает спасбросок Телосложения Сл 17 от дополнительных 6к10 колющего урона. Успех уменьшает добавку вдвое. После срабатывания стрела теряет силу."
+}

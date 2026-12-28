@@ -1,0 +1,42 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "plashch-pauka-dmg",
+  "name": "Плащ паука",
+  "sourceKey": "dmg",
+  "sourcePage": 190,
+  "srcUrl": "plashch-pauka-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "activeEffects": [
+    {
+      "id": "plashch-pauka-dmg-fx1",
+      "name": "Плащ паука",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.poison"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Сопротивление яду, скорость лазания равна ходьбе. Можешь идти по стенам и потолку со свободными руками. Паутина не мешает движению. Раз до рассвета наложи «Паутину» со Сл 13."
+}

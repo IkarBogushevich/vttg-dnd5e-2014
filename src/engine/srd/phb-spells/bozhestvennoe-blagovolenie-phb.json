@@ -1,0 +1,31 @@
+{
+  "id": "bozhestvennoe-blagovolenie-phb",
+  "type": "spell",
+  "name": "Божественное благоволение",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "bonus-action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "paladin"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Divine Favor",
+  "description": "До окончания действия заклинания ваши атаки оружием наносят дополнительные 1к4 урона излучением при попадании."
+}

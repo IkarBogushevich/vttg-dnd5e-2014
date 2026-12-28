@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "medalon-zdorovya-dmg",
+  "name": "Медальон здоровья",
+  "sourceKey": "dmg",
+  "sourcePage": 183,
+  "srcUrl": "medalon-zdorovya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Защищает от болезней. Уже имеющаяся болезнь не проявляется, пока медальон надет, но может вернуться после снятия."
+}

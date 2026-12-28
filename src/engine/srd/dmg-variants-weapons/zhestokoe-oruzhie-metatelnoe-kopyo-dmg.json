@@ -1,0 +1,34 @@
+{
+  "id": "zhestokoe-oruzhie-metatelnoe-kopyo-dmg",
+  "name": "Жестокое оружие — метательное копьё",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "javelin",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-metatelnoe-kopyo-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к6 (колющий). Обычная дистанция 30 футов, с помехой — до 120 футов. Свойства — метательное."
+}

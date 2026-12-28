@@ -1,0 +1,33 @@
+{
+  "id": "proklyatie-phb",
+  "type": "spell",
+  "name": "Проклятие",
+  "level": 3,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Bestow Curse",
+  "description": "Коснись цели. При провале Мудрости выбери помеху на проверки и спасброски одной характеристики, помеху на атаки против тебя, риск пропустить действие при провале Мудрости в начале хода либо дополнительные 1к8 некротического урона от твоих атак и заклинаний. При ячейке от 5-го уровня концентрация не требуется. Срок зависит от уровня ячейки."
+}

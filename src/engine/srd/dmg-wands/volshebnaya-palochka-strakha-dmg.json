@@ -1,0 +1,27 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-strakha-dmg",
+  "name": "Волшебная палочка страха",
+  "sourceKey": "dmg",
+  "sourcePage": 155,
+  "srcUrl": "volshebnaya-palochka-strakha-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 7,
+    "current": 7,
+    "recovery": "dawn",
+    "cost": 1,
+    "formula": "1к6+1"
+  },
+  "automationStatus": "partial",
+  "description": "За 1 заряд отдай магический приказ бежать или пасть ниц. За 2 заряда выпусти конус страха длиной 60 футов на срок до минуты. Сл спасброска Мудрости 15, активация занимает действие."
+}

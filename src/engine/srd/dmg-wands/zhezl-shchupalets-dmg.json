@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-shchupalets-dmg",
+  "name": "Жезл щупалец",
+  "sourceKey": "dmg",
+  "sourcePage": 161,
+  "srcUrl": "zhezl-shchupalets-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием направь каждое из трёх щупалец на цель в 15 футах. Бросок атаки +9, попадание даёт 1к6 дробящего урона. Три попадания в одну цель требуют Телосложения Сл 15 против замедления и ограничения действий на срок до минуты."
+}

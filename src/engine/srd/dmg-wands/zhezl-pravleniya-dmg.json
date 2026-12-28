@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-pravleniya-dmg",
+  "name": "Жезл правления",
+  "sourceKey": "dmg",
+  "sourcePage": 161,
+  "srcUrl": "zhezl-pravleniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием потребуй подчинения от видимых существ в радиусе 120 футов, которые тебя слышат. При провале Мудрости Сл 15 они очарованы на 8 часов. Причинённый вред или приказ вопреки природе цели может разрушить эффект."
+}

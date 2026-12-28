@@ -1,0 +1,31 @@
+{
+  "id": "neuderzhimaya-plyaska-otto-phb",
+  "type": "spell",
+  "name": "Неудержимая пляска отто",
+  "level": 6,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Irresistible Dance",
+  "description": "Цель тратит перемещение на танец, атаки по ней получают преимущество. Действием она может попытаться завершить эффект спасброском Мудрости."
+}

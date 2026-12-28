@@ -1,0 +1,34 @@
+{
+  "id": "soobshchenie-phb",
+  "type": "spell",
+  "name": "Сообщение",
+  "level": 0,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "фрагмент медной проволоки"
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "round",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "sourcePage": 278,
+  "nameEn": "Message",
+  "description": "Шёпотом обратитесь к существу в пределах дистанции. Ответ услышите только вы. Плотные преграды могут блокировать связь."
+}

@@ -1,0 +1,572 @@
+{
+  "id": "barbarian",
+  "key": "barbarian",
+  "type": "class",
+  "name": "Варвар",
+  "nameEn": "Barbarian",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "hitDie": 12,
+  "primaryAbilities": [
+    "strength"
+  ],
+  "armorProficiencies": [
+    "light",
+    "medium",
+    "shield"
+  ],
+  "weaponProficiencies": [
+    "simple",
+    "martial"
+  ],
+  "toolProficiencies": [],
+  "savingThrowProficiencies": [
+    "strength",
+    "constitution"
+  ],
+  "skillChoices": {
+    "count": 2,
+    "from": [
+      "animalHandling",
+      "athletics",
+      "intimidation",
+      "nature",
+      "perception",
+      "survival"
+    ]
+  },
+  "spellcasting": null,
+  "subclassLevel": 3,
+  "subclassLabel": "Путь варвара",
+  "subclasses": [
+    {
+      "key": "berserker",
+      "name": "Путь берсерка",
+      "nameEn": "Path of the Berserker",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "berserker-3-0",
+          "name": "Бешенство",
+          "level": 3,
+          "subclassKey": "berserker",
+          "sourcePage": 49,
+          "automationStatus": "manual",
+          "description": "Войдя в бешенство, со следующего хода в ярости атакуй вблизи бонусным действием. В конце получи степень истощения."
+        },
+        {
+          "key": "berserker-6-0",
+          "name": "Бездумная ярость",
+          "level": 6,
+          "subclassKey": "berserker",
+          "sourcePage": 49,
+          "automationStatus": "manual",
+          "description": "В ярости не действуют испуг и очарование. Уже наложенные эффекты приостанавливаются."
+        },
+        {
+          "key": "berserker-10-0",
+          "name": "Устрашающее присутствие",
+          "level": 10,
+          "subclassKey": "berserker",
+          "sourcePage": 49,
+          "automationStatus": "manual",
+          "description": "Действием испугай видимую цель в 30 футах, спасбросок Мудрости против 8 + мастерство + модификатор Харизмы."
+        },
+        {
+          "key": "berserker-14-0",
+          "name": "Возмездие",
+          "level": 14,
+          "subclassKey": "berserker",
+          "sourcePage": 50,
+          "automationStatus": "manual",
+          "description": "После урона от существа в 5 футах реакцией атакуй его в ближнем бою."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 49,
+      "description": "Умения по уровням — Бешенство, Бездумная ярость, Устрашающее присутствие, Возмездие."
+    },
+    {
+      "key": "totem-warrior",
+      "name": "Путь тотемного воина",
+      "nameEn": "Path of the Totem Warrior",
+      "unlockLevel": 3,
+      "features": [
+        {
+          "key": "totem-warrior-3-0",
+          "name": "Искатель духов",
+          "level": 3,
+          "subclassKey": "totem-warrior",
+          "sourcePage": 50,
+          "automationStatus": "manual",
+          "description": "Ритуалами применяй «Звериное чутьё» и «Разговор с животными»."
+        },
+        {
+          "key": "totem-warrior-3-1",
+          "name": "Тотемный дух",
+          "level": 3,
+          "subclassKey": "totem-warrior",
+          "sourcePage": 50,
+          "automationStatus": "manual",
+          "description": "Выбери усиление ярости. Медведь повышает защиту, орёл помогает передвигаться, волк помогает соседним союзникам атаковать."
+        },
+        {
+          "key": "totem-warrior-6-0",
+          "name": "Аспект зверя",
+          "level": 6,
+          "subclassKey": "totem-warrior",
+          "sourcePage": 50,
+          "automationStatus": "manual",
+          "description": "Получаешь отдельное свойство тотема для путешествий, наблюдения или переноски грузов."
+        },
+        {
+          "key": "totem-warrior-10-0",
+          "name": "Говорящий с духами",
+          "level": 10,
+          "subclassKey": "totem-warrior",
+          "sourcePage": 50,
+          "automationStatus": "manual",
+          "description": "Свяжись с духом тотема ритуалом «Общение с природой»."
+        },
+        {
+          "key": "totem-warrior-14-0",
+          "name": "Тотемное единство",
+          "level": 14,
+          "subclassKey": "totem-warrior",
+          "sourcePage": 50,
+          "automationStatus": "manual",
+          "description": "Выбери ещё одну силу зверя для ярости. Можно изменить выбранное ранее направление."
+        }
+      ],
+      "sourceKey": "phb",
+      "sourcePage": 50,
+      "description": "Умения по уровням — Искатель духов, Тотемный дух, Аспект зверя, Говорящий с духами, Тотемное единство."
+    }
+  ],
+  "features": [
+    {
+      "key": "barbarian-1-0",
+      "name": "Ярость",
+      "level": 1,
+      "sourcePage": 48,
+      "activeEffects": [
+        {
+          "id": "rage",
+          "name": "Ярость",
+          "icon": "tabler:sparkles",
+          "disabled": true,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "minutes",
+            "value": 1
+          },
+          "changes": [
+            {
+              "key": "damage.melee",
+              "mode": "add",
+              "value": "2 + steps(@classLevel, 9, 16)",
+              "priority": 20,
+              "condition": "attack.ability === \"strength\""
+            }
+          ],
+          "flags": [
+            "resistance.bludgeoning",
+            "resistance.piercing",
+            "resistance.slashing",
+            "abilityCheck.advantage.strength",
+            "save.advantage.strength"
+          ],
+          "activation": {
+            "mode": "toggle",
+            "cost": "bonus",
+            "counter": "rage"
+          }
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "В бою вы сражаетесь с первобытной яростью. В свой ход вы можете бонусным действием впасть в ярость.\n\nПока вы в ярости и не носите тяжёлые доспехи, вы получаете следующие преимущества:\n\n- Вы совершаете с преимуществом проверки Силы и спасброски Силы.\n- Совершая рукопашную атаку оружием, использующую Силу, вы получаете бонус к урону, указанный в столбце «Урон от ярости» таблицы варвара.\n- Вы получаете сопротивление дробящему, колющему и рубящему урону.\n\nНаходясь в ярости, вы не можете сотворять заклинания и концентрироваться на них.\n\nЯрость длится 1 минуту. Она заканчивается раньше, если вы теряете сознание или если ваш ход заканчивается, а вы с прошлого хода не атаковали враждебное существо и не получали урон. Вы также можете закончить ярость бонусным действием.\n\nПотратив все использования ярости, вы должны завершить продолжительный отдых, прежде чем сможете впасть в ярость снова."
+    },
+    {
+      "key": "barbarian-1-1",
+      "name": "Защита без доспехов",
+      "level": 1,
+      "sourcePage": 48,
+      "activeEffects": [
+        {
+          "id": "barbarian-ac",
+          "name": "Защита без доспехов",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [
+            {
+              "key": "armorClass",
+              "mode": "override",
+              "value": "10 + @mod.dex + @mod.con",
+              "priority": 20,
+              "condition": "self.armor === \"none\""
+            }
+          ],
+          "flags": []
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Пока вы не носите доспехов, ваш Класс Доспеха равен 10 + модификатор Ловкости + модификатор Телосложения. Вы можете при этом использовать щит и всё равно получать это преимущество."
+    },
+    {
+      "key": "barbarian-2-0",
+      "name": "Безрассудная атака",
+      "level": 2,
+      "sourcePage": 48,
+      "automationStatus": "manual",
+      "description": "Вы можете отбросить заботу о собственной защите ради яростной атаки. Совершая первую атаку в свой ход, вы можете решить атаковать безрассудно. Это даёт вам преимущество на броски рукопашной атаки, использующие Силу, в течение этого хода, но и броски атаки по вам совершаются с преимуществом до начала вашего следующего хода."
+    },
+    {
+      "key": "barbarian-2-1",
+      "name": "Чувство опасности",
+      "level": 2,
+      "sourcePage": 48,
+      "automationStatus": "manual",
+      "description": "Вы обретаете сверхъестественное чутьё на близкую опасность. Вы совершаете с преимуществом спасброски Ловкости от эффектов, которые вы можете видеть, — например от ловушек и заклинаний. Чтобы получить это преимущество, вы не должны быть ослеплены, оглушены или недееспособны."
+    },
+    {
+      "key": "barbarian-5-0",
+      "name": "Дополнительная атака",
+      "level": 5,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Вы можете атаковать дважды вместо одного раза, когда в свой ход совершаете действие Атака."
+    },
+    {
+      "key": "barbarian-5-1",
+      "name": "Быстрое передвижение",
+      "level": 5,
+      "sourcePage": 49,
+      "activeEffects": [
+        {
+          "id": "barbarian-speed",
+          "name": "Быстрое передвижение",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [
+            {
+              "key": "movement.walk",
+              "mode": "add",
+              "value": "10",
+              "priority": 20,
+              "condition": "self.armor === \"none\" || self.armor === \"light\" || self.armor === \"medium\""
+            }
+          ],
+          "flags": []
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Ваша скорость увеличивается на 10 футов, пока вы не носите тяжёлые доспехи."
+    },
+    {
+      "key": "barbarian-7-0",
+      "name": "Дикий инстинкт",
+      "level": 7,
+      "sourcePage": 49,
+      "activeEffects": [
+        {
+          "id": "feral-instinct",
+          "name": "Дикий инстинкт",
+          "icon": "tabler:sparkles",
+          "disabled": false,
+          "origin": "feature",
+          "transfer": false,
+          "duration": {
+            "type": "permanent"
+          },
+          "changes": [],
+          "flags": [
+            "initiative.advantage"
+          ]
+        }
+      ],
+      "automationStatus": "partial",
+      "description": "Ваши инстинкты обостряются настолько, что вы совершаете с преимуществом броски инициативы.\n\nКроме того, если вы застигнуты врасплох в начале боя и не недееспособны, вы можете действовать как обычно в свой первый ход, но только если сначала впадёте в ярость."
+    },
+    {
+      "key": "barbarian-9-0",
+      "name": "Свирепый критический удар",
+      "level": 9,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "При критическом попадании в ближнем бою брось дополнительные кости урона оружия сверх обычного крита. Всего дополнительных костей на этом уровне — 1."
+    },
+    {
+      "key": "barbarian-11-0",
+      "name": "Непреклонная ярость",
+      "level": 11,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Ваша ярость не даёт вам пасть в бою. Если ваши хиты опускаются до 0, пока вы в ярости, и вы не умираете сразу, вы можете совершить спасбросок Телосложения Сл 10. При успехе количество ваших хитов становится равным 1.\n\nКаждый раз, когда вы пользуетесь этим умением после первого, Сл увеличивается на 5. После короткого или продолжительного отдыха Сл возвращается к 10."
+    },
+    {
+      "key": "barbarian-13-0",
+      "name": "Свирепый критический удар (2 кости)",
+      "level": 13,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "При критическом попадании в ближнем бою брось дополнительные кости урона оружия сверх обычного крита. Всего дополнительных костей на этом уровне — 2."
+    },
+    {
+      "key": "barbarian-15-0",
+      "name": "Непрерывная ярость",
+      "level": 15,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Ваша ярость настолько сильна, что теперь она заканчивается раньше времени, только если вы теряете сознание или сами решаете её прекратить."
+    },
+    {
+      "key": "barbarian-17-0",
+      "name": "Свирепый критический удар (3 кости)",
+      "level": 17,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "При критическом попадании в ближнем бою брось дополнительные кости урона оружия сверх обычного крита. Всего дополнительных костей на этом уровне — 3."
+    },
+    {
+      "key": "barbarian-18-0",
+      "name": "Неукротимая мощь",
+      "level": 18,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Если результат вашей проверки Силы меньше значения вашей Силы, вы можете использовать это значение вместо результата."
+    },
+    {
+      "key": "barbarian-20-0",
+      "name": "Дикий чемпион",
+      "level": 20,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Подними Силу и Телосложение на 4. Для обеих характеристик новый предел равен 24."
+    },
+    {
+      "key": "asi-4",
+      "name": "Увеличение характеристик",
+      "level": 4,
+      "abilityImprovement": true,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-8",
+      "name": "Увеличение характеристик",
+      "level": 8,
+      "abilityImprovement": true,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-12",
+      "name": "Увеличение характеристик",
+      "level": 12,
+      "abilityImprovement": true,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-16",
+      "name": "Увеличение характеристик",
+      "level": 16,
+      "abilityImprovement": true,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    },
+    {
+      "key": "asi-19",
+      "name": "Увеличение характеристик",
+      "level": 19,
+      "abilityImprovement": true,
+      "sourcePage": 49,
+      "automationStatus": "manual",
+      "description": "Подними одну характеристику на 2 или две разные на 1, максимум до 20. Если Мастер разрешил черты, вместо этого можно выбрать одну подходящую черту."
+    }
+  ],
+  "levelTable": [
+    {
+      "level": 1,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "barbarian-1-0",
+        "barbarian-1-1"
+      ]
+    },
+    {
+      "level": 2,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "barbarian-2-0",
+        "barbarian-2-1"
+      ]
+    },
+    {
+      "level": 3,
+      "proficiencyBonus": 2,
+      "featureKeys": []
+    },
+    {
+      "level": 4,
+      "proficiencyBonus": 2,
+      "featureKeys": [
+        "asi-4"
+      ]
+    },
+    {
+      "level": 5,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "barbarian-5-0",
+        "barbarian-5-1"
+      ]
+    },
+    {
+      "level": 6,
+      "proficiencyBonus": 3,
+      "featureKeys": []
+    },
+    {
+      "level": 7,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "barbarian-7-0"
+      ]
+    },
+    {
+      "level": 8,
+      "proficiencyBonus": 3,
+      "featureKeys": [
+        "asi-8"
+      ]
+    },
+    {
+      "level": 9,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "barbarian-9-0"
+      ]
+    },
+    {
+      "level": 10,
+      "proficiencyBonus": 4,
+      "featureKeys": []
+    },
+    {
+      "level": 11,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "barbarian-11-0"
+      ]
+    },
+    {
+      "level": 12,
+      "proficiencyBonus": 4,
+      "featureKeys": [
+        "asi-12"
+      ]
+    },
+    {
+      "level": 13,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "barbarian-13-0"
+      ]
+    },
+    {
+      "level": 14,
+      "proficiencyBonus": 5,
+      "featureKeys": []
+    },
+    {
+      "level": 15,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "barbarian-15-0"
+      ]
+    },
+    {
+      "level": 16,
+      "proficiencyBonus": 5,
+      "featureKeys": [
+        "asi-16"
+      ]
+    },
+    {
+      "level": 17,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "barbarian-17-0"
+      ]
+    },
+    {
+      "level": 18,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "barbarian-18-0"
+      ]
+    },
+    {
+      "level": 19,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "asi-19"
+      ]
+    },
+    {
+      "level": 20,
+      "proficiencyBonus": 6,
+      "featureKeys": [
+        "barbarian-20-0"
+      ]
+    }
+  ],
+  "counters": [
+    {
+      "key": "rage",
+      "name": "Ярость",
+      "startLevel": 1,
+      "recovery": "long",
+      "progression": {
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 4,
+        "7": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 4,
+        "12": 5,
+        "13": 5,
+        "14": 5,
+        "15": 5,
+        "16": 5,
+        "17": 6,
+        "18": 6,
+        "19": 6,
+        "20": 6
+      }
+    }
+  ],
+  "sourcePage": 46,
+  "description": "Кость хитов — к12. Выбор подкласса на уровне 3. Варианты — Путь берсерка, Путь тотемного воина."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "zhestokoe-oruzhie-arbalet-tyazhyolyy-dmg",
+  "name": "Жестокое оружие — арбалет тяжёлый",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 18.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "heavy-crossbow",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "ammunition",
+    "two-handed",
+    "loading",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 100,
+    "long": 400
+  },
+  "ammunitionType": "bolts",
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-arbalet-tyazhyolyy-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к10 (колющий). Обычная дистанция 100 футов, с помехой — до 400 футов. Свойства — боеприпас, двуручное, перезарядка, тяжёлое. За каждое действие, бонусное действие или реакцию можно выпустить только один снаряд, даже при наличии дополнительных атак. Существо Маленького размера атакует с помехой."
+}

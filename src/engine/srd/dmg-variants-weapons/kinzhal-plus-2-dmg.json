@@ -1,0 +1,37 @@
+{
+  "id": "kinzhal-plus-2-dmg",
+  "name": "Кинжал +2",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 1.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "dagger",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 186,
+  "srcUrl": "kinzhal-plus-2-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +2 и к броску атаки, и к урону. Урон 1к4 (колющий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — лёгкое, метательное, фехтовальное. Для атаки и урона используй одну и ту же характеристику по выбору — Силу или Ловкость."
+}

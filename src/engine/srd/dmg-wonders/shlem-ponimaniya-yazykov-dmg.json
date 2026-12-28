@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "shlem-ponimaniya-yazykov-dmg",
+  "name": "Шлем понимания языков",
+  "sourceKey": "dmg",
+  "sourcePage": 212,
+  "srcUrl": "shlem-ponimaniya-yazykov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием по желанию применяй «Понимание языков». Оно позволяет понимать буквальный смысл услышанного и прочитанного. Для разговора на чужом языке нужно другое умение."
+}

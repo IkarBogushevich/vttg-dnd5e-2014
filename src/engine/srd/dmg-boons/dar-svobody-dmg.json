@@ -1,0 +1,19 @@
+{
+  "id": "dar-svobody-dmg",
+  "name": "Дар свободы",
+  "sourceKey": "dmg",
+  "sourcePage": 232,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "Попыткам захватить тебя сопротивляйся с преимуществом на проверку характеристики. Потрать действие, чтобы автоматически освободиться от захвата или опутывания, в том числе магического."
+}

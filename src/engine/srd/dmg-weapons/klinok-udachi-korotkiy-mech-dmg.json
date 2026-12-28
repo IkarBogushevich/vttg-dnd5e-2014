@@ -1,0 +1,54 @@
+{
+  "id": "klinok-udachi-korotkiy-mech-dmg",
+  "name": "Клинок удачи — короткий меч",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shortsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "finesse"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "sourcePage": 169,
+  "srcUrl": "klinok-udachi-korotkiy-mech-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "activeWhenCarried": true,
+  "activeEffects": [
+    {
+      "id": "klinok-udachi-korotkiy-mech-dmg-fx1",
+      "name": "Клинок удачи — короткий меч",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Меч +1 добавляет 1 и к спасброскам, пока ты его носишь. Раз до следующего рассвета можно перебросить атаку, проверку или спасбросок и принять новый результат. Отдельно запиши запас желаний 1к4 − 1. Он не пополняется."
+}

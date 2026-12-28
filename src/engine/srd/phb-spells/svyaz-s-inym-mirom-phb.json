@@ -1,0 +1,32 @@
+{
+  "id": "svyaz-s-inym-mirom-phb",
+  "type": "spell",
+  "name": "Связь с иным миром",
+  "level": 5,
+  "school": "divination",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Contact Other Plane",
+  "description": "Соверши спасбросок Интеллекта Сл 15. При провале получи 6к6 психического урона и временно утрать рассудок до продолжительного отдыха или «Высшего восстановления». При успехе задай до пяти вопросов, ответы обычно состоят из одного слова."
+}

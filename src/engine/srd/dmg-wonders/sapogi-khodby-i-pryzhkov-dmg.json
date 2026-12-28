@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "sapogi-khodby-i-pryzhkov-dmg",
+  "name": "Сапоги ходьбы и прыжков",
+  "sourceKey": "dmg",
+  "sourcePage": 198,
+  "srcUrl": "sapogi-khodby-i-pryzhkov-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "sapogi-khodby-i-pryzhkov-dmg-fx1",
+      "name": "Сапоги ходьбы и прыжков",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "movement.walk",
+          "value": "30",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Скорость ходьбы не ниже 30 футов. Тяжёлый доспех и нагрузка не снижают её. Можно прыгать втрое дальше обычного в пределах оставшегося движения."
+}

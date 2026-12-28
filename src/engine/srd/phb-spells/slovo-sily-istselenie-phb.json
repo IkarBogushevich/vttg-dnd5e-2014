@@ -1,0 +1,30 @@
+{
+  "id": "slovo-sily-istselenie-phb",
+  "type": "spell",
+  "name": "Слово силы: исцеление",
+  "level": 9,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Касание возвращает все хиты и снимает несколько тяжёлых состояний. Нежить и конструкты невосприимчивы."
+}

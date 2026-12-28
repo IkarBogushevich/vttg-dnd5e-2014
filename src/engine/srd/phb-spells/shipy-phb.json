@@ -1,0 +1,32 @@
+{
+  "id": "shipy-phb",
+  "type": "spell",
+  "name": "Шипы",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "семь острых шипов или семь заострённых веточек"
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Spike Growth",
+  "description": "Земля в 20-футовой сфере с центром в точке в пределах дистанции покрывается острыми шипами и колючками. Область становится труднопроходимой местностью на всё время действия заклинания. Когда существо перемещается в этой области или внутри неё, оно получает 2к4 колющего урона за каждые 5 футов, которые оно преодолевает. \nПревращённая земля замаскирована, чтобы выглядеть естественно. Любое существо, которое не видело область во время накладывания заклинания, должно совершить действие поиск и преуспеть в проверке Мудрости (Внимательность или Выживание) против Сл. спасброска вашего заклинания, чтобы распознать опасную местность до входа в неё."
+}

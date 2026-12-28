@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "veer-vetra-dmg",
+  "name": "Веер ветра",
+  "sourceKey": "dmg",
+  "sourcePage": 153,
+  "srcUrl": "veer-vetra-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием вызови «Порыв ветра» со Сл 13. До следующего рассвета каждое повторное применение несёт растущий риск разорвать веер, по 20% за повтор."
+}

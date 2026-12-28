@@ -1,0 +1,23 @@
+{
+  "id": "polunochnye-slyozy-dmg",
+  "srcUrl": "polunochnye-slyozy-dmg",
+  "name": "Полуночные слёзы",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 1500,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "После проглатывания яд ждёт следующей полуночи. Если его не обезвредили, в полночь сделай спасбросок Телосложения Сл 17 от 9к6 урона ядом. Успех оставляет половину урона."
+}

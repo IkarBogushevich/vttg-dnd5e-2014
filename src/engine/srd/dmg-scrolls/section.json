@@ -1,0 +1,18 @@
+{
+  "id": "dmg-scrolls",
+  "name": "Свитки",
+  "icon": "tabler:script",
+  "dataKind": "equipment",
+  "view": {
+    "layout": "filtered",
+    "filters": [
+      {
+        "id": "rarity",
+        "label": "Редкость",
+        "type": "enum",
+        "path": "rarity",
+        "style": "list"
+      }
+    ]
+  }
+}

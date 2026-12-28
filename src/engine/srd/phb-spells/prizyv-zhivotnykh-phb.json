@@ -1,0 +1,31 @@
+{
+  "id": "prizyv-zhivotnykh-phb",
+  "type": "spell",
+  "name": "Призыв животных",
+  "level": 3,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Conjure Animals",
+  "description": "Духи фей принимают облик зверей и помогают вам. Выберите от одного зверя с ПО до 2 до восьми с ПО до 1/4. Они используют собственную групповую инициативу."
+}

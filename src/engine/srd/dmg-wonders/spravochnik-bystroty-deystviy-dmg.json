@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "spravochnik-bystroty-deystviy-dmg",
+  "name": "Справочник быстроты действий",
+  "sourceKey": "dmg",
+  "sourcePage": 201,
+  "srcUrl": "spravochnik-bystroty-deystviy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Потрать 48 часов за 6 дней или меньше на чтение и упражнения. Ловкость и её максимум вырастут на 2. Сила книги вернётся через столетие."
+}

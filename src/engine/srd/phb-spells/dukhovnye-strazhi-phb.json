@@ -1,0 +1,32 @@
+{
+  "id": "dukhovnye-strazhi-phb",
+  "type": "spell",
+  "name": "Духовные стражи",
+  "level": 3,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "символ веры"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (15-футовый радиус)",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Spirit Guardians",
+  "description": "При накладывании исключи выбранных видимых существ. Для остальных скорость в 15 футах от тебя вдвое меньше. Когда цель впервые за ход входит в область или начинает в ней ход, Мудрость против 3к8 излучения либо некротического урона в зависимости от мировоззрения. При успехе половина. За каждую ячейку выше 3-го уровня ещё 1к8 за уровень."
+}

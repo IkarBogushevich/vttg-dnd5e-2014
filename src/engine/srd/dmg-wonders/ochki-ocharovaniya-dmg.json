@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "ochki-ocharovaniya-dmg",
+  "name": "Очки очарования",
+  "sourceKey": "dmg",
+  "sourcePage": 187,
+  "srcUrl": "ochki-ocharovaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием потрать заряд, чтобы очаровать видимого гуманоида в 30 футах, который видит тебя. Спасбросок Мудрости Сл 13. При провале цель очарована до часа или пока ты и твои спутники не причините ей вред."
+}

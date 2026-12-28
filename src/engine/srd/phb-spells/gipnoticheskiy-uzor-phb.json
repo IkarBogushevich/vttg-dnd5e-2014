@@ -1,0 +1,34 @@
+{
+  "id": "gipnoticheskiy-uzor-phb",
+  "type": "spell",
+  "name": "Гипнотический узор",
+  "level": 3,
+  "school": "illusion",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "тлеющее благовоние либо сосуд из хрусталя со светящимся маслом"
+  },
+  "range": 120,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Hypnotic Pattern",
+  "description": "Вы создаёте извивающийся узор из цветов в 30-футовом кубе в пределах дистанции. Узор появляется на мгновение и исчезает. Каждое существо в области, которое видит узор, должно преуспеть в спасброске Мудрости или получить состояние очарованный на время действия заклинания. Пока существо очаровано, оно находится в состоянии недееспособный и его скорость равна 0.\nЗаклинание прекращает действовать на поражённое существо, если оно получает урон или если кто-то другой использует действие, чтобы вывести существо из ступора."
+}

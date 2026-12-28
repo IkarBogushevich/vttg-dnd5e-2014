@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "universalnyy-rastvoritel-dmg",
+  "name": "Универсальный растворитель",
+  "sourceKey": "dmg",
+  "sourcePage": 210,
+  "srcUrl": "universalnyy-rastvoritel-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "consumable": true,
+  "automationStatus": "manual",
+  "description": "Действием вылей содержимое на поверхность площадью до квадратного фута. Оно разрушает скрепляющее вещество, включая превосходный клей."
+}

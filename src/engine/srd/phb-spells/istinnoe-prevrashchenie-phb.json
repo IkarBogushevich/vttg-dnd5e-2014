@@ -1,0 +1,33 @@
+{
+  "id": "istinnoe-prevrashchenie-phb",
+  "type": "spell",
+  "name": "Истинное превращение",
+  "level": 9,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "капля ртути, немного гуммиарабика и клуб дыма"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "True Polymorph",
+  "description": "Видимую цель можно изменить из существа в другое существо, из предмета в существо или наоборот. Несогласное существо защищается Мудростью. Для нового существа учитывай предел ПО исходной формы, а для созданного из предмета — ПО до 9 и размер предмета. Полный час концентрации сохраняет превращение до рассеивания."
+}

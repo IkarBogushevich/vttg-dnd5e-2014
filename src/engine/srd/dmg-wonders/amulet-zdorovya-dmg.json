@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "amulet-zdorovya-dmg",
+  "name": "Амулет здоровья",
+  "sourceKey": "dmg",
+  "sourcePage": 150,
+  "srcUrl": "amulet-zdorovya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "amulet-zdorovya-dmg-fx1",
+      "name": "Амулет здоровья",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "ability.constitution",
+          "value": "19",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока амулет надет и настроен, Телосложение равно 19, если исходно было ниже. Проверь изменение максимума хитов за каждый уровень."
+}

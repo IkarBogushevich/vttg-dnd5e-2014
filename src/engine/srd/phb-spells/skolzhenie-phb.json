@@ -1,0 +1,31 @@
+{
+  "id": "skolzhenie-phb",
+  "type": "spell",
+  "name": "Скольжение",
+  "level": 1,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "кусок масла или свиного сала"
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Grease",
+  "description": "Квадрат 10 × 10 футов становится труднопроходимым. При появлении, входе в область или завершении в ней хода проверь Ловкость. При провале существо падает ничком."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ogon-fey-phb",
+  "type": "spell",
+  "name": "Огонь фей",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Faerie Fire",
+  "description": "Объекты в пределах 20-футового куба в пределах дистанции выделяются синим, зелёным или фиолетовым светом (на ваш выбор). Каждое существо в кубе также выделяется, если не проходит спасбросок Ловкости. В течение длительности объекты и поражённые существа излучают тусклый свет в радиусе 10 футов и не могут воспользоваться состоянием невидимый. Броски атаки по затронутым существам или объектам совершаются с преимуществом, если атакующий может их видеть."
+}

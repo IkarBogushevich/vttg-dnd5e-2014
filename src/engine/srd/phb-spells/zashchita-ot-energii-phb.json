@@ -1,0 +1,35 @@
+{
+  "id": "zashchita-ot-energii-phb",
+  "type": "spell",
+  "name": "Защита от энергии",
+  "level": 3,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid",
+    "cleric",
+    "ranger",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Protection From Energy",
+  "description": "Вы касаетесь согласного существа и на длительность заклинания оно получает сопротивление к 1 виду урона на ваш выбор: кислотный, холодный, огненный, электрический или звуковой."
+}

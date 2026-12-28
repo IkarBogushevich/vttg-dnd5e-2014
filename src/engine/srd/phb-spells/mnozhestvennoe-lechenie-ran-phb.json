@@ -1,0 +1,32 @@
+{
+  "id": "mnozhestvennoe-lechenie-ran-phb",
+  "type": "spell",
+  "name": "Множественное лечение ран",
+  "level": 5,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Mass Cure Wounds",
+  "description": "До шести существ в радиусе 30 футов восстанавливают по 3к8 хитов плюс модификатор заклинателя. Каждый дополнительный круг добавляет 1к8."
+}

@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "kamen-siyaniya-dmg",
+  "name": "Камень сияния",
+  "sourceKey": "dmg",
+  "sourcePage": 168,
+  "srcUrl": "kamen-siyaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 50,
+    "current": 50,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Из 50 невосполняемых зарядов можно тратить 1 на ослепляющий луч или 5 на вспышку конусом 30 футов. Телосложение Сл 15 защищает от ослепления. Постоянное освещение включается без расхода."
+}

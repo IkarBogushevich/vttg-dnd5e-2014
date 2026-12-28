@@ -1,0 +1,33 @@
+{
+  "id": "razgovor-s-rasteniyami-phb",
+  "type": "spell",
+  "name": "Разговор с растениями",
+  "level": 3,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (30-футовый радиус)",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "druid",
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Speak with Plants",
+  "description": "В радиусе 30 футов растения наделяются способностью сообщить о событиях последнего дня и выполнять простые просьбы. Можно сделать растительность труднопроходимой или освободить проход. Укоренённые растения остаются на месте."
+}

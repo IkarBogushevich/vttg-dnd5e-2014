@@ -1,0 +1,40 @@
+{
+  "id": "metatelnoe-kopyo-molnii-dmg",
+  "name": "Метательное копьё молнии",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "javelin",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.piercing"
+    }
+  ],
+  "range": {
+    "normal": 30,
+    "long": 120
+  },
+  "sourcePage": 183,
+  "srcUrl": "metatelnoe-kopyo-molnii-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 1,
+    "current": 1,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "При броске произнеси команду. До цели в 120 футах проходит линия шириной 5 футов. Прочие существа на линии проверяют Ловкость Сл 13 против 4к6 электричества с половиной при успехе. По самой цели брось атаку копьём и при попадании добавь 4к6 электричества. Восстановление на рассвете."
+}

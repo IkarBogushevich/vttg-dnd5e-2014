@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "tom-chistykh-mysley-dmg",
+  "name": "Том чистых мыслей",
+  "sourceKey": "dmg",
+  "sourcePage": 208,
+  "srcUrl": "tom-chistykh-mysley-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Потрать 48 часов на книгу и упражнения за период до 6 дней. Интеллект и его верхний предел увеличиваются на 2. Магия тома восстанавливается через 100 лет."
+}

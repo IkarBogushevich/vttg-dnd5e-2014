@@ -1,0 +1,28 @@
+{
+  "id": "quarterstaff-phb",
+  "name": "Боевой посох",
+  "nameEn": "Quarterstaff",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "2 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к6 или 1к8 при хвате двумя руками (дробящий). Свойства — универсальное."
+}

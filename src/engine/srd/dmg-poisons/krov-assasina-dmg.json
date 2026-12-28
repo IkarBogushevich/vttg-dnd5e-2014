@@ -1,0 +1,23 @@
+{
+  "id": "krov-assasina-dmg",
+  "srcUrl": "krov-assasina-dmg",
+  "name": "Кровь ассасина",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 150,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "При проглатывании спасбросок Телосложения Сл 10. Неудача даёт 1к12 урона ядом и отравление на 24 часа. При успехе только половина урона."
+}

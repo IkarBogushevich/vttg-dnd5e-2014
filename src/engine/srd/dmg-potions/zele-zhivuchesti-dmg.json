@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-zhivuchesti-dmg",
+  "name": "Зелье живучести",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-zhivuchesti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Сними все степени истощения и прекрати действующие болезни и яды. В течение суток каждая потраченная Кость Хитов даёт максимально возможное лечение."
+}

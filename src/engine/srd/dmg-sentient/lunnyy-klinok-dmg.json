@@ -1,0 +1,32 @@
+{
+  "id": "lunnyy-klinok-dmg",
+  "name": "Лунный клинок",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "longsword",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.slashing",
+      "versatileFormula": "1к10@dmg.slashing"
+    }
+  ],
+  "sourcePage": 217,
+  "srcUrl": "lunnyy-klinok-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Согласие меча и связь с эльфийским родом определяют владельца. Первая руна даёт +1 к атаке и урону. Уточните у Мастера число остальных рун и свойства каждой. Они могут менять бонус, критический диапазон или давать отдельные силы. Сохрани выбранные руны в копии предмета."
+}

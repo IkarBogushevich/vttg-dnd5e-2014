@@ -1,0 +1,30 @@
+{
+  "id": "zavesa-strel-phb",
+  "type": "spell",
+  "name": "Завеса стрел",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "как минимум четыре стрелы или арбалетных болта"
+  },
+  "range": 5,
+  "rangeUnit": "ft",
+  "durationValue": 8,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "ranger"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "description": "Четыре боеприпаса охраняют область и выстреливают в приблизившихся существ. Спасбросок Ловкости позволяет избежать урона."
+}

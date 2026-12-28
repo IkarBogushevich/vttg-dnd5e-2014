@@ -1,0 +1,33 @@
+{
+  "id": "slovo-sily-oglushenie-phb",
+  "type": "spell",
+  "name": "Слово силы: оглушение",
+  "level": 8,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false
+  },
+  "range": 60,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "bard",
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Power Word Stun",
+  "description": "Вы подавляете разум одного существа, которое видите в пределах дистанции. Если у цели 150 или меньше хитов, то она получает состояние ошеломлённый. В противном случае её скорость становится 0 до начала вашего следующего хода. \nОшеломленная цель делает спасбросок Телосложения в конце каждого своего хода, заканчивая это состояние при успехе."
+}

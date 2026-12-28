@@ -1,0 +1,33 @@
+{
+  "id": "netlennye-ostanki-phb",
+  "type": "spell",
+  "name": "Нетленные останки",
+  "level": 2,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "соль и по медяку на каждый глаз усопшего на весь срок"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 10,
+  "durationUnit": "day",
+  "concentration": false,
+  "ritual": true,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Gentle Repose",
+  "description": "Вы прикасаетесь к трупу или другим останкам. На время действия заклинания цель защищена от разложения и не может стать нежитью.\nЭто заклинание также увеличивает ограничение по времени, в течение которого труп можно возродить, так как дни, проведённые под воздействием этого заклинания, не учитываются при подсчёте времени со дня смерти для таких заклинаний как Низшее воскрешение [Revivify]."
+}

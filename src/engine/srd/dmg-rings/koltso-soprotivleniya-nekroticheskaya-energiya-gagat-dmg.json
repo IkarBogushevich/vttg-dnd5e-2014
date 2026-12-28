@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-soprotivleniya-nekroticheskaya-energiya-gagat-dmg",
+  "name": "Кольцо сопротивления — Некротическая энергия (гагат)",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-soprotivleniya-nekroticheskaya-energiya-gagat-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "koltso-soprotivleniya-nekroticheskaya-energiya-gagat-dmg-fx1",
+      "name": "Кольцо сопротивления — Некротическая энергия (гагат)",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.necrotic"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "После настройки кольцо даёт сопротивление виду урона из названия. Деление выполняется один раз, даже если на персонаже несколько источников такого же сопротивления."
+}

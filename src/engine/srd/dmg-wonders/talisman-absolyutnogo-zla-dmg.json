@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "talisman-absolyutnogo-zla-dmg",
+  "name": "Талисман абсолютного зла",
+  "sourceKey": "dmg",
+  "sourcePage": 207,
+  "srcUrl": "talisman-absolyutnogo-zla-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "uses": {
+    "max": 6,
+    "current": 6,
+    "recovery": "manual",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "В руках злого жреца или паладина даёт +2 к атакам заклинаниями как священный символ. Зарядом можно открыть провал под доброй целью на земле в 120 футах, спасбросок Ловкости Сл 20. Иное мировоззрение делает прикосновение опасным."
+}

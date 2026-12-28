@@ -1,0 +1,41 @@
+{
+  "id": "adamantinovyy-dospekh-cheshuychatyy-dospekh-dmg",
+  "name": "Адамантиновый доспех — чешуйчатый доспех",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 45,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "scale-mail",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 150,
+  "srcUrl": "adamantinovyy-dospekh-cheshuychatyy-dospekh-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "isAdamantine": true,
+  "activeEffects": [
+    {
+      "id": "adamantinovyy-dospekh-cheshuychatyy-dospekh-dmg-fx1",
+      "name": "Адамантиновый доспех — чешуйчатый доспех",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "defense.critImmunity"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока ты в этом доспехе, критическое попадание по тебе становится обычным. Применяй это до броска дополнительных костей за критический удар."
+}

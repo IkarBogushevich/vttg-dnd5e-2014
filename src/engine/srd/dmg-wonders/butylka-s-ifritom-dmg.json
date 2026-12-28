@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "butylka-s-ifritom-dmg",
+  "name": "Бутылка с ифритом",
+  "sourceKey": "dmg",
+  "sourcePage": 152,
+  "srcUrl": "butylka-s-ifritom-dmg",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Открой действием. При первом освобождении Мастер бросает к100. Ифрит может напасть, временно служить владельцу или исполнить три желания. Зафиксируй полученный вариант для следующих открытий."
+}

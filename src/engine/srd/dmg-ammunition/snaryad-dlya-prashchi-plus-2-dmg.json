@@ -1,0 +1,23 @@
+{
+  "ammunitionType": "sling-bullets",
+  "consumable": true,
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "id": "snaryad-dlya-prashchi-plus-2-dmg",
+  "name": "Снаряд для пращи +2",
+  "sourceKey": "dmg",
+  "sourcePage": 151,
+  "srcUrl": "snaryad-dlya-prashchi-plus-2-dmg",
+  "quantity": 1,
+  "weight": 0.075,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 2,
+  "automationStatus": "partial",
+  "description": "При выстреле этим боеприпасом получаешь +2 к попаданию и +2 к урону. После попадания магия боеприпаса иссякает."
+}

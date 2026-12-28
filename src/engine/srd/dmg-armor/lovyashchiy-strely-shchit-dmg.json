@@ -1,0 +1,23 @@
+{
+  "id": "lovyashchiy-strely-shchit-dmg",
+  "name": "Ловящий стрелы щит",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "shield",
+  "equipmentCategory": "shield",
+  "baseArmorAC": 2,
+  "stealthDisadvantage": false,
+  "sourcePage": 179,
+  "srcUrl": "lovyashchiy-strely-shchit-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Дополнительно +2 к КД против дальнобойных атак. Если стреляют в существо в 5 футах от тебя, реакцией можно стать целью этой атаки вместо него."
+}

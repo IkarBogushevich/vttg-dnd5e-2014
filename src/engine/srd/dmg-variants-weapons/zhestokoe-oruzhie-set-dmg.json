@@ -1,0 +1,30 @@
+{
+  "id": "zhestokoe-oruzhie-set-dmg",
+  "name": "Жестокое оружие — сеть",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 3.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "net",
+  "weaponCategory": "martial",
+  "rangeType": "ranged",
+  "weaponProperties": [
+    "thrown",
+    "special"
+  ],
+  "range": {
+    "normal": 5,
+    "long": 15
+  },
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-set-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Попадание опутывает существо не крупнее Большого, если оно не бесформенно. Чтобы освободиться, нужно действие и проверка Силы Сл 10 либо 5 рубящего урона по сети с КД 10. Независимо от числа доступных атак за действие, бонусное действие или реакцию возможен только один бросок сети. Обычная дистанция 5 футов, с помехой — до 15 футов. Свойства — метательное, особое."
+}

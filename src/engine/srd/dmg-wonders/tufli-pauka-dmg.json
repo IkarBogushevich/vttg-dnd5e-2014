@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "tufli-pauka-dmg",
+  "name": "Туфли паука",
+  "sourceKey": "dmg",
+  "sourcePage": 209,
+  "srcUrl": "tufli-pauka-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Можно ходить по вертикальным поверхностям и потолку со свободными руками. Скорость лазания равна ходьбе. Слишком скользкие поверхности вроде льда исключаются."
+}

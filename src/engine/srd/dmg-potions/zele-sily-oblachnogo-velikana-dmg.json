@@ -1,0 +1,47 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-sily-oblachnogo-velikana-dmg",
+  "name": "Зелье силы облачного великана",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-sily-oblachnogo-velikana-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-sily-oblachnogo-velikana-dmg-fx1",
+      "name": "Зелье силы облачного великана",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "hours",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "ability.strength",
+          "value": "27",
+          "mode": "upgrade",
+          "priority": 20
+        }
+      ],
+      "flags": [],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "На час значение Силы становится 27. Если Сила уже 27 или выше, зелье ничего не изменяет."
+}

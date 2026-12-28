@@ -1,0 +1,34 @@
+{
+  "id": "pir-geroev-phb",
+  "type": "spell",
+  "name": "Пир героев",
+  "level": 6,
+  "school": "conjuration",
+  "castingTimeValue": 10,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "чаша с самоцветами от 1 000 зм",
+    "materialCost": 1000,
+    "materialConsumed": true
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Heroes' Feast",
+  "description": "Вы создаёте пир, который появляется на поверхности в незанятом кубе с длиной ребра 10 футов рядом с вами. Пир занимает 1 час и исчезает по истечении этого времени, а его благотворные эффекты вступают в силу только после окончания этого часа. В пире могут участвовать до 12 существ. \nСущество, принявшее участие в пире, получает несколько эффектов, которые действуют в течение 24 часов. Существо получает сопротивление урону ядом, иммунитет к состояниям испуганный и отравленный. Его максимальное количество хитов также увеличивается на 2к10, и оно получает столько же хитов."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "blagoslovenie-zashchity-dmg",
+  "name": "Благословение защиты",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "activeEffects": [
+    {
+      "id": "blagoslovenie-zashchity-dmg-fx1",
+      "name": "Благословение защиты",
+      "origin": "feature",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "armorClass",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.all",
+          "value": "1",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока действует благословение, прибавляй 1 к КД и ко всем спасброскам."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pauk-phb",
+  "type": "spell",
+  "name": "Паук",
+  "level": 2,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "капля битума и паук"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Spider Climb",
+  "description": "Вы касаетесь 1 согласное существо и до окончания длительности заклинания оно получает способность перемещаться вверх, вниз и вдоль вертикальных поверхностей, а также по потолкам, оставаясь при этом со свободными руками. Цель также получает скорость лазания, равную её обычной скорости.",
+  "higherLevelDescription": "Вы можете выбрать 1 дополнительное существо за каждый уровень ячейки выше 2."
+}

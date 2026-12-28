@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "ring",
+  "id": "koltso-svobodnykh-deystviy-dmg",
+  "name": "Кольцо свободных действий",
+  "sourceKey": "dmg",
+  "sourcePage": 176,
+  "srcUrl": "koltso-svobodnykh-deystviy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Труднопроходимые клетки не замедляют носителя. Магия не может уменьшить его скорость, опутать или парализовать."
+}

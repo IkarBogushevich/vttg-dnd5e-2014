@@ -1,0 +1,21 @@
+{
+  "id": "breastplate-phb",
+  "name": "Кираса",
+  "nameEn": "Breastplate",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 20,
+  "cost": "400 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "breastplate",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 14,
+  "stealthDisadvantage": false,
+  "maxDexBonus": 2,
+  "sourcePage": 145,
+  "description": "КД 14 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту."
+}

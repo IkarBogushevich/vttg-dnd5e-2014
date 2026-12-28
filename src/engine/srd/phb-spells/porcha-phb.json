@@ -1,0 +1,105 @@
+{
+  "id": "porcha-phb",
+  "type": "spell",
+  "name": "Порча",
+  "level": 1,
+  "school": "enchantment",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "капля крови"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "creature",
+  "saveType": "charisma",
+  "classKeys": [
+    "bard",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "activeEffects": [
+    {
+      "id": "porcha",
+      "name": "Порча",
+      "disabled": false,
+      "origin": "spell",
+      "transfer": false,
+      "effectTarget": "target",
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [
+        {
+          "key": "attack.melee",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.ranged",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "attack.spell",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.strength",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.dexterity",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.constitution",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.intelligence",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.wisdom",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        },
+        {
+          "key": "save.charisma",
+          "value": "-1к4",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "sourcePage": 262,
+  "nameEn": "Bane",
+  "description": "До 3 существ в пределах дистанции, которых вы видите, должны совершить спасброски Харизмы. Пока заклинание активно, каждый раз, когда цель, провалившая этот спасбросок, совершает бросок атаки или спасбросок, она должна бросать к4 и вычитать выпавший результат из броска атаки или спасброска.",
+  "higherLevelDescription": "Вы можете сделать целью 1 дополнительное существо за каждый уровень ячейки выше 1."
+}

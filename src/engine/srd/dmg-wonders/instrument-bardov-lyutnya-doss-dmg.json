@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "instrument-bardov-lyutnya-doss-dmg",
+  "name": "Инструмент бардов — Лютня Досс",
+  "sourceKey": "dmg",
+  "sourcePage": 166,
+  "srcUrl": "instrument-bardov-lyutnya-doss-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Играй действием, чтобы применить одно из заклинаний инструмента. Каждое возвращается отдельно на рассвете. Общие силы — полёт, невидимость, левитация и защита от зла и добра.\n\nДополнительно доступны дружба с животными, защита от яда и защита от энергии (огонь)."
+}

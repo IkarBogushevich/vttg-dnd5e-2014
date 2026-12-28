@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "rog-valgally-zheleznyy-dmg",
+  "name": "Рог Валгаллы — железный",
+  "sourceKey": "dmg",
+  "sourcePage": 197,
+  "srcUrl": "rog-valgally-zheleznyy-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием призови в 60 футах 5к4 + 5 берсерков на час. Нужно владение всем воинским оружием. Если условие не выполнено, они нападут на тебя. Повторное применение через 7 дней."
+}

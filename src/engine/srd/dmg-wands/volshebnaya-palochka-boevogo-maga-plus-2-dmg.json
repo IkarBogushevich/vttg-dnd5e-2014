@@ -1,0 +1,41 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "volshebnaya-palochka-boevogo-maga-plus-2-dmg",
+  "name": "Волшебная палочка боевого мага +2",
+  "sourceKey": "dmg",
+  "sourcePage": 153,
+  "srcUrl": "volshebnaya-palochka-boevogo-maga-plus-2-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "volshebnaya-palochka-boevogo-maga-plus-2-dmg-fx1",
+      "name": "Волшебная палочка боевого мага +2",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [
+        {
+          "key": "attack.spell",
+          "value": "2",
+          "mode": "add",
+          "priority": 20
+        }
+      ],
+      "flags": []
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Держи палочку в руке и добавляй указанный в названии бонус к броскам атак заклинаниями. Эти атаки игнорируют половинное укрытие. Сложность спасбросков остаётся прежней."
+}

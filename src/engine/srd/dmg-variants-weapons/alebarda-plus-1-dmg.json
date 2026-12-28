@@ -1,0 +1,34 @@
+{
+  "id": "alebarda-plus-1-dmg",
+  "name": "Алебарда +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "halberd",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed",
+    "reach",
+    "heavy"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к10@dmg.slashing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 186,
+  "srcUrl": "alebarda-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 1к10 (рубящий). Свойства — двуручное, досягаемость, тяжёлое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов. Существо Маленького размера атакует с помехой."
+}

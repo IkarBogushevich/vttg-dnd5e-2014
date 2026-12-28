@@ -1,0 +1,27 @@
+{
+  "id": "sickle-phb",
+  "name": "Серп",
+  "nameEn": "Sickle",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "1 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "sickle",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.slashing"
+    }
+  ],
+  "sourcePage": 149,
+  "description": "Урон 1к4 (рубящий). Свойства — лёгкое."
+}

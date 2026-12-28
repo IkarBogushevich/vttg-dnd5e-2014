@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-lazaniya-dmg",
+  "name": "Зелье лазания",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-lazaniya-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "На час скорость лазания становится равна скорости ходьбы. При подъёме проверки Атлетики выполняются с преимуществом."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ukhod-za-umirayushchim-phb",
+  "type": "spell",
+  "name": "Уход за умирающим",
+  "level": 0,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "creature",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "sourcePage": 286,
+  "activeEffects": [
+    {
+      "id": "ukhod-za-umirayushchim",
+      "name": "Уход за умирающим",
+      "origin": "spell",
+      "disabled": false,
+      "transfer": false,
+      "effectTarget": "target",
+      "tag": "phbSpareTheDying",
+      "duration": {
+        "type": "special"
+      },
+      "changes": [],
+      "flags": []
+    }
+  ],
+  "nameEn": "Spare the Dying",
+  "description": "Касание стабилизирует живое существо с нулём хитов. Хиты не восстанавливаются. На нежить и конструктов не действует."
+}

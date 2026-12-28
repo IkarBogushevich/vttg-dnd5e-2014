@@ -1,0 +1,32 @@
+{
+  "id": "lightly-armored",
+  "name": "Знаток лёгких доспехов",
+  "nameEn": "Lightly Armored",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "armorProficiencies": [
+      "light"
+    ],
+    "abilityScoreIncrease": {
+      "choice": {
+        "amount": 1,
+        "count": 1,
+        "from": [
+          "strength",
+          "dexterity"
+        ]
+      },
+      "maximum": 20
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Увеличь Силу или Ловкость на 1 и добавь владение лёгкими доспехами."
+}

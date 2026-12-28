@@ -1,0 +1,26 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "korichnevaya-sumka-fokusov-dmg",
+  "name": "Коричневая сумка фокусов",
+  "sourceKey": "dmg",
+  "sourcePage": 205,
+  "srcUrl": "korichnevaya-sumka-fokusov-dmg",
+  "quantity": 1,
+  "weight": 0.5,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "uses": {
+    "max": 3,
+    "current": 3,
+    "recovery": "dawn",
+    "cost": 1
+  },
+  "automationStatus": "partial",
+  "description": "Действием вытащи комочек и брось на 20 футов. Брось к8 по коричневому набору зверей. Зверь дружелюбен, команды отдаются бонусным действием. Можно вытащить до трёх комочков между рассветами.\n\n| к8 | Призванный зверь |\n|---|---|\n| 1 | Шакал |\n| 2 | Человекообразная обезьяна |\n| 3 | Бабуин |\n| 4 | Топороклюв |\n| 5 | Чёрный медведь |\n| 6 | Гигантская куница |\n| 7 | Гигантская гиена |\n| 8 | Тигр |"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "posokh-pitona-dmg",
+  "name": "Посох питона",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 4.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "quarterstaff",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "versatile"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к6@dmg.bludgeoning",
+      "versatileFormula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 195,
+  "srcUrl": "posokh-pitona-dmg",
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "automationStatus": "manual",
+  "description": "Действием брось посох в пределах 10 футов, чтобы призвать гигантского удава. В 60 футах отдавай ему мысленные приказы бонусным действием. Пока удав жив, его можно вернуть в форму посоха. При падении до 0 хитов посох уничтожается."
+}

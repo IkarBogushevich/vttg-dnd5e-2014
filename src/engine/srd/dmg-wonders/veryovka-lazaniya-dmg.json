@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "veryovka-lazaniya-dmg",
+  "name": "Верёвка лазания",
+  "sourceKey": "dmg",
+  "sourcePage": 153,
+  "srcUrl": "veryovka-lazaniya-dmg",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Верёвка длиной 60 футов по команде движется к точке крепления на 10 футов за ход. Выдерживает до 3 000 фунтов. Можно приказать ей завязать узлы для подъёма или отвязаться."
+}

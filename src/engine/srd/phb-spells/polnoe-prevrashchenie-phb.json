@@ -1,0 +1,34 @@
+{
+  "id": "polnoe-prevrashchenie-phb",
+  "type": "spell",
+  "name": "Полное превращение",
+  "level": 9,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "нефритовый обруч от 1 500 зм, надевается на голову",
+    "materialCost": 1500
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Shapechange",
+  "description": "Выбери ранее виденное существо с ПО не выше твоего уровня, кроме нежити и конструктов. Ты сохраняешь умственные характеристики, личность и совместимые способности. Прими хиты формы, остаток урона при возврате переносится. Во время действия можно действием менять облик, сохраняя меньший текущий запас хитов."
+}

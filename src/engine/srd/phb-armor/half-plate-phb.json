@@ -1,0 +1,21 @@
+{
+  "id": "half-plate-phb",
+  "name": "Полулаты",
+  "nameEn": "Half Plate",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 40,
+  "cost": "750 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "half-plate",
+  "equipmentCategory": "medium",
+  "baseArmorAC": 15,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 2,
+  "sourcePage": 145,
+  "description": "КД 15 + модификатор Ловкости (не более +2). Надеть можно за 5 минут, снять за 1 минуту. Проверки Скрытности в этом доспехе идут с помехой."
+}

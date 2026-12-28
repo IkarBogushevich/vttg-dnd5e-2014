@@ -1,0 +1,23 @@
+{
+  "id": "zloba-dmg",
+  "srcUrl": "zloba-dmg",
+  "name": "Злоба",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 250,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Вдыхание, Телосложение Сл 15. Если спасбросок провален, цель отравлена на час и ослеплена на время отравления."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dym-zhzhyonnogo-otura-dmg",
+  "srcUrl": "dym-zhzhyonnogo-otura-dmg",
+  "name": "Дым жжённого отура",
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "sourceKey": "dmg",
+  "sourcePage": 258,
+  "quantity": 1,
+  "weight": 0,
+  "cost": {
+    "value": 500,
+    "currency": "gp"
+  },
+  "rarity": "none",
+  "consumable": true,
+  "equipped": false,
+  "isAttuned": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "automationStatus": "manual",
+  "description": "Вдыхание, Телосложение Сл 13. При провале получи 3к6 урона ядом. В начале каждого своего хода повторяй спасбросок, при провале добавляй 1к6. После трёх успехов действие прекращается."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "serp-plus-1-dmg",
+  "name": "Серп +1",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "sickle",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.slashing"
+    }
+  ],
+  "sourcePage": 186,
+  "srcUrl": "serp-plus-1-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "magicBonus": 1,
+  "automationStatus": "partial",
+  "description": "Магическое оружие. При атаке этим оружием прибавь +1 и к броску атаки, и к урону. Урон 1к4 (рубящий). Свойства — лёгкое."
+}

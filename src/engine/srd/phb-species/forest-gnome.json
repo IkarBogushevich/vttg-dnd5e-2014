@@ -1,0 +1,42 @@
+{
+  "id": "forest-gnome",
+  "key": "forest-gnome",
+  "type": "species",
+  "name": "Лесной гном",
+  "nameEn": "Forest Gnome",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "creatureType": "humanoid",
+  "size": [
+    "small"
+  ],
+  "speed": {
+    "walk": 25
+  },
+  "grants": [],
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "dexterity": 1
+      }
+    }
+  },
+  "features": [
+    {
+      "key": "illusion",
+      "name": "Природная иллюзия",
+      "sourcePage": 37,
+      "description": "Ты знаешь заговор «Малая иллюзия» и используешь для него Интеллект."
+    },
+    {
+      "key": "beasts",
+      "name": "Общение с маленькими зверями",
+      "sourcePage": 37,
+      "description": "Звуками и жестами можно передавать простые сведения зверям Маленького и Крошечного размера."
+    }
+  ],
+  "parentKey": "gnome",
+  "sourcePage": 37,
+  "description": "Подраса гномов. Ловкость +1. Для отвлечения часового можно изобразить звук из-за угла, а о недавних гостях расспросить мелких обитателей леса."
+}

@@ -1,0 +1,180 @@
+{
+  "id": "folk-hero",
+  "key": "folk-hero",
+  "type": "background",
+  "name": "Народный герой",
+  "nameEn": "Folk Hero",
+  "sourceKey": "phb",
+  "automationStatus": "partial",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "abilityGrant": {
+    "abilities": []
+  },
+  "skillGrant": {
+    "skills": [
+      "survival",
+      "animalHandling"
+    ]
+  },
+  "toolGrant": {
+    "items": [
+      "land-vehicles"
+    ],
+    "choices": {
+      "count": 1,
+      "from": [
+        "alchemists-supplies",
+        "brewers-supplies",
+        "calligraphers-supplies",
+        "carpenters-tools",
+        "cartographers-tools",
+        "cobblers-tools",
+        "cooks-utensils",
+        "glassblowers-tools",
+        "jewelers-tools",
+        "leatherworkers-tools",
+        "masons-tools",
+        "painters-supplies",
+        "potters-tools",
+        "smiths-tools",
+        "tinkers-tools",
+        "weavers-tools",
+        "woodcarvers-tools"
+      ],
+      "label": "Инструменты ремесленника (на выбор)"
+    }
+  },
+  "featGrant": {
+    "featName": "Деревенское гостеприимство",
+    "isBackgroundFeature": true,
+    "featureDescription": "Простые жители готовы приютить вас и помочь укрыться, если это не ставит под удар их собственную жизнь."
+  },
+  "featData": {
+    "type": "feat"
+  },
+  "equipmentOptions": [
+    {
+      "items": [
+        {
+          "name": "Инструменты ремесленника",
+          "alternatives": [
+            {
+              "name": "Инструменты алхимика",
+              "quantity": 1,
+              "url": "alchemists-supplies-phb"
+            },
+            {
+              "name": "Инструменты пивовара",
+              "quantity": 1,
+              "url": "brewers-supplies-phb"
+            },
+            {
+              "name": "Инструменты каллиграфа",
+              "quantity": 1,
+              "url": "calligraphers-supplies-phb"
+            },
+            {
+              "name": "Инструменты плотника",
+              "quantity": 1,
+              "url": "carpenters-tools-phb"
+            },
+            {
+              "name": "Инструменты картографа",
+              "quantity": 1,
+              "url": "cartographers-tools-phb"
+            },
+            {
+              "name": "Инструменты сапожника",
+              "quantity": 1,
+              "url": "cobblers-tools-phb"
+            },
+            {
+              "name": "Инструменты повара",
+              "quantity": 1,
+              "url": "cooks-utensils-phb"
+            },
+            {
+              "name": "Инструменты стеклодува",
+              "quantity": 1,
+              "url": "glassblowers-tools-phb"
+            },
+            {
+              "name": "Инструменты ювелира",
+              "quantity": 1,
+              "url": "jewelers-tools-phb"
+            },
+            {
+              "name": "Инструменты кожевника",
+              "quantity": 1,
+              "url": "leatherworkers-tools-phb"
+            },
+            {
+              "name": "Инструменты каменщика",
+              "quantity": 1,
+              "url": "masons-tools-phb"
+            },
+            {
+              "name": "Инструменты художника",
+              "quantity": 1,
+              "url": "painters-supplies-phb"
+            },
+            {
+              "name": "Инструменты гончара",
+              "quantity": 1,
+              "url": "potters-tools-phb"
+            },
+            {
+              "name": "Инструменты кузнеца",
+              "quantity": 1,
+              "url": "smiths-tools-phb"
+            },
+            {
+              "name": "Инструменты ремонтника",
+              "quantity": 1,
+              "url": "tinkers-tools-phb"
+            },
+            {
+              "name": "Инструменты ткача",
+              "quantity": 1,
+              "url": "weavers-tools-phb"
+            },
+            {
+              "name": "Инструменты резчика по дереву",
+              "quantity": 1,
+              "url": "woodcarvers-tools-phb"
+            }
+          ]
+        },
+        {
+          "name": "Лопата",
+          "quantity": 1,
+          "url": "shovel-phb"
+        },
+        {
+          "name": "Железный горшок",
+          "quantity": 1,
+          "url": "pot-iron-phb"
+        },
+        {
+          "name": "Обычная одежда",
+          "quantity": 1,
+          "url": "clothes-common-phb"
+        },
+        {
+          "name": "Поясной кошель",
+          "quantity": 1,
+          "url": "pouch-phb"
+        }
+      ],
+      "coins": 10,
+      "description": "Инструменты ремесленника, Лопата, Железный горшок, Обычная одежда, Поясной кошель и 10 зм"
+    }
+  ],
+  "sourcePage": 131,
+  "description": "За какой поступок местные готовы открыть тебе дом даже глубокой ночью?\n\nВарианты для отыгрыша от Ikarushka. Выбери подходящие детали или брось кости по одной на таблицу.\n\n| к8 | Черта характера |\n| --- | --- |\n| 1 | Узнаю людей по рукам |\n| 2 | Всегда помогаю с разгрузкой |\n| 3 | Доверяю собакам |\n| 4 | Слежу за ценой на хлеб |\n| 5 | Проверяю мосты в пути |\n| 6 | Помню имена детей в деревне |\n| 7 | Ношу с собой семена |\n| 8 | Никогда не ем первым |\n\n| к6 | Идеал |\n| --- | --- |\n| 1 | Безопасность соседей |\n| 2 | Справедливая цена труда |\n| 3 | Права общины |\n| 4 | Доступная земля |\n| 5 | Сопротивление произволу |\n| 6 | Честный суд |\n\n| к6 | Привязанность |\n| --- | --- |\n| 1 | Разорённая мельница |\n| 2 | Семья кузнеца |\n| 3 | Спасённый обоз |\n| 4 | Урожайная долина |\n| 5 | Знамя восставших |\n| 6 | Письмо от старосты |\n\n| к6 | Слабость |\n| --- | --- |\n| 1 | Обещаю невозможное |\n| 2 | Не доверяю учёным |\n| 3 | Ищу одобрения толпы |\n| 4 | Отказываюсь от помощи |\n| 5 | Помню каждую обиду |\n| 6 | Жду подвоха от богачей |"
+}

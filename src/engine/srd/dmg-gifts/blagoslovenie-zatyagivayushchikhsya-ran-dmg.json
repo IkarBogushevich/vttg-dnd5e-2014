@@ -1,0 +1,19 @@
+{
+  "id": "blagoslovenie-zatyagivayushchikhsya-ran-dmg",
+  "name": "Благословение затягивающихся ран",
+  "sourceKey": "dmg",
+  "sourcePage": 228,
+  "type": "feat",
+  "featData": {
+    "type": "feat"
+  },
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "none",
+  "isReadOnly": true,
+  "equipped": false,
+  "isAttuned": false,
+  "automationStatus": "manual",
+  "description": "В начале своего хода с 0 хитами ты автоматически стабилизируешься. При расходовании Кости Хитов удваивай полученное лечение."
+}

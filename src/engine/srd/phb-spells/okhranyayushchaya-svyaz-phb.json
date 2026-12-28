@@ -1,0 +1,33 @@
+{
+  "id": "okhranyayushchaya-svyaz-phb",
+  "type": "spell",
+  "name": "Охраняющая связь",
+  "level": 2,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "два кольца из платины от 50 зм за каждое, по одному каждому участнику",
+    "materialCost": 100
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Warding Bond",
+  "description": "Вы касаетесь другого согласного существа и создаёте мистическую связь между вами и целью до окончания действия заклинания. Пока цель находится в пределах 60 футов от вас, она получает бонус +1 к КД и спасброскам, а также сопротивление ко всему урону. Кроме того, каждый раз, когда цель получает урон, вы получаете такое же количество урона. \nЗаклинание заканчивается, если ваши хиты упадут до 0 или если вы и цель окажетесь дальше 60 футов друг от друга. Также заклинание заканчивается, если оно будет снова наложено на одно из связанных существ."
+}

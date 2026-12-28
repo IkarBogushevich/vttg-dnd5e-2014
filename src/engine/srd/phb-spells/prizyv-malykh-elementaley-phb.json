@@ -1,0 +1,31 @@
+{
+  "id": "prizyv-malykh-elementaley-phb",
+  "type": "spell",
+  "name": "Призыв малых элементалей",
+  "level": 4,
+  "school": "conjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "minute",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 90,
+  "rangeUnit": "ft",
+  "durationValue": 1,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Conjure Minor Elementals",
+  "description": "Призовите элементалей общей группой. Чем ниже выбранный предел опасности, тем больше существ может появиться."
+}

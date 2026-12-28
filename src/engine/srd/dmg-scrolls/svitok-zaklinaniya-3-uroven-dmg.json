@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "adventurer-equipment",
+  "consumable": true,
+  "id": "svitok-zaklinaniya-3-uroven-dmg",
+  "name": "Свиток заклинания — 3 уровень",
+  "sourceKey": "dmg",
+  "sourcePage": 199,
+  "srcUrl": "svitok-zaklinaniya-3-uroven-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Выбери заклинание из списка своего класса. Сл спасброска 15, бонус атаки +7. Если уровень выше доступного тебе, нужна проверка базовой характеристики заклинаний со Сл 13. Свиток расходуется и при неудаче. Время накладывания обычное, материальные компоненты не требуются."
+}

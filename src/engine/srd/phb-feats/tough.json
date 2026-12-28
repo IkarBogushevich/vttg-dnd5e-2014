@@ -1,0 +1,24 @@
+{
+  "id": "tough",
+  "name": "Стойкий",
+  "nameEn": "Durable",
+  "type": "feat",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": 0,
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "featData": {
+    "type": "feat",
+    "abilityScoreIncrease": {
+      "fixed": {
+        "constitution": 1
+      },
+      "maximum": 20
+    }
+  },
+  "automationStatus": "partial",
+  "description": "Телосложение +1. Когда тратишь Кость Хитов для восстановления, каждый такой бросок возвращает хотя бы удвоенный модификатор Телосложения, минимум 2 хита."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "prevrashchenie-v-zhivotnykh-phb",
+  "type": "spell",
+  "name": "Превращение в животных",
+  "level": 8,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 24,
+  "durationUnit": "hour",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Animal Shapes",
+  "description": "Любое число видимых согласных существ становятся выбранными зверями не крупнее Большого с ПО до 4. Сохраняются умственные характеристики и личность каждой цели. В последующие ходы можно действием менять формы. Когда хиты формы исчерпаны, перенеси оставшийся урон на исходное тело."
+}

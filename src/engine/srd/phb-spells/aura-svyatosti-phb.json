@@ -1,0 +1,33 @@
+{
+  "id": "aura-svyatosti-phb",
+  "type": "spell",
+  "name": "Аура святости",
+  "level": 8,
+  "school": "abjuration",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "реликварий от 1 000 зм со святыней внутри",
+    "materialCost": 1000
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя",
+  "durationValue": 1,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "self",
+  "targetType": "self",
+  "saveType": "none",
+  "classKeys": [
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Holy Aura",
+  "description": "Союзники по выбору в 30 футах при накладывании получают преимущество на спасброски, а атаки по ним идут с помехой. Если исчадие или нежить попадает по защищённому в ближнем бою, оно проверяет Телосложение и при неудаче слепнет до конца заклинания."
+}

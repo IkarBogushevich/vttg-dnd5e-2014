@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "statuetka-chudesnoy-sily-serebryanyy-voron-dmg",
+  "name": "Статуэтка чудесной силы — Серебряный ворон",
+  "sourceKey": "dmg",
+  "sourcePage": 202,
+  "srcUrl": "statuetka-chudesnoy-sily-serebryanyy-voron-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Ворон действует до 12 часов и позволяет отправлять сообщения. Вновь доступен через 2 дня. Для активации действием произнеси команду и брось фигурку в свободное место в 60 футах. Когда хиты существа опускаются до 0, оно снова становится фигуркой."
+}

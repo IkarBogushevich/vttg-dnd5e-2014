@@ -1,0 +1,46 @@
+{
+  "id": "ognennye-ladoni-phb",
+  "type": "spell",
+  "name": "Огненные ладони",
+  "level": 1,
+  "school": "evocation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "На себя (15-футовый конус)",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "area",
+  "saveType": "dexterity",
+  "classKeys": [
+    "wizard",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "basic",
+  "saveEffect": "half",
+  "areaOfEffect": {
+    "shape": "cone",
+    "size": 15,
+    "unit": "ft"
+  },
+  "damageParts": [
+    {
+      "formula": "3к6@dmg.fire"
+    }
+  ],
+  "scaling": {
+    "additionalDice": "1к6"
+  },
+  "nameEn": "Burning Hands",
+  "description": "Конус длиной 15 футов наносит 3к6 урона огнём. Успех Ловкости уменьшает урон вдвое. Добавляйте 1к6 за каждый дополнительный круг."
+}

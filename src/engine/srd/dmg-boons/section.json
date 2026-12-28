@@ -1,0 +1,10 @@
+{
+  "id": "dmg-boons",
+  "name": "Эпические дары",
+  "icon": "tabler:star",
+  "dataKind": "feat",
+  "view": {
+    "layout": "filtered",
+    "filters": []
+  }
+}

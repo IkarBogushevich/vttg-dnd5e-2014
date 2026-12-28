@@ -1,0 +1,29 @@
+{
+  "id": "lance-phb",
+  "name": "Длинное копьё",
+  "nameEn": "Lance",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6.0,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "lance",
+  "weaponCategory": "martial",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "reach",
+    "special"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к12@dmg.piercing"
+    }
+  ],
+  "reach": 10,
+  "sourcePage": 149,
+  "description": "По цели в пределах 5 футов бей с помехой. Если ты не в седле, копьё нужно держать обеими руками. Урон 1к12 (колющий). Свойства — досягаемость, особое. При атаке и определении досягаемости провоцированной атаки добавь 5 футов."
+}

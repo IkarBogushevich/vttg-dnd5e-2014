@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "koloda-mnogikh-veshchey-dmg",
+  "name": "Колода многих вещей",
+  "sourceKey": "dmg",
+  "sourcePage": 169,
+  "srcUrl": "koloda-mnogikh-veshchey-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "legendary",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "До вытягивания объяви число карт. Тяни вслепую по одной с промежутком не больше часа. Каждый результат действует сразу, некоторые карты меняют судьбу персонажа навсегда. Мастер отслеживает состав колоды и оставшиеся обязательные вытягивания."
+}

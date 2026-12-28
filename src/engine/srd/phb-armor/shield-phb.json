@@ -1,0 +1,20 @@
+{
+  "id": "shield-phb",
+  "name": "Щит",
+  "nameEn": "Shield",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "shield",
+  "equipmentCategory": "shield",
+  "baseArmorAC": 2,
+  "stealthDisadvantage": false,
+  "sourcePage": 145,
+  "description": "Занимает одну руку. Пока держишь щит, КД растёт на 2. Второй щит не суммируется с первым. Надевание или снятие занимает действие."
+}

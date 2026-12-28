@@ -1,0 +1,36 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wondrous",
+  "id": "zapolyarnye-sapogi-dmg",
+  "name": "Заполярные сапоги",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zapolyarnye-sapogi-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "required",
+  "activeEffects": [
+    {
+      "id": "zapolyarnye-sapogi-dmg-fx1",
+      "name": "Заполярные сапоги",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "resistance.cold"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Сопротивление холоду. Снег и лёд не требуют дополнительного движения. Сапоги защищают от естественного мороза, а с зимней одеждой выдерживают ещё более низкие температуры."
+}

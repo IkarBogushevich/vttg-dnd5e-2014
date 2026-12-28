@@ -1,0 +1,32 @@
+{
+  "id": "sotvorenie-ili-unichtozhenie-vody-phb",
+  "type": "spell",
+  "name": "Сотворение или уничтожение воды",
+  "level": 1,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "для создания — вода, для уничтожения — песок"
+  },
+  "range": 30,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "druid",
+    "cleric"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Create or Destroy Water",
+  "description": "Создай до 10 галлонов воды в открытой ёмкости либо вызови дождь в кубе со стороной 30 футов, чтобы погасить открытое пламя. Обратный вариант удаляет столько же воды или рассеивает туман в таком кубе. За уровень ячейки сверх первого добавь 10 галлонов или 5 футов к стороне куба."
+}

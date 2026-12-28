@@ -1,0 +1,30 @@
+{
+  "id": "zhestokoe-oruzhie-palitsa-dmg",
+  "name": "Жестокое оружие — палица",
+  "type": "weapon",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 10.0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "greatclub",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "two-handed"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к8@dmg.bludgeoning"
+    }
+  ],
+  "sourcePage": 162,
+  "srcUrl": "zhestokoe-oruzhie-palitsa-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "При натуральной 20 на броске атаки оружие причиняет дополнительно 7 единиц урона своего типа. Урон 1к8 (дробящий). Свойства — двуручное."
+}

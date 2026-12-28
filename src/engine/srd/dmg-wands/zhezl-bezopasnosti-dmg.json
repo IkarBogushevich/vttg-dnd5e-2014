@@ -1,0 +1,20 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "wand",
+  "id": "zhezl-bezopasnosti-dmg",
+  "name": "Жезл безопасности",
+  "sourceKey": "dmg",
+  "sourcePage": 159,
+  "srcUrl": "zhezl-bezopasnosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "Действием перенесись с согласными спутниками во временное убежище. Вмещает до 200 существ, срок в днях равен 200, делённым на их число с округлением вниз. За час восстанавливается 1к4 хита. После возвращения жезлу требуется 10 дней."
+}

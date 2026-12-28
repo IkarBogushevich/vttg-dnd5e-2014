@@ -1,0 +1,32 @@
+{
+  "id": "light-hammer-phb",
+  "name": "Лёгкий молот",
+  "nameEn": "Light hammer",
+  "type": "weapon",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2.0,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "baseType": "light-hammer",
+  "weaponCategory": "simple",
+  "rangeType": "melee",
+  "weaponProperties": [
+    "light",
+    "thrown"
+  ],
+  "damageParts": [
+    {
+      "formula": "1к4@dmg.bludgeoning"
+    }
+  ],
+  "range": {
+    "normal": 20,
+    "long": 60
+  },
+  "sourcePage": 149,
+  "description": "Урон 1к4 (дробящий). Обычная дистанция 20 футов, с помехой — до 60 футов. Свойства — лёгкое, метательное."
+}

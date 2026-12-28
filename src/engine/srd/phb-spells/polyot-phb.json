@@ -1,0 +1,35 @@
+{
+  "id": "polyot-phb",
+  "type": "spell",
+  "name": "Полёт",
+  "level": 3,
+  "school": "transmutation",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "перо из крыла любой птицы"
+  },
+  "range": 0,
+  "rangeUnit": "ft",
+  "rangeSpecial": "Касание",
+  "durationValue": 10,
+  "durationUnit": "minute",
+  "concentration": true,
+  "ritual": false,
+  "deliveryType": "touch",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Fly",
+  "description": "Вы касаетесь согласного существа. На время действия заклинания цель получает скорость полёта  60 футов и может парить в воздухе. Когда действие заклинания заканчивается, цель падает, если она всё ещё находится в воздухе, если только она не может остановить падение.",
+  "higherLevelDescription": "Вы можете выбрать одну дополнительную цель за каждый уровень ячейки заклинания выше 3."
+}

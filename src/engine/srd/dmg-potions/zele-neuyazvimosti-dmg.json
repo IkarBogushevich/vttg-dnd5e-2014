@@ -1,0 +1,54 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-neuyazvimosti-dmg",
+  "name": "Зелье неуязвимости",
+  "sourceKey": "dmg",
+  "sourcePage": 164,
+  "srcUrl": "zele-neuyazvimosti-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "activeEffects": [
+    {
+      "id": "zele-neuyazvimosti-dmg-fx1",
+      "name": "Зелье неуязвимости",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "minutes",
+        "value": 1
+      },
+      "changes": [],
+      "flags": [
+        "resistance.thunder",
+        "resistance.radiant",
+        "resistance.acid",
+        "resistance.necrotic",
+        "resistance.fire",
+        "resistance.psychic",
+        "resistance.force",
+        "resistance.cold",
+        "resistance.lightning",
+        "resistance.poison",
+        "resistance.bludgeoning",
+        "resistance.piercing",
+        "resistance.slashing"
+      ],
+      "activation": {
+        "mode": "use",
+        "cost": "action"
+      }
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Следующую минуту ты получаешь сопротивление ко всем видам урона. Однородные сопротивления между собой не складываются."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "adamantinovyy-dospekh-kolchuga-dmg",
+  "name": "Адамантиновый доспех — кольчуга",
+  "type": "equipment",
+  "sourceKey": "dmg",
+  "quantity": 1,
+  "weight": 55,
+  "cost": "",
+  "rarity": "uncommon",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "baseType": "chain-mail",
+  "equipmentCategory": "heavy",
+  "baseArmorAC": 16,
+  "stealthDisadvantage": true,
+  "maxDexBonus": 0,
+  "strengthRequirement": 13,
+  "sourcePage": 150,
+  "srcUrl": "adamantinovyy-dospekh-kolchuga-dmg",
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "isAdamantine": true,
+  "activeEffects": [
+    {
+      "id": "adamantinovyy-dospekh-kolchuga-dmg-fx1",
+      "name": "Адамантиновый доспех — кольчуга",
+      "origin": "item",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "type": "permanent"
+      },
+      "changes": [],
+      "flags": [
+        "defense.critImmunity"
+      ]
+    }
+  ],
+  "automationStatus": "partial",
+  "description": "Пока ты в этом доспехе, критическое попадание по тебе становится обычным. Применяй это до броска дополнительных костей за критический удар."
+}

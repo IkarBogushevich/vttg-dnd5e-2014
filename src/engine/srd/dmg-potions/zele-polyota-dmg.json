@@ -1,0 +1,21 @@
+{
+  "type": "equipment",
+  "equipmentCategory": "potion",
+  "consumable": true,
+  "id": "zele-polyota-dmg",
+  "name": "Зелье полёта",
+  "sourceKey": "dmg",
+  "sourcePage": 165,
+  "srcUrl": "zele-polyota-dmg",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "very-rare",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": true,
+  "isAttuned": false,
+  "magicAttunement": "none",
+  "automationStatus": "manual",
+  "description": "На час получаешь скорость полёта, равную скорости ходьбы, и можешь зависать. Если действие закончится в воздухе, потребуется опора или иной способ удержаться."
+}

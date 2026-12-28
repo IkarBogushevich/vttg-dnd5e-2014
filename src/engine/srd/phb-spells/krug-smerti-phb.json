@@ -1,0 +1,35 @@
+{
+  "id": "krug-smerti-phb",
+  "type": "spell",
+  "name": "Круг смерти",
+  "level": 6,
+  "school": "necromancy",
+  "castingTimeValue": 1,
+  "castingTimeUnit": "action",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "materialDescription": "пудра из чёрной жемчужины от 500 зм",
+    "materialCost": 500
+  },
+  "range": 150,
+  "rangeUnit": "ft",
+  "durationValue": 0,
+  "durationUnit": "instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "deliveryType": "none",
+  "targetType": "none",
+  "saveType": "none",
+  "classKeys": [
+    "wizard",
+    "warlock",
+    "sorcerer"
+  ],
+  "sourceKey": "phb",
+  "automationStatus": "reference",
+  "nameEn": "Circle of Death",
+  "description": "Рябь негативной энергии распространяется в радиусе 60 футов от точки, которую вы выбираете в пределах дистанции. Каждое существо в этой области совершает спасбросок Телосложения. В случае провала оно получает 8к8 урона некротической энергией, а при успешном спасброске — половину этого урона.",
+  "higherLevelDescription": "Урон увеличивается на 2к8 за каждую ячейку выше 6."
+}
