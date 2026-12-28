@@ -1,8 +1,8 @@
-node_modules/
-dist/
-compendium/
-local-content/
-payload/
+/node_modules/
+/dist/
+/compendium/
+/local-content/
+/payload/
 *.pdf
 *.zip
 *.log
