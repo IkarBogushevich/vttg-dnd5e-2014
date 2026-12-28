@@ -1,0 +1,120 @@
+/*
+ * CSS-вход самодостаточного бандла системы.
+ *
+ * Система обязана нести ВСЕ свои стили сама: шаблоны используют Tailwind-утилиты
+ * и семантические цвета, которые раньше (когда dnd5e была встроенной) попадали в
+ * CSS приложения — его Tailwind сканировал исходники системы. Внешней системе
+ * CSS хоста утилиты НЕ гарантирует: хост генерирует только то, что использует
+ * его собственный код. Без этого файла client.css содержит лишь scoped-стили
+ * компонентов, и листы/компендиум рендерятся «голыми».
+ *
+ * Импорты и блок @theme зеркалят packages/client/src/assets/css/tailwind.css
+ * приложения (версия @nuxt/ui совпадает с хостом).
+ *
+ * ⚠️ Наш client.css обязан быть СУПЕРНАБОРОМ классов хоста. Медиа-варианты
+ * (lg:* и т.п.) не добавляют специфичности — побеждает таблица, подключённая
+ * позже (наша). Если базовый класс элемента ХОСТА есть у нас, а его
+ * медиа-вариант — нет, мы ломаем раскладку хоста (пример: `w-auto lg:w-80`
+ * у SidePanel). Поэтому Tailwind дополнительно сканирует снапшот классов
+ * хоста `hostClasses.txt` (генерация: scripts/extract-host-classes.mjs).
+ */
+
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+@theme {
+  /* Основной шрифт — зеркало хоста, и держать его здесь ОБЯЗАТЕЛЬНО.
+   * Без этой строки наш `@import 'tailwindcss'` объявляет `--font-sans` со
+   * своим системным стеком в том же слое `theme`, что и хост, а грузимся мы
+   * позже — и всё приложение теряет Open Sans, стоит открыть мир с системой.
+   * Ровно тот случай, о котором предупреждает правило про СУПЕРНАБОР:
+   * значение обязано совпадать с `tailwind.css` хоста. */
+  --font-sans:
+    'Open Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+  /* ── Семантические цвета приложения (зеркало хоста) ────────── */
+
+  /* Опасность / ошибка / отрицательное значение */
+  --color-danger: var(--color-red-400);
+  --color-danger-subtle: var(--color-red-950);
+  --color-danger-border: var(--color-red-500);
+  --color-danger-muted: var(--color-red-300);
+
+  /* Успех / положительное значение / дружественный */
+  --color-success: var(--color-green-400);
+  --color-success-subtle: var(--color-green-950);
+  --color-success-border: var(--color-green-500);
+  --color-success-muted: var(--color-green-300);
+
+  /* Предупреждение / нейтральный / очки */
+  --color-warning: var(--color-yellow-400);
+  --color-warning-subtle: var(--color-yellow-950);
+  --color-warning-border: var(--color-yellow-500);
+  --color-warning-muted: var(--color-yellow-300);
+
+  /* Золотого алиаса здесь БОЛЬШЕ НЕТ — как и у хоста, зеркало сходится.
+   * Он указывал на amber Tailwind, тему приложения не слушал и жил рядом с
+   * primary вторым, более жёлтым акцентом: лист персонажа отличался по цвету
+   * от остального интерфейса. Всё, что было на нём, переведено на `primary`. */
+
+  /* Информация / статы / свойства */
+  --color-info: var(--color-blue-400);
+  --color-info-subtle: var(--color-blue-950);
+  --color-info-border: var(--color-blue-800);
+  --color-info-muted: var(--color-blue-300);
+
+  /* Магия / заклинания / пакт */
+  --color-magic: var(--color-purple-400);
+  --color-magic-subtle: var(--color-purple-950);
+  --color-magic-border: var(--color-purple-700);
+  --color-magic-muted: var(--color-purple-300);
+
+  /* Магические предметы / зачарование */
+  --color-arcane: var(--color-violet-400);
+  --color-arcane-subtle: var(--color-violet-950);
+  --color-arcane-border: var(--color-violet-500);
+
+  /* Источник / активные эффекты */
+  --color-source: var(--color-cyan-400);
+  --color-source-subtle: var(--color-cyan-950);
+
+  /* Исцеление */
+  --color-healing: var(--color-emerald-400);
+
+  /* Временные ОЗ (temp HP) / щиты */
+  --color-shield: var(--color-sky-400);
+}
+
+/* ── Собственные классы системы (НЕ зеркало хоста) ───────────────────────────
+ *
+ * Здесь живёт только то, что нужно НЕСКОЛЬКИМ компонентам сразу: `<style scoped>`
+ * виден исключительно своему шаблону, поэтому `.custom-scrollbar` оформлялся лишь
+ * в двух файлах из пяти, где он стоит в разметке — карточкам существа не
+ * доставалось ничего.
+ *
+ * Имя безопасно: глобального `.custom-scrollbar` у хоста нет, его собственный
+ * лежит внутри scoped-стиля `PlaylistItem.vue` и с нашим не пересекается.
+ * Ширину компонент задаёт переменной — у листа целиком полоса шире, чем у
+ * панелей внутри него. */
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: var(--dnd5e-scrollbar-width, 4px);
+  /* Горизонтальной полосе ширина не указ — её толщину задаёт высота. Без этого
+     лента вкладок и таблица прогрессии получали системную полосу в полтора
+     сантиметра. */
+  height: var(--dnd5e-scrollbar-width, 4px);
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: color-mix(in oklch, var(--ui-text-muted) 50%, transparent);
+  border-radius: 20px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in oklch, var(--ui-text-toned) 60%, transparent);
+}

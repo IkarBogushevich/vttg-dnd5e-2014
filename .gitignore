@@ -1,0 +1,13 @@
+node_modules/
+dist/
+compendium/
+local-content/
+payload/
+*.pdf
+*.zip
+*.log
+.env
+.env.*
+AGENTS.md
+.codex/
+.agents/

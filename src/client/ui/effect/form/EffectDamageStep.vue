@@ -1,0 +1,60 @@
+<!--
+  Урон в момент срабатывания — блок вкладки «Спасбросок»: что даёт успех,
+  выбирают рядом. Урон каждый ход — строка списка на вкладке «События».
+-->
+<script setup lang="ts">
+  import type {
+    ActiveEffect,
+    DamagePart,
+    EffectFormLayout,
+  } from '@vtt/shared/system/dnd.js';
+
+  import { computed } from 'vue';
+
+  import { useSystemDataStore } from '../../../stores/systemDataStore';
+  import DamagePartsEditor from '../../actor/DamagePartsEditor.vue';
+  import { EFFECT_DAMAGE_STEP_LABELS } from '../constants';
+  import { buildDamageTypeItems } from '../effectFormOptions';
+  import EffectFormBlock from './EffectFormBlock.vue';
+
+  defineProps<{
+    /** Раскладка окна */
+    layout: EffectFormLayout;
+  }>();
+
+  const effect = defineModel<ActiveEffect>('effect', { required: true });
+
+  const systemDataStore = useSystemDataStore();
+
+  const damageTypeOptions = computed(() =>
+    buildDamageTypeItems(systemDataStore.damageTypes),
+  );
+
+  const triggerDamage = computed({
+    get: () => effect.value.damageParts ?? [],
+    set: (parts: DamagePart[]) => {
+      effect.value = {
+        ...effect.value,
+        damageParts: parts.length > 0 ? parts : undefined,
+      };
+    },
+  });
+</script>
+
+<template>
+  <EffectFormBlock
+    v-if="layout.showTriggerDamage"
+    :title="EFFECT_DAMAGE_STEP_LABELS.triggerTitle"
+    :hint="EFFECT_DAMAGE_STEP_LABELS.triggerHint"
+  >
+    <DamagePartsEditor
+      v-model="triggerDamage"
+      :damage-type-options="damageTypeOptions"
+      :include-spell-modifier="false"
+      :hide-modifiers="true"
+      :hide-healing="true"
+      :allow-empty="true"
+      :add-label="EFFECT_DAMAGE_STEP_LABELS.addDamage"
+    />
+  </EffectFormBlock>
+</template>

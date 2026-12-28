@@ -1,0 +1,627 @@
+[
+  {
+    "key": "quarterstaff",
+    "name": "Боевой посох",
+    "nameEn": "Quarterstaff",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "versatile"
+    ]
+  },
+  {
+    "key": "mace",
+    "name": "Булава",
+    "nameEn": "Mace",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": []
+  },
+  {
+    "key": "club",
+    "name": "Дубинка",
+    "nameEn": "Club",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light"
+    ]
+  },
+  {
+    "key": "dagger",
+    "name": "Кинжал",
+    "nameEn": "Dagger",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light",
+      "thrown",
+      "finesse"
+    ]
+  },
+  {
+    "key": "spear",
+    "name": "Копьё",
+    "nameEn": "Spear",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "thrown",
+      "versatile"
+    ]
+  },
+  {
+    "key": "light-hammer",
+    "name": "Лёгкий молот",
+    "nameEn": "Light hammer",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light",
+      "thrown"
+    ]
+  },
+  {
+    "key": "javelin",
+    "name": "Метательное копьё",
+    "nameEn": "Javelin",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "thrown"
+    ]
+  },
+  {
+    "key": "greatclub",
+    "name": "Палица",
+    "nameEn": "Greatclub",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed"
+    ]
+  },
+  {
+    "key": "handaxe",
+    "name": "Ручной топор",
+    "nameEn": "Handaxe",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light",
+      "thrown"
+    ]
+  },
+  {
+    "key": "sickle",
+    "name": "Серп",
+    "nameEn": "Sickle",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light"
+    ]
+  },
+  {
+    "key": "light-crossbow",
+    "name": "Арбалет лёгкий",
+    "nameEn": "Light crossbow",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed",
+      "loading"
+    ]
+  },
+  {
+    "key": "dart",
+    "name": "Дротик",
+    "nameEn": "Dart",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "thrown",
+      "finesse"
+    ]
+  },
+  {
+    "key": "shortbow",
+    "name": "Короткий лук",
+    "nameEn": "Shortbow",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "sling",
+    "name": "Праща",
+    "nameEn": "Sling",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition"
+    ]
+  },
+  {
+    "key": "halberd",
+    "name": "Алебарда",
+    "nameEn": "Halberd",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed",
+      "reach",
+      "heavy"
+    ]
+  },
+  {
+    "key": "war-pick",
+    "name": "Боевая кирка",
+    "nameEn": "War pick",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": []
+  },
+  {
+    "key": "warhammer",
+    "name": "Боевой молот",
+    "nameEn": "Warhammer",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "versatile"
+    ]
+  },
+  {
+    "key": "battleaxe",
+    "name": "Боевой топор",
+    "nameEn": "Battleaxe",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "versatile"
+    ]
+  },
+  {
+    "key": "glaive",
+    "name": "Глефа",
+    "nameEn": "Glaive",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed",
+      "reach",
+      "heavy"
+    ]
+  },
+  {
+    "key": "greatsword",
+    "name": "Двуручный меч",
+    "nameEn": "Greatsword",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed",
+      "heavy"
+    ]
+  },
+  {
+    "key": "lance",
+    "name": "Длинное копьё",
+    "nameEn": "Lance",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "reach",
+      "special"
+    ]
+  },
+  {
+    "key": "longsword",
+    "name": "Длинный меч",
+    "nameEn": "Longsword",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "versatile"
+    ]
+  },
+  {
+    "key": "whip",
+    "name": "Кнут",
+    "nameEn": "Whip",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "reach",
+      "finesse"
+    ]
+  },
+  {
+    "key": "shortsword",
+    "name": "Короткий меч",
+    "nameEn": "Shortsword",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "light",
+      "finesse"
+    ]
+  },
+  {
+    "key": "maul",
+    "name": "Молот",
+    "nameEn": "Maul",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed",
+      "heavy"
+    ]
+  },
+  {
+    "key": "morningstar",
+    "name": "Моргенштерн",
+    "nameEn": "Morningstar",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": []
+  },
+  {
+    "key": "pike",
+    "name": "Пика",
+    "nameEn": "Pike",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed",
+      "reach",
+      "heavy"
+    ]
+  },
+  {
+    "key": "rapier",
+    "name": "Рапира",
+    "nameEn": "Rapier",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "finesse"
+    ]
+  },
+  {
+    "key": "greataxe",
+    "name": "Секира",
+    "nameEn": "Greataxe",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "two-handed",
+      "heavy"
+    ]
+  },
+  {
+    "key": "scimitar",
+    "name": "Скимитар",
+    "nameEn": "Scimitar",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "light",
+      "finesse"
+    ]
+  },
+  {
+    "key": "trident",
+    "name": "Трезубец",
+    "nameEn": "Trident",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": [
+      "thrown",
+      "versatile"
+    ]
+  },
+  {
+    "key": "flail",
+    "name": "Цеп",
+    "nameEn": "Flail",
+    "category": "martial",
+    "rangeType": "melee",
+    "properties": []
+  },
+  {
+    "key": "hand-crossbow",
+    "name": "Арбалет ручной",
+    "nameEn": "Hand crossbow",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "light",
+      "loading"
+    ]
+  },
+  {
+    "key": "heavy-crossbow",
+    "name": "Арбалет тяжёлый",
+    "nameEn": "Heavy crossbow",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed",
+      "loading",
+      "heavy"
+    ]
+  },
+  {
+    "key": "longbow",
+    "name": "Длинный лук",
+    "nameEn": "Longbow",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed",
+      "heavy"
+    ]
+  },
+  {
+    "key": "blowgun",
+    "name": "Духовая трубка",
+    "nameEn": "Blowgun",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "loading"
+    ]
+  },
+  {
+    "key": "net",
+    "name": "Сеть",
+    "nameEn": "Net",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "thrown",
+      "special"
+    ]
+  },
+  {
+    "key": "wooden-stake",
+    "name": "Деревянный кол",
+    "nameEn": "Wooden Stake",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light"
+    ]
+  },
+  {
+    "key": "brass-knuckles",
+    "name": "Латунные кастеты",
+    "nameEn": "Brass Knuckles",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light"
+    ]
+  },
+  {
+    "key": "hand-claws",
+    "name": "Наручные когти",
+    "nameEn": "Hand Claws",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "finesse",
+      "light"
+    ]
+  },
+  {
+    "key": "punch-knife-katar",
+    "name": "Тычковый нож (Катар)",
+    "nameEn": "Punch Knife (Katar)",
+    "category": "simple",
+    "rangeType": "melee",
+    "properties": [
+      "light"
+    ]
+  },
+  {
+    "key": "bomb",
+    "name": "Бомба",
+    "nameEn": "Bomb",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "dynamite-stick",
+    "name": "Динамитная шашка",
+    "nameEn": "Dynamite Stick",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "grenade-smoke",
+    "name": "Дымовая граната",
+    "nameEn": "Grenade, Smoke",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "fire-bomb",
+    "name": "Зажигательная бомба",
+    "nameEn": "Fire Bomb",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "grenade-fragmentation",
+    "name": "Осколочная граната",
+    "nameEn": "Grenade, Fragmentation",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "gunpowder-keg",
+    "name": "Порох (бочка)",
+    "nameEn": "Gunpowder (keg)",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "gunpowder-powder-horn",
+    "name": "Порох (рожок)",
+    "nameEn": "Gunpowder (powder horn)",
+    "category": "simple",
+    "rangeType": "ranged",
+    "properties": [
+      "range"
+    ]
+  },
+  {
+    "key": "musket",
+    "name": "Мушкет",
+    "nameEn": "Musket",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "loading",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "pistol",
+    "name": "Пистоль",
+    "nameEn": "Pistol",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "loading"
+    ]
+  },
+  {
+    "key": "automatic-rifle",
+    "name": "Автоматическая винтовка",
+    "nameEn": "Automatic Rifle",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "semiautomatic-pistol",
+    "name": "Автоматический пистолет",
+    "nameEn": "Semiautomatic Pistol",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition"
+    ]
+  },
+  {
+    "key": "antimatter-rifle",
+    "name": "Винтовка на антиматерии",
+    "nameEn": "Antimatter Rifle",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "shotgun",
+    "name": "Дробовик",
+    "nameEn": "Shotgun",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "laser-rifle",
+    "name": "Лазерная винтовка",
+    "nameEn": "Laser Rifle",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "laser-pistol",
+    "name": "Лазерный пистолет",
+    "nameEn": "Laser Pistol",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition"
+    ]
+  },
+  {
+    "key": "hunting-rifle",
+    "name": "Охотничья винтовка",
+    "nameEn": "Hunting Rifle",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "two-handed"
+    ]
+  },
+  {
+    "key": "blackpowder-pistol",
+    "name": "Пистоль на черном порохе",
+    "nameEn": "Blackpowder Pistol",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition",
+      "light",
+      "loading"
+    ]
+  },
+  {
+    "key": "revolver",
+    "name": "Револьвер",
+    "nameEn": "Revolver",
+    "category": "martial",
+    "rangeType": "ranged",
+    "properties": [
+      "ammunition"
+    ]
+  }
+]

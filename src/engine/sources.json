@@ -1,0 +1,44 @@
+[
+  {
+    "key": "phb",
+    "name": "Книга игрока",
+    "nameEn": "Player's Handbook",
+    "abbreviation": "PHB"
+  },
+  {
+    "key": "dmg",
+    "name": "Руководство мастера подземелий",
+    "nameEn": "Dungeon Master's Guide",
+    "abbreviation": "DMG"
+  },
+  {
+    "key": "mm",
+    "name": "Бестиарий",
+    "nameEn": "Monster Manual",
+    "abbreviation": "MM"
+  },
+  {
+    "key": "xge",
+    "name": "Руководство Ксанатара обо всём",
+    "nameEn": "Xanathar's Guide to Everything",
+    "abbreviation": "XGE"
+  },
+  {
+    "key": "tce",
+    "name": "Котёл Таши со всякой всячиной",
+    "nameEn": "Tasha's Cauldron of Everything",
+    "abbreviation": "TCE"
+  },
+  {
+    "key": "vgm",
+    "name": "Руководство Воло по монстрам",
+    "nameEn": "Volo's Guide to Monsters",
+    "abbreviation": "VGM"
+  },
+  {
+    "key": "hb",
+    "name": "Авторский контент",
+    "nameEn": "Homebrew",
+    "abbreviation": "HB"
+  }
+]

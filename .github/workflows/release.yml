@@ -1,0 +1,34 @@
+name: Release system
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/stamp-manifest.mjs "${{ github.ref_name }}" "${{ github.repository }}"
+      - run: npm run build
+      - name: Include authorship and terms
+        run: cp ATTRIBUTION.md LICENSE LICENSE-UPSTREAM LICENSE-ADAPTATION.md dist/
+      - name: Package
+        run: |
+          test -f dist/system.json
+          test -f dist/client.js
+          test -f dist/index.js
+          test -d dist/data
+          ARCHIVE="$(node -p "require('./system.json').id").zip"
+          echo "ARCHIVE=$ARCHIVE" >> "$GITHUB_ENV"
+          cd dist
+          zip -r "../$ARCHIVE" .
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "${{ github.ref_name }}" "$ARCHIVE" dist/system.json --title "${{ github.ref_name }}" --notes-file CHANGELOG.md

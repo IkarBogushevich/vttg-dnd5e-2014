@@ -1,0 +1,72 @@
+# Лицензии и атрибуция
+
+Этот репозиторий содержит два разнородных слоя, и условия у них разные.
+
+---
+
+## 1. Игровой контент — SRD 5.1, CC-BY-4.0
+
+Всё содержимое каталога `src/engine/srd/` (виды, классы и подклассы, черта,
+предыстория, заклинания, существа, снаряжение) взято из **System Reference
+Document 5.1** и распространяется по лицензии Creative Commons Attribution 4.0
+International.
+
+Обязательная атрибуция, требуемая условиями SRD 5.1:
+
+> This work includes material taken from the System Reference Document 5.1
+> ("SRD 5.1") by Wizards of the Coast LLC and available at
+> https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is
+> licensed under the Creative Commons Attribution 4.0 International License
+> available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Перевод контента на русский язык выполнен для этого репозитория и
+распространяется на тех же условиях (CC-BY-4.0 допускает производные работы при
+сохранении атрибуции).
+
+**Чего в репозитории намеренно нет.** За пределами SRD 5.1 остались черты кроме
+«Борца», предыстории кроме «Прислужника» и все подклассы кроме одного на класс —
+это закрытый контент, и поставляться с системой он не может. Такой материал
+добавляется пользователем через компендиум в своём мире.
+
+---
+
+## 2. Код — MIT
+
+Исходный код системы (`src/engine/*.ts`, `src/client/`, `src/server/`,
+`scripts/`) распространяется по лицензии MIT.
+
+```
+MIT License
+
+Copyright (c) 2026 TTG Club
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+**MIT покрывает код, но не игровой контент.** Файлы в `src/engine/srd/`
+остаются под CC-BY-4.0 по разделу 1 — форк обязан сохранять атрибуцию SRD 5.1
+независимо от того, что делает с кодом.
+
+---
+
+## 3. Каталог `sdk/` — условия VTTG
+
+`sdk/` — временная копия нейтрального ядра `@vtt/shared` из монорепозитория
+VTTG, сделанная до публикации SDK-пакета. Это не наш код, и условия на него
+определяются проектом VTTG, а не этим репозиторием и не разделом 2.

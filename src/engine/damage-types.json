@@ -1,0 +1,67 @@
+[
+  {
+    "key": "slashing",
+    "name": "Рубящий",
+    "nameEn": "Slashing"
+  },
+  {
+    "key": "piercing",
+    "name": "Колющий",
+    "nameEn": "Piercing"
+  },
+  {
+    "key": "bludgeoning",
+    "name": "Дробящий",
+    "nameEn": "Bludgeoning"
+  },
+  {
+    "key": "fire",
+    "name": "Огненный",
+    "nameEn": "Fire"
+  },
+  {
+    "key": "cold",
+    "name": "Холодный",
+    "nameEn": "Cold"
+  },
+  {
+    "key": "lightning",
+    "name": "Электрический",
+    "nameEn": "Lightning"
+  },
+  {
+    "key": "thunder",
+    "name": "Звуковой",
+    "nameEn": "Thunder"
+  },
+  {
+    "key": "poison",
+    "name": "Ядовитый",
+    "nameEn": "Poison"
+  },
+  {
+    "key": "acid",
+    "name": "Кислотный",
+    "nameEn": "Acid"
+  },
+  {
+    "key": "necrotic",
+    "name": "Некротический",
+    "nameEn": "Necrotic"
+  },
+  {
+    "key": "radiant",
+    "name": "Излучение",
+    "nameEn": "Radiant"
+  },
+  {
+    "key": "force",
+    "name": "Силовое поле",
+    "nameEn": "Force"
+  },
+  {
+    "key": "psychic",
+    "name": "Психический",
+    "nameEn": "Psychic"
+  }
+]

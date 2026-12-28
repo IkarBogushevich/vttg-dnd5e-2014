@@ -1,0 +1,13 @@
+Licensing of D&D 5e (2014) — Ikarushka
+
+The original TTG Club code retains its MIT terms and copyright notice.
+See LICENSE-UPSTREAM for the upstream license statement.
+
+Original additions that Ikarushka is entitled to license are governed by
+LICENSE-ADAPTATION.md. The requirements apply only to those additions.
+They do not restrict independent use of TTG Club's MIT-licensed code.
+
+Game book compendiums, PDFs, personal world data and the VTTG host SDK are
+not included in this repository or release. Dependencies retain their
+respective licenses. ATTRIBUTION.md identifies both the original project
+and the adaptation.

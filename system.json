@@ -1,0 +1,35 @@
+{
+  "id": "dnd5e-2014-ikarushka",
+  "name": "D&D 5e (2014) — Ikarushka",
+  "version": "0.1.9",
+  "description": "Адаптация Ikarushka для Virtual TTG на основе системы TTG Club. Экспериментальная версия, без компендиумов книг.",
+  "authors": [
+    {
+      "name": "Ikarushka",
+      "url": "https://github.com/IkarBogushevich/vttg-dnd5e-2014"
+    },
+    {
+      "name": "TTG Club",
+      "url": "https://ttg.club"
+    }
+  ],
+  "compatibility": {
+    "minimum": "1.0.137",
+    "verified": "1.0.137"
+  },
+  "dataPath": "./data",
+  "compendiumSystemId": "dnd5e-2014-ikarushka",
+  "client": {
+    "entry": "client.js",
+    "styles": [
+      "client.css"
+    ]
+  },
+  "url": "https://github.com/IkarBogushevich/vttg-dnd5e-2014",
+  "download": "https://github.com/IkarBogushevich/vttg-dnd5e-2014/releases/download/v0.1.9/dnd5e-2014-ikarushka.zip",
+  "manifest": "https://github.com/IkarBogushevich/vttg-dnd5e-2014/releases/latest/download/system.json",
+  "readme": "https://github.com/IkarBogushevich/vttg-dnd5e-2014/blob/main/README.md",
+  "bugs": "https://github.com/IkarBogushevich/vttg-dnd5e-2014/issues",
+  "changelog": "https://github.com/IkarBogushevich/vttg-dnd5e-2014/releases",
+  "license": "https://github.com/IkarBogushevich/vttg-dnd5e-2014/blob/main/LICENSE"
+}
