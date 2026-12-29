@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.1.14",
   "private": true,
-  "description": "Адаптация Ikarushka для Virtual TTG на основе TTG Club. Встроенный компендиум 2014 — 1 641 игровых записей с частичной автоматизацией.",
+  "description": "Адаптация Ikarushka для Virtual TTG на основе TTG Club. Встроенный компендиум 2014 — 1 641 игровая запись с частичной автоматизацией.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",

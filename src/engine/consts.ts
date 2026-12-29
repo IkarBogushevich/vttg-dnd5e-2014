@@ -634,7 +634,7 @@ export const RARITY_OPTIONS = [
   { value: 'common' as const, label: 'Обычный' },
   { value: 'uncommon' as const, label: 'Необычный' },
   { value: 'rare' as const, label: 'Редкий' },
-  { value: 'very-rare' as const, label: 'Крайне редкий' },
+  { value: 'very-rare' as const, label: 'Очень редкий' },
   { value: 'legendary' as const, label: 'Легендарный' },
   { value: 'artifact' as const, label: 'Артефакт' },
 ] as const;

@@ -36,6 +36,8 @@ jobs:
         run: |
           if [ "$GITHUB_REF_NAME" = "v0.1.14" ]; then
             gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "v0.1.14 — Нестабильный" --notes-file CHANGELOG.md --prerelease --latest=false
+          elif [ "$GITHUB_REF_NAME" = "v0.1.14-stable" ]; then
+            gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "v0.1.14 — Стабильный" --notes-file CHANGELOG.md --latest --verify-tag
           else
             gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md
           fi

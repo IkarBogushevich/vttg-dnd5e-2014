@@ -11,7 +11,8 @@
         "label": "Редкость",
         "type": "enum",
         "path": "rarity",
-        "style": "list"
+        "style": "list",
+        "format": "itemRarity"
       }
     ]
   }

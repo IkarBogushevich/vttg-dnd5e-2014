@@ -20,6 +20,7 @@ const ids = new Set();
 const sections = new Set();
 let tables = 0;
 let ranges = 0;
+let rarityFilters = 0;
 
 function checkTables(text, name) {
   let total = 0;
@@ -52,6 +53,12 @@ for (const part of pack.sections) {
     const dir = join(root, folder);
     const section = load(join(dir, 'section.json'));
     assert.equal(section.id, folder);
+    for (const filter of section.view?.filters ?? []) {
+      if (filter.path === 'rarity') {
+        assert.equal(filter.format, 'itemRarity', folder + ' / локализация редкости');
+        rarityFilters++;
+      }
+    }
     files.add(folder + '/section.json');
     let itemCount = 0;
     for (const name of readdirSync(dir)) {
@@ -120,9 +127,11 @@ assert.equal(spells.filter(e => e.level === 0).length,27);
 assert.equal(entries.flatMap(e => e.subclasses || []).length,40);
 assert.equal(entries.filter(e => e.type === 'glossary').length,175);
 assert(ranges > 30 && tables >= 127);
+assert.equal(rarityFilters, 14);
 await import('./check-background-kits.mjs');
 await import('./check-review-geometry.mjs');
 await import('./check-dmg-chases-siege.mjs');
 await import('./check-dmg-diseases-poisons.mjs');
 await import('./check-dmg-madness-xp.mjs');
+await import('./check-dmg-scrolls.mjs');
 console.log({entries:entries.length,sections:sections.size,tables,ranges,files:files.size});

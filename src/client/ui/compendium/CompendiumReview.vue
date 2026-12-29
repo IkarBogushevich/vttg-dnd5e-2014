@@ -269,11 +269,16 @@
       }
     }
   }
+  function showResults() {
+    current.value = [];
+    selected.value = '';
+  }
   function select(row: Row) {
     const key = row.book + '/' + row.kind + '/' + row.id;
     const item = lookup.get(key);
-    selected.value = key === selected.value ? '' : key;
-    current.value = selected.value && item ? [item] : [];
+    if (!item) return;
+    selected.value = key;
+    current.value = [item];
     if (host.value) host.value.scrollTo(0, 0);
   }
   function save() {
@@ -289,21 +294,27 @@
 
 <template>
   <div class="flex min-h-0 min-w-0 flex-1 flex-col gap-2 p-3">
-    <div class="flex flex-wrap items-center gap-2">
-      <strong>Проверка карточек · 2014</strong>
-      <UButton v-if="!running" size="sm" @click="run">Проверить карточки</UButton>
-      <UButton v-else size="sm" @click="stop">Остановить</UButton>
-      <UButton v-if="records.length && !running" size="sm" variant="outline" @click="save">Скачать отчёт</UButton>
+    <div v-if="selected" class="flex flex-wrap items-center gap-2">
+      <UButton size="sm" variant="outline" @click="showResults">К результатам</UButton>
       <UButton size="sm" color="neutral" variant="ghost" @click="$emit('close')">К списку</UButton>
     </div>
-    <div>{{ status }}</div>
-    <div v-if="checks.length" class="text-sm text-muted">Проверка на копии листа · {{ checks.join(' · ') }}</div>
-    <div>{{ counts }} · Таблиц {{ totals }} · Замечаний по карточкам {{ warnings.length }}</div>
-    <div v-if="errors.length" class="text-error">{{ errors.slice(0, 3).join(' · ') }}</div>
-    <div v-if="!running && !records.length" class="text-muted">
-      Здесь можно проверить содержимое карточек и вкладок без переноса записей на лист.
-      Сверку правил и проверку действий проводи отдельно.
-    </div>
+    <template v-else>
+      <div class="flex flex-wrap items-center gap-2">
+        <strong>Проверка карточек · 2014</strong>
+        <UButton v-if="!running" size="sm" @click="run">Проверить карточки</UButton>
+        <UButton v-else size="sm" @click="stop">Остановить</UButton>
+        <UButton v-if="records.length && !running" size="sm" variant="outline" @click="save">Скачать отчёт</UButton>
+        <UButton size="sm" color="neutral" variant="ghost" @click="$emit('close')">К списку</UButton>
+      </div>
+      <div>{{ status }}</div>
+      <div v-if="checks.length" class="text-sm text-muted">Проверка на копии листа · {{ checks.join(' · ') }}</div>
+      <div>{{ counts }} · Таблиц {{ totals }} · Замечаний по карточкам {{ warnings.length }}</div>
+      <div v-if="errors.length" class="text-error">{{ errors.slice(0, 3).join(' · ') }}</div>
+      <div v-if="!running && !records.length" class="text-muted">
+        Здесь можно проверить содержимое карточек и вкладок без переноса записей на лист.
+        Сверку правил и проверку действий проводи отдельно.
+      </div>
+    </template>
     <div v-show="current.length" ref="host" class="min-h-0 min-w-0 flex-1 overflow-auto"
       :inert="running" :aria-hidden="running">
       <div v-for="c in current" :key="c.book + '/' + c.kind + '/' + (c.entry.id || c.entry.key)" class="w-full min-w-0">
@@ -311,12 +322,12 @@
       </div>
     </div>
     <template v-if="records.length && !running">
-      <div class="flex flex-wrap items-center gap-2">
+      <div v-show="!selected" class="flex flex-wrap items-center gap-2">
         <UInput v-model="filter" placeholder="Название или замечание" />
         <label><input v-model="issuesOnly" type="checkbox" /> Только с замечаниями</label>
-        <span>{{ results.length }} записей</span>
+        <span>Найдено {{ results.length }}</span>
       </div>
-      <div class="min-h-0 overflow-auto" :style="{ flex: selected ? '0 1 25%' : '1' }">
+      <div v-show="!selected" class="min-h-0 flex-1 overflow-auto">
         <button v-for="r in results" :key="r.book + r.kind + r.id" type="button"
           class="block w-full border-b border-default p-2 text-left hover:bg-elevated" @click="select(r)">
           {{ r.name }} · {{ r.book.slice(0, 3).toUpperCase() }} · {{ r.tables }} табл.

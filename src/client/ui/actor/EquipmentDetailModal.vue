@@ -4,6 +4,7 @@
   import { computed } from 'vue';
 
   import ItemDescriptionRenderer from '@/shared_ui/components/ItemDescriptionRenderer.vue';
+  import { vRollRanges } from '../compendium/rollRanges';
 
   import { useSystemDataStore } from '../../stores/systemDataStore';
   import {
@@ -188,7 +189,7 @@
       <ItemDetailTabs v-if="item">
         <!-- Вкладка «Основное» — характеристики, свойства и описание -->
         <template #general>
-          <div class="flex flex-col gap-4">
+          <div v-roll-ranges class="flex flex-col gap-4">
             <!-- Основные характеристики -->
             <div class="rounded-lg border border-default/50 bg-elevated/30 p-3">
               <div class="grid grid-cols-2 gap-3 text-sm">

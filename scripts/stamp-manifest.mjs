@@ -31,7 +31,9 @@ if (!tag || !repository) {
 }
 
 // Тег вида `v1.2.3` → версия `1.2.3` (VTTG сравнивает версии по числам).
-const version = tag.replace(/^v/, '');
+// У раннего выпуска v0.1.14 уже есть свой архив. Стабильный тег нужен
+// только для GitHub, в приложении обе сборки имеют числовую версию.
+const version = tag.replace(/^v/, '').replace(/-stable$/, '');
 
 if (!/^\d+(?:\.\d+)*$/.test(version)) {
   console.error(
@@ -43,6 +45,10 @@ if (!/^\d+(?:\.\d+)*$/.test(version)) {
 }
 
 const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf-8'));
+if (tag.endsWith('-stable') && (version !== manifest.version ||
+  version !== JSON.parse(readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version)) {
+  throw new Error('Версия стабильного тега расходится с system.json или package.json');
+}
 const releaseBase = `https://github.com/${repository}/releases`;
 const archiveName = `${manifest.id}.zip`;
 

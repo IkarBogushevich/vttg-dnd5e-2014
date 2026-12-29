@@ -2,14 +2,14 @@
  * Полная сборка папки системы, готовой к установке в VTTG.
  *
  * Результат `dist/`: `index.js` (сервер) + `client.js`/`client.css` (клиент) +
- * `system.json` + `data/` (JSON-справочники движка; компендиум система не
- * везёт — его пакеты приходят отдельно). Ровно эту папку архивируют
+ * `system.json` + `data/` (справочники движка и встроенный компендиум).
+ * Ровно эту папку архивируют
  * в релиз, на который указывает поле `download` манифеста.
  */
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { inspectClientBundle } from './lib/bundleChecks.mjs';
 import { copyManifestAndData } from './lib/distAssets.mjs';
@@ -65,11 +65,15 @@ const { problems, hostModules } = inspectClientBundle(clientBundle);
 
 // Сверка с контрактом приложения (см. scripts/lib/hostContract.mjs): модуль,
 // которого приложение не отдаёт, иначе всплыл бы только отказом при входе в мир.
-// Манифест контракта берётся из соседнего чекаута приложения; без него (сборка
-// релиза на GitHub) сверка пропускается.
-const hostContract = readHostContract(ROOT);
+// Локальная сборка проверяется именно с той версией приложения, на которой её запускают.
+const shared = process.env.VTTG_SHARED_ENTRY;
+const hostContract = shared
+  ? (await import(pathToFileURL(path.resolve(shared)).href)).HOST_CONTRACT
+  : readHostContract(ROOT);
+if (shared && !hostContract) throw new Error('В указанном модуле VTTG отсутствует HOST_CONTRACT');
 
 if (hostContract) {
+  console.log(`[build] Контракт VTTG ${hostContract.contractVersion}`);
   const contractReport = inspectHostRequirements(
     collectHostRequirements(
       clientBundle,

@@ -6,6 +6,7 @@
   import { computed } from 'vue';
 
   import ItemDescriptionRenderer from '@/shared_ui/components/ItemDescriptionRenderer.vue';
+  import { vRollRanges } from '../compendium/rollRanges';
   import UDraggableModal from '@/shared_ui/components/UDraggableModal.vue';
 
   import { ShareToChatHeaderButton, WindowHeaderButton } from '../window';
@@ -206,7 +207,7 @@
     </template>
 
     <template #body>
-      <div class="space-y-3">
+      <div v-roll-ranges class="space-y-3">
         <div
           v-for="(field, index) in fields"
           :key="index"
