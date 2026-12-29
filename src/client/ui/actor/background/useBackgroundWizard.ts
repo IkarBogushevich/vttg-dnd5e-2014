@@ -24,7 +24,9 @@ import {
   buildFeatGrantEffect,
   calculateProficiencyBonus,
   initialBackgroundKit,
+  missingKitItems,
   resolveBackgroundKit,
+  suggestKitChoices,
   classKeyFromUrl,
   collectFeatChoiceProficiencies,
   collectGrantedSpellAbilityChoices,
@@ -279,8 +281,24 @@ export function useBackgroundWizard(
    * что только у вариантов с позициями, поэтому шаг не блокирует переход.
    */
   const selectedEquipmentIndex = ref<number | null>(null);
-  const equipmentChoices = ref<Record<number, number>>({});
-  watch(selectedEquipmentIndex, () => { equipmentChoices.value = {}; }, { flush: 'sync' });
+  const manualChoices = ref<Record<number, number>>({});
+  const repeatKit = computed(() => {
+    const key = definition.value?.key;
+    return !!key && (actorRef.value.system.background?.backgroundKey === key
+      || (actorRef.value.equipment ?? []).some(item =>
+        item.grantedBy?.kind === 'background' && item.grantedBy.key === key));
+  });
+  const kitItems = computed(() => definition.value?.equipmentOptions?.[selectedEquipmentIndex.value ?? -1]?.items ?? []);
+  const equipmentChoices = computed(() => ({
+    ...suggestKitChoices(kitItems.value, toolSelections.value, repeatKit.value ? actorRef.value.equipment : []),
+    ...manualChoices.value,
+  }));
+  // Запоминаем только нажатую группу. Выбор подарка не должен закрепить
+  // автоматически предложенную лютню после смены владения на предыдущем шаге.
+  function chooseItem(position: number, index: number) {
+    manualChoices.value[position] = index;
+  }
+  watch(selectedEquipmentIndex, () => { manualChoices.value = {}; }, { flush: 'sync' });
 
   const wizardSteps = computed<BackgroundWizardStep[]>(() => {
     const def = definition.value;
@@ -326,16 +344,14 @@ export function useBackgroundWizard(
     selectedFeatId.value = '';
     selectedFeatChoices.value = {};
     selectedEquipmentIndex.value = null;
-    equipmentChoices.value = {};
+    manualChoices.value = {};
 
     const def = definition.value;
 
     if (def) {
       selectedEquipmentIndex.value = initialBackgroundKit(
         def.equipmentOptions ?? [],
-        actorRef.value.system.background?.backgroundKey === def.key
-          || (actorRef.value.equipment ?? []).some(item =>
-            item.grantedBy?.kind === 'background' && item.grantedBy.key === def.key),
+        repeatKit.value,
       );
       // `toolGrant.items` — НЕ готовые ключи: компендиум присылает владение
       // человекочитаемым текстом. Разбирает его шаг инструментов, здесь список
@@ -511,11 +527,13 @@ export function useBackgroundWizard(
       equipmentChoices.value,
     ),
   );
-  const selectedEquipmentItems = computed(() => resolvedEquipment.value?.items ?? []);
+  const selectedEquipmentItems = computed(() => repeatKit.value
+    ? missingKitItems(kitItems.value, equipmentChoices.value, actorRef.value.equipment ?? []) ?? []
+    : resolvedEquipment.value?.items ?? []);
 
   /** Золото выбранного варианта: «50 зм» вместо снаряжения или сдача к нему */
   const selectedEquipmentCoins = computed(
-    () => resolvedEquipment.value?.coins ?? 0,
+    () => repeatKit.value ? 0 : resolvedEquipment.value?.coins ?? 0,
   );
 
   /**
@@ -922,7 +940,9 @@ export function useBackgroundWizard(
     namedClassKeys,
     featChoiceSpells,
     selectedEquipmentIndex,
+    repeatKit,
     equipmentChoices,
+    chooseItem,
     selectedEquipmentItems,
     selectedEquipmentCoins,
     wizardSteps,

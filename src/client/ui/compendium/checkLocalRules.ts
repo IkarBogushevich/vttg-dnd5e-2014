@@ -3,11 +3,13 @@ import {
   DEFAULT_ACTOR, getEffectiveSpellDamageParts, getSpellProjectileCount, getTargetSpellEffects,
   getSpellEffectTargetCount, needsSpellEffectTargets, runEffectActiveAction, computeEntityLight,
   resolveBackgroundKit, normalizeBackgroundDefinition, pickCombatState, dnd5eSystemInstance,
+  suggestKitChoices, missingKitItems, isDnDGameItem,
   readDeathSaves, resolveEntityCurrentHp, resolveSpellCastPlan,
 } from '@vtt/shared/system/dnd.js';
-import type { Spell, DnDActor } from '@vtt/shared/system/dnd.js';
+import type { Spell, DnDActor, DnDGameItem } from '@vtt/shared/system/dnd.js';
+import { buildEquipmentItems } from '../../composables/useStartingEquipment';
 
-export function checkLocalRules(records: {id:string; key?:string;type?:string}[]): string[] {
+export function checkLocalRules(records: {id:string; key?:string;type?:string}[], bundled = false): string[] {
   const data = JSON.parse(JSON.stringify(records));
   const checked: string[] = [];
   const verify = (ok: boolean, reason: string) => { if (!ok) throw Error(reason); };
@@ -29,7 +31,9 @@ export function checkLocalRules(records: {id:string; key?:string;type?:string}[]
     for (let level=1;level<=20;level++) {
       const n = 1+Number(level>=5)+Number(level>=11)+Number(level>=17);
       const parts=getEffectiveSpellDamageParts(s,level);
-      const plan=resolveSpellCastPlan({spell:s,damageParts:parts});
+      const plan=resolveSpellCastPlan({spell:s,damageParts:parts,
+        hasProjectiles:getSpellProjectileCount(s,{casterLevel:level})>1,
+        hasBonusDamage:false,isInnate:false,hasTemplate:false});
       const beam = s.id==='misticheskiy-zaryad-phb';
       verify((!!plan.attackType || plan.needsSave) && parts[0].formula.startsWith((beam?1:n)+'к'),s.name);
       if (beam) verify(getSpellProjectileCount(s,{casterLevel:level})===n,s.name);
@@ -67,8 +71,29 @@ export function checkLocalRules(records: {id:string; key?:string;type?:string}[]
   }
   checked.push('стабилизация 3/3');
   const bg=normalizeBackgroundDefinition(data.find((r:{key:string})=>r.key==='entertainer'));
+  if (!bg) throw Error('Нет предыстории Артист');
   const kit=resolveBackgroundKit(bg.equipmentOptions,0,{0:4,1:0});
   verify(kit?.coins===15 && kit.items.map(i=>i.name).join('|')==='Лютня|Любовное письмо|Костюм|Поясной кошель','Комплект Артиста');
   checked.push('Артист 4 предмета и 15 зм');
+  if (bundled) {
+    const gear = new Map<string, DnDGameItem>();
+    for (const rec of data) if (isDnDGameItem(rec)) gear.set(rec.id, rec);
+    const items = bg?.equipmentOptions[0].items ?? [];
+    for (const [pos, tool] of (bg?.toolGrant.choices?.from ?? []).entries()) {
+      const suggestion = suggestKitChoices(items, [tool]);
+      verify(suggestion[0] === pos, 'Владение и инструмент — ' + tool);
+      for (let gift = 0; gift < 3; gift++) {
+        const choices = { ...suggestion, 1: gift };
+        const choice = resolveBackgroundKit(bg.equipmentOptions, 0, choices);
+        const actual = buildEquipmentItems(gear, choice?.items ?? []);
+        verify(actual.length === 4 && actual[0].baseToolType === tool
+          && actual.every(i => !!i.description && !i.isReadOnly)
+          && missingKitItems(items, choices, actual)?.length === 0,
+          'Выдача и повторная проверка — ' + tool);
+      }
+    }
+    verify(bg?.toolGrant.choices?.from?.length === 10, 'Варианты инструмента Артиста');
+    checked.push('30 комплектов Артиста из встроенных карточек');
+  }
   return checked;
 }

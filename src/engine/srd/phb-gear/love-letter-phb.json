@@ -1,0 +1,15 @@
+{
+  "id": "love-letter-phb",
+  "name": "Любовное письмо",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Память о поклоннице или поклоннике Артиста. Кто подписал письмо и где состоялась встреча?",
+  "sourcePage": 130
+}

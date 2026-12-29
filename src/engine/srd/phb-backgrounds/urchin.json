@@ -40,19 +40,23 @@
       "items": [
         {
           "name": "Маленький нож",
-          "quantity": 1
+          "quantity": 1,
+          "url": "small-knife-phb"
         },
         {
           "name": "Карта родного города",
-          "quantity": 1
+          "quantity": 1,
+          "url": "city-map-phb"
         },
         {
           "name": "Ручная мышь",
-          "quantity": 1
+          "quantity": 1,
+          "url": "pet-mouse-phb"
         },
         {
           "name": "Безделушка в память о родителях",
-          "quantity": 1
+          "quantity": 1,
+          "url": "keepsake-phb"
         },
         {
           "name": "Обычная одежда",

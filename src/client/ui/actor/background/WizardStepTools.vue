@@ -106,11 +106,17 @@
         }}{{ choiceSelections.length
         }}{{ BACKGROUND_WIZARD_LABELS.toolsSelectedSuffix }}
       </p>
+      <p v-if="backgroundDefinition.equipmentOptions?.some(o => o.items?.some(i => i.alternatives?.length))"
+         class="text-center text-sm text-muted">
+        Здесь выбирается владение. Сам предмет проверь на шаге «Снаряжение».
+      </p>
 
       <div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
         <button
           v-for="tool in options"
           :key="tool"
+          type="button"
+          :aria-pressed="isSelected(tool)"
           class="flex flex-col items-center justify-center gap-2 rounded-lg border p-4 transition-all"
           :class="[
             isSelected(tool)

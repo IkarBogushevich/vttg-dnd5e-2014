@@ -188,7 +188,9 @@ function itemFromEntry(
   const note = startingEquipmentNote(item);
   return normalizeCompendiumItem({
     ...found,
-    ...(note ? { name: `${item.name} (${note})` } : {}),
+    // У позиции бывает своё название при общих правилах (кофель-нагель, одежда с капюшоном).
+    name: note ? `${item.name} (${note})`
+      : item.name && item.name !== item.url ? item.name : found.name,
     id: generateId('eq'),
     quantity: startingEquipmentQuantity(item),
     equipped: false,

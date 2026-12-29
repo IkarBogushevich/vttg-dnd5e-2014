@@ -1,0 +1,19 @@
+{
+  "id": "pan-flute-phb",
+  "name": "Флейта Пана",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2,
+  "cost": "12 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Pan flute",
+  "sourcePage": 154,
+  "toolCategory": "musical",
+  "baseToolType": "pan-flute",
+  "toolProficiencyMode": "auto",
+  "description": "Флейта Пана — музыкальный инструмент. Если ты владеешь этим инструментом, добавляй бонус мастерства к проверкам характеристик при игре на нём. Бард может использовать инструмент как заклинательную фокусировку."
+}

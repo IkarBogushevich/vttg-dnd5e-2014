@@ -1,0 +1,16 @@
+{
+  "id": "reliquary-phb",
+  "name": "Реликварий",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Reliquary",
+  "sourcePage": 150,
+  "description": "Вместилище святыни. Жрец или паладин может использовать его как фокусировку, держа в руке или нося на виду."
+}

@@ -10,6 +10,7 @@
   import BackgroundDetailModal from '../actor/background/BackgroundDetailModal.vue';
   import ClassDetailModal from '../actor/class/ClassDetailModal.vue';
   import EquipmentDetailModal from '../actor/EquipmentDetailModal.vue';
+  import ToolDetailModal from '../actor/ToolDetailModal.vue';
   import SpeciesDetailModal from '../actor/species/SpeciesDetailModal.vue';
   import SpellDetailModal from '../actor/SpellDetailModal.vue';
   import WeaponDetailModal from '../actor/WeaponDetailModal.vue';
@@ -22,7 +23,7 @@
   provide(cardReviewFrame, ReviewFrame);
   const { featDescriptionProps } = useFeatModal();
   const books = ['phb-2014', 'dmg-2014'];
-  const kinds = ['species', 'background', 'class', 'spell', 'feat', 'weapon', 'equipment', 'glossary'];
+  const kinds = ['species', 'background', 'class', 'spell', 'feat', 'weapon', 'equipment', 'tool', 'glossary'];
   type Entry = {
     id: string; key?: string; name: string; type?: string; description?: string;
     higherLevelDescription?: string; features?: { description?: string }[];
@@ -46,6 +47,7 @@
       case 'spell': return make(SpellDetailModal, { spell: entry });
       case 'weapon': return make(WeaponDetailModal, { item: entry });
       case 'equipment': return make(EquipmentDetailModal, { item: entry });
+      case 'tool': return make(ToolDetailModal, { item: entry });
       case 'feat': return make(ActorDescriptionModal, featDescriptionProps(entry as Feature));
       case 'glossary': return make(ActorDescriptionModal, {
         title: entry.name, subtitle: entry.nameEn, sourceKey: entry.sourceKey, description: entry.description,
@@ -220,13 +222,13 @@
       }
       const all = [...lookup.values()];
       if (useBundle) {
-        const expected = { 'phb-2014': 497, 'dmg-2014': 1068 };
+        const expected = { 'phb-2014': 573, 'dmg-2014': 1068 };
         for (const [book, n] of Object.entries(expected)) {
           if (all.filter(c => c.book === book).length !== n) errors.value.push('Неполный раздел ' + book);
         }
       }
       try {
-        checks.value = checkLocalRules(all.filter(c => c.book === 'phb-2014').map(c => c.entry));
+        checks.value = checkLocalRules(all.filter(c => c.book === 'phb-2014').map(c => c.entry), useBundle);
       } catch (e) { errors.value.push('Механики — ' + String(e).slice(0,150)); }
       for (const book of books) {
         if (!all.some(c => c.book === book)) errors.value.push('Не найдена книга ' + book);

@@ -1,0 +1,16 @@
+{
+  "id": "ink-phb",
+  "name": "Бутылочка чернил",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Ink (1 ounce bottle)",
+  "sourcePage": 150,
+  "description": "Бутылочка с одной унцией чернил для нанесения надписей и рисунков."
+}

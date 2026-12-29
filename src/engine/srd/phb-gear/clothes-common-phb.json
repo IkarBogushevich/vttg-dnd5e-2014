@@ -1,0 +1,16 @@
+{
+  "id": "clothes-common-phb",
+  "name": "Обычная одежда",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "5 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Clothes, common",
+  "sourcePage": 150,
+  "description": "Простая повседневная одежда. У преступника в комплект входит тёмная одежда с капюшоном."
+}

@@ -71,7 +71,8 @@
         },
         {
           "name": "Трофей с убитого животного",
-          "quantity": 1
+          "quantity": 1,
+          "url": "hunting-trophy-phb"
         },
         {
           "name": "Одежда путешественника",

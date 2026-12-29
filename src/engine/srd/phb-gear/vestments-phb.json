@@ -1,0 +1,15 @@
+{
+  "id": "vestments-phb",
+  "name": "Облачение",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Одежда служителя храма для проведения обрядов.",
+  "sourcePage": 127
+}

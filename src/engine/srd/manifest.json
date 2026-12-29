@@ -14,7 +14,9 @@
         "phb-feats",
         "phb-species",
         "phb-spells",
-        "phb-weapons"
+        "phb-weapons",
+        "phb-gear",
+        "phb-tools"
       ]
     },
     {

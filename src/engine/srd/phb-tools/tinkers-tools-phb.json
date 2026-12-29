@@ -1,0 +1,19 @@
+{
+  "id": "tinkers-tools-phb",
+  "name": "Инструменты ремонтника",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 10,
+  "cost": "50 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Tinker's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "tinkers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для ремонта механизмов и мелкой утвари. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

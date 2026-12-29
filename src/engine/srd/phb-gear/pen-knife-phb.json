@@ -1,0 +1,15 @@
+{
+  "id": "pen-knife-phb",
+  "name": "Небольшой нож",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Нож Мудреца для заточки перьев и другой мелкой работы.",
+  "sourcePage": 137
+}

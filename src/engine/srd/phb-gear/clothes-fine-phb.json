@@ -1,0 +1,16 @@
+{
+  "id": "clothes-fine-phb",
+  "name": "Отличная одежда",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "15 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Clothes, fine",
+  "sourcePage": 150,
+  "description": "Наряд для званых вечеров и официальных встреч."
+}

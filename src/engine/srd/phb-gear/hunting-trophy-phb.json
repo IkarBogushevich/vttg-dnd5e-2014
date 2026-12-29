@@ -1,0 +1,15 @@
+{
+  "id": "hunting-trophy-phb",
+  "name": "Трофей с убитого животного",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Охотничий трофей Чужеземца. Выбери зверя и деталь, которую персонаж забрал на память.",
+  "sourcePage": 136
+}

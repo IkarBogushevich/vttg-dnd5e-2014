@@ -53,15 +53,18 @@
           "alternatives": [
             {
               "name": "Кроличья лапка",
-              "quantity": 1
+              "quantity": 1,
+              "url": "rabbit-foot-phb"
             },
             {
               "name": "Камень с дыркой",
-              "quantity": 1
+              "quantity": 1,
+              "url": "holed-stone-phb"
             },
             {
               "name": "Безделушка на выбор",
-              "quantity": 1
+              "quantity": 1,
+              "url": "lucky-token-phb"
             }
           ]
         },

@@ -1,0 +1,16 @@
+{
+  "id": "emblem-phb",
+  "name": "Эмблема",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Emblem",
+  "sourcePage": 150,
+  "description": "Священный символ для щита. Жрец или паладин может использовать щит с такой эмблемой как фокусировку."
+}

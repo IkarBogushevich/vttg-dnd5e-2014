@@ -1,0 +1,16 @@
+{
+  "id": "clothes-travelers-phb",
+  "name": "Одежда путешественника",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 4,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Clothes, traveler's",
+  "sourcePage": 150,
+  "description": "Прочная дорожная одежда для долгих переходов."
+}

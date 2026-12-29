@@ -1,0 +1,19 @@
+{
+  "id": "calligraphers-supplies-phb",
+  "name": "Инструменты каллиграфа",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Calligrapher's Supplies",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "calligraphers-supplies",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для чистового письма и оформления рукописей. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

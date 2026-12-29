@@ -1,0 +1,19 @@
+{
+  "id": "cooks-utensils-phb",
+  "name": "Инструменты повара",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 8,
+  "cost": "1 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Cook's utensils",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "cooks-utensils",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для приготовления пищи. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

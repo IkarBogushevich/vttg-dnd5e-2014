@@ -53,19 +53,23 @@
           "alternatives": [
             {
               "name": "Запечатанная бутыль с подкрашенной жидкостью",
-              "quantity": 10
+              "quantity": 10,
+              "url": "tinted-liquid-phb"
             },
             {
               "name": "Шулерские кости",
-              "quantity": 1
+              "quantity": 1,
+              "url": "loaded-dice-phb"
             },
             {
               "name": "Колода краплёных карт",
-              "quantity": 1
+              "quantity": 1,
+              "url": "marked-cards-phb"
             },
             {
               "name": "Кольцо с печатью воображаемого герцога",
-              "quantity": 1
+              "quantity": 1,
+              "url": "false-signet-phb"
             }
           ]
         },

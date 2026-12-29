@@ -113,15 +113,18 @@
           "alternatives": [
             {
               "name": "Любовное письмо",
-              "quantity": 1
+              "quantity": 1,
+              "url": "love-letter-phb"
             },
             {
               "name": "Локон волос",
-              "quantity": 1
+              "quantity": 1,
+              "url": "lock-of-hair-phb"
             },
             {
               "name": "Безделушка",
-              "quantity": 1
+              "quantity": 1,
+              "url": "fan-token-phb"
             }
           ]
         },

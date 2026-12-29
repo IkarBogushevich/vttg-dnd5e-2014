@@ -55,11 +55,13 @@
         },
         {
           "name": "Небольшой нож",
-          "quantity": 1
+          "quantity": 1,
+          "url": "pen-knife-phb"
         },
         {
           "name": "Письмо от мёртвого коллеги с вопросом",
-          "quantity": 1
+          "quantity": 1,
+          "url": "unanswered-letter-phb"
         },
         {
           "name": "Обычная одежда",

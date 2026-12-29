@@ -1,0 +1,15 @@
+{
+  "id": "rabbit-foot-phb",
+  "name": "Кроличья лапка",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Талисман Моряка, который тот носит с собой на удачу.",
+  "sourcePage": 139
+}

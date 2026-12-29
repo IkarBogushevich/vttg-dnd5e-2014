@@ -68,21 +68,25 @@
           "alternatives": [
             {
               "name": "Молитвенник",
-              "quantity": 1
+              "quantity": 1,
+              "url": "prayer-book-phb"
             },
             {
               "name": "Молитвенный барабан",
-              "quantity": 1
+              "quantity": 1,
+              "url": "prayer-wheel-phb"
             }
           ]
         },
         {
           "name": "Палочка благовоний",
-          "quantity": 5
+          "quantity": 5,
+          "url": "incense-stick-phb"
         },
         {
           "name": "Облачение",
-          "quantity": 1
+          "quantity": 1,
+          "url": "vestments-phb"
         },
         {
           "name": "Обычная одежда",

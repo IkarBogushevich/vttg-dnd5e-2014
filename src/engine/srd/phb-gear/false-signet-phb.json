@@ -1,0 +1,15 @@
+{
+  "id": "false-signet-phb",
+  "name": "Кольцо с печатью воображаемого герцога",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Реквизит Шарлатана для скрепления бумаг печатью вымышленного лица.",
+  "sourcePage": 128
+}

@@ -1,0 +1,15 @@
+{
+  "id": "guild-letter-phb",
+  "name": "Рекомендательное письмо из гильдии",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Письмо, подтверждающее связь ремесленника с гильдией. Укажи, кто его подписал.",
+  "sourcePage": 132
+}

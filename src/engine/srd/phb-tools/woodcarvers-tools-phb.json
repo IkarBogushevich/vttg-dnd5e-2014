@@ -1,0 +1,19 @@
+{
+  "id": "woodcarvers-tools-phb",
+  "name": "Инструменты резчика по дереву",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "1 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Woodcarver's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "woodcarvers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для резьбы по дереву. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "disguise-kit-phb",
+  "name": "Набор для грима",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "25 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Disguise Kit",
+  "sourcePage": 154,
+  "toolCategory": "other",
+  "baseToolType": "disguise-kit",
+  "toolProficiencyMode": "auto",
+  "description": "Косметика, краски и накладки для изменения внешности. Владение позволяет добавлять бонус мастерства к проверкам для создания маскировки."
+}

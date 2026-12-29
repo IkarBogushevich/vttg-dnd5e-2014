@@ -1,0 +1,15 @@
+{
+  "id": "rank-insignia-phb",
+  "name": "Знак отличия",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Знак воинского звания Солдата. Укажи, в каком подразделении он служил.",
+  "sourcePage": 140
+}

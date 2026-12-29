@@ -1,0 +1,19 @@
+{
+  "id": "smiths-tools-phb",
+  "name": "Инструменты кузнеца",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 8,
+  "cost": "20 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Smith's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "smiths-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для ковки и обработки металла. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

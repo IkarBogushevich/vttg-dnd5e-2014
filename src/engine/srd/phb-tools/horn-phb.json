@@ -1,0 +1,19 @@
+{
+  "id": "horn-phb",
+  "name": "Рожок",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2,
+  "cost": "3 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Horn",
+  "sourcePage": 154,
+  "toolCategory": "musical",
+  "baseToolType": "horn",
+  "toolProficiencyMode": "auto",
+  "description": "Рожок — музыкальный инструмент. Если ты владеешь этим инструментом, добавляй бонус мастерства к проверкам характеристик при игре на нём. Бард может использовать инструмент как заклинательную фокусировку."
+}

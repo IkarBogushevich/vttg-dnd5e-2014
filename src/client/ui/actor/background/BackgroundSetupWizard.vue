@@ -97,7 +97,9 @@
     namedClassKeys,
     featChoiceSpells,
     selectedEquipmentIndex,
+    repeatKit,
     equipmentChoices,
+    chooseItem,
     selectedEquipmentItems,
     selectedEquipmentCoins,
     wizardSteps: wizardStepKeys,
@@ -374,10 +376,40 @@
     grantedClassSpellRequests,
   );
 
+  const applying = ref(false);
+  const applyError = ref('');
+  const pendingGroups = computed(() => {
+    const option = definition.value?.equipmentOptions?.[selectedEquipmentIndex.value ?? -1];
+    return (option?.items ?? []).filter((item, pos) =>
+      item.alternatives?.length && !item.alternatives[equipmentChoices.value[pos]],
+    ).map(item => item.name);
+  });
+  const grantSummary = computed(() => [
+    ...selectedEquipmentItems.value.map(item => item.name + ((item.quantity ?? 1) > 1 ? ' ×' + item.quantity : '')),
+    ...(selectedEquipmentCoins.value ? [selectedEquipmentCoins.value + ' зм'] : []),
+  ].join(' · '));
+  watch(() => props.open, () => { applyError.value = ''; });
+
   async function handleApply() {
-    if (!canProceed.value) return;
+    if (!canProceed.value || applying.value || isLoadingFeats.value) return;
+    applying.value = true;
+    applyError.value = '';
+    try {
+      await applySelection();
+    } catch (error) {
+      applyError.value = 'Не удалось подготовить комплект. Проверь подключение к миру и повтори попытку.';
+      console.error('[BackgroundSetupWizard] Не удалось применить предысторию', error);
+    } finally {
+      applying.value = false;
+    }
+  }
+
+  async function applySelection() {
+    const actorId = props.actor.id;
+    const backgroundKey = definition.value?.key;
     // Заклинания из нескольких компендиумов игрок выбирает здесь же, до записи
     const grantedSpells = await finalizeForActor(props.actor.id);
+    if (!props.open || props.actor.id !== actorId || definition.value?.key !== backgroundKey) return;
 
     // Выбранная копия черты — первой: сборщик ищет черту по id в этом списке
     const feats: Feature[] = selectedFeat.value
@@ -402,6 +434,7 @@
       },
     );
 
+    if (!props.open || props.actor.id !== actorId || definition.value?.key !== backgroundKey) return;
     if (granted.length > 0) {
       rootUpdates.equipment = [...(props.actor.equipment ?? []), ...granted];
     }
@@ -450,6 +483,7 @@
       <div
         v-else
         class="flex flex-col gap-4"
+        :inert="applying"
       >
         <!-- Инфо о предыстории -->
         <div class="rounded-lg border border-default/50 bg-elevated/30 p-3">
@@ -572,8 +606,10 @@
             <WizardStepEquipment
               v-else-if="currentStepInfo.stepGroup === 'equipment'"
               v-model:selected-index="selectedEquipmentIndex"
-              v-model:equipment-choices="equipmentChoices"
+              :equipment-choices="equipmentChoices"
+              @choose="chooseItem"
               :equipment-options="definition.equipmentOptions"
+              :repeat-kit="repeatKit"
             />
           </template>
         </div>
@@ -581,12 +617,20 @@
     </template>
 
     <template #footer>
+      <p v-if="applyError" role="alert" class="mb-2 text-sm text-error">{{ applyError }}</p>
+      <div v-if="currentStepInfo.stepGroup === 'equipment'" aria-live="polite" class="mb-2 text-sm">
+        <p v-if="pendingGroups.length" class="text-warning">Осталось выбрать — {{ pendingGroups.join(', ') }}</p>
+        <p v-else-if="grantSummary" class="text-toned">В инвентарь — {{ grantSummary }}</p>
+        <p v-else-if="repeatKit && selectedEquipmentIndex !== -1">Все предметы комплекта уже есть.</p>
+        <p v-else-if="selectedEquipmentIndex === -1">Без выдачи предметов и монет.</p>
+      </div>
       <div class="flex justify-between">
         <UButton
           v-if="currentStepInfo.index > 1"
           variant="ghost"
           color="neutral"
           icon="tabler:arrow-left"
+          :disabled="applying"
           @click.left.exact.prevent="previousStep"
         >
           {{ MODAL_BUTTON_LABELS.back }}
@@ -601,6 +645,7 @@
           <UButton
             variant="ghost"
             color="neutral"
+            :disabled="applying"
             @click.left.exact.prevent="handleModalClose"
           >
             {{ MODAL_BUTTON_LABELS.cancel }}
@@ -621,7 +666,8 @@
           <UButton
             v-else
             color="primary"
-            :disabled="isLoadingFeats"
+            :disabled="!canProceed || isLoadingFeats || applying"
+            :loading="applying"
             @click.left.exact.prevent="handleApply"
           >
             {{ MODAL_BUTTON_LABELS.apply }}

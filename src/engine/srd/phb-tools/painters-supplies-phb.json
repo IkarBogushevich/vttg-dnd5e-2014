@@ -1,0 +1,19 @@
+{
+  "id": "painters-supplies-phb",
+  "name": "Инструменты художника",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Painter's Supplies",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "painters-supplies",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для смешивания красок и живописи. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

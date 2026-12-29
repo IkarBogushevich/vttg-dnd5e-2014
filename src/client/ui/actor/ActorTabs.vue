@@ -30,6 +30,7 @@
   import SheetTabs from './SheetTabs.vue';
   import ActorEffectsTab from './tabs/ActorEffectsTab.vue';
   import ActorEquipmentTab from './tabs/ActorEquipmentTab.vue';
+  import BackgroundKitRecovery from './background/BackgroundKitRecovery.vue';
   import ActorFeaturesTab from './tabs/ActorFeaturesTab.vue';
   import ActorNotesTab from './tabs/ActorNotesTab.vue';
   import ActorPersonalityTab from './tabs/ActorPersonalityTab.vue';
@@ -238,6 +239,15 @@
     <slot
       v-if="activeTab === SHEET_MAIN_TAB_ID"
       name="main"
+    />
+
+    <BackgroundKitRecovery
+      v-if="activeTab === 'equipment' && canEdit && actor.system.background?.backgroundKey && socket"
+      :key="actor.id + ':' + actor.system.background.backgroundKey"
+      :actor="actor"
+      :socket="socket"
+      :is-edit-mode="isEditMode"
+      @update:equipment="handleEquipmentUpdate"
     />
 
     <ActorEquipmentTab

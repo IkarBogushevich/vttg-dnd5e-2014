@@ -1,0 +1,16 @@
+{
+  "id": "case-map-or-scroll-phb",
+  "name": "Контейнер для свитков",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "1 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Case, map or scroll",
+  "sourcePage": 150,
+  "description": "Кожаный тубус вмещает до десяти листов бумаги или до пяти листов пергамента. В комплекте отшельника в нём лежат записи об исследованиях и молитвах."
+}

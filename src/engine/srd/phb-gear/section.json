@@ -1,0 +1,18 @@
+{
+  "id": "phb-gear",
+  "name": "Стартовое снаряжение",
+  "icon": "tabler:backpack",
+  "dataKind": "equipment",
+  "view": {
+    "layout": "filtered",
+    "filters": [
+      {
+        "id": "source",
+        "label": "Источник",
+        "type": "enum",
+        "path": "sourceKey",
+        "style": "list"
+      }
+    ]
+  }
+}

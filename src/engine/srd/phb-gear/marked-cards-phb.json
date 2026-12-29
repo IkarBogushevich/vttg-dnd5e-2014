@@ -1,0 +1,15 @@
+{
+  "id": "marked-cards-phb",
+  "name": "Колода краплёных карт",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Тайные метки на рубашках позволяют владельцу узнавать карты.",
+  "sourcePage": 128
+}

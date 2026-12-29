@@ -1,0 +1,19 @@
+{
+  "id": "cobblers-tools-phb",
+  "name": "Инструменты сапожника",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Cobbler's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "cobblers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для пошива и ремонта обуви. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

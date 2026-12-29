@@ -1,0 +1,15 @@
+{
+  "id": "holed-stone-phb",
+  "name": "Камень с дыркой",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Камень со сквозным отверстием, который Моряк хранит как талисман.",
+  "sourcePage": 139
+}

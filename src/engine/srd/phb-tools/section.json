@@ -1,0 +1,18 @@
+{
+  "id": "phb-tools",
+  "name": "Инструменты",
+  "icon": "tabler:tools",
+  "dataKind": "tool",
+  "view": {
+    "layout": "filtered",
+    "filters": [
+      {
+        "id": "source",
+        "label": "Источник",
+        "type": "enum",
+        "path": "sourceKey",
+        "style": "list"
+      }
+    ]
+  }
+}

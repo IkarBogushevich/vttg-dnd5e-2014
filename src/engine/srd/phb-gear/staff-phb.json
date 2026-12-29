@@ -1,0 +1,16 @@
+{
+  "id": "staff-phb",
+  "name": "Посох",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Walking staff",
+  "sourcePage": 136,
+  "description": "Дорожный посох Чужеземца. Возможность использовать его как оружие или фокусировку уточни у Мастера."
+}

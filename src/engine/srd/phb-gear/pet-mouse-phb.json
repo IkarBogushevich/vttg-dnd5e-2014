@@ -1,0 +1,15 @@
+{
+  "id": "pet-mouse-phb",
+  "name": "Ручная мышь",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Маленький спутник Беспризорника. Выбери кличку для мыши.",
+  "sourcePage": 141
+}

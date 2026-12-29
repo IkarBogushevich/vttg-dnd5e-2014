@@ -10,6 +10,8 @@
 
   const props = defineProps<{
     equipmentOptions: BackgroundEquipmentOption[];
+    repeatKit?: boolean;
+    equipmentChoices: Record<number, number>;
   }>();
 
   /**
@@ -19,9 +21,7 @@
   const selectedIndex = defineModel<number | null>('selectedIndex', {
     default: null,
   });
-  const equipmentChoices = defineModel<Record<number, number>>('equipmentChoices', {
-    default: () => ({}),
-  });
+  const emit = defineEmits<{ choose: [position: number, index: number] }>();
   const selectedItems = computed(() => selectedIndex.value === null
     ? []
     : props.equipmentOptions[selectedIndex.value]?.items ?? []);
@@ -70,7 +70,9 @@
 
       <p class="text-sm text-muted">
         {{
-          isSelectable
+          repeatKit
+            ? 'Предыстория уже применялась. Можно добавить только недостающие предметы. Монеты повторно не начисляются.'
+            : isSelectable
             ? BACKGROUND_WIZARD_LABELS.equipmentChooseHint
             : BACKGROUND_WIZARD_LABELS.equipmentHint
         }}
@@ -113,7 +115,7 @@
         </div>
 
         <StartingEquipmentOptionBody
-          :option="option"
+          :option="repeatKit ? { ...option, coins: 0 } : option"
           class="flex-1"
         />
 
@@ -146,13 +148,14 @@
     <p v-if="selectedIndex === -1" class="text-sm text-warning">
       Инвентарь и кошелёк останутся без изменений.
     </p>
-    <p v-else-if="selectedItems.some((item, i) => item.alternatives?.length && equipmentChoices[i] == null)"
-       class="text-sm text-warning">
-      Выбери по одному предмету в каждой группе ниже.
+    <p v-else-if="selectedItems.some(item => item.alternatives?.length)" class="text-sm text-muted">
+      Проверь отмеченные варианты. В каждой группе можно выбрать один предмет.
     </p>
     <template v-for="(item, position) in selectedItems" :key="position">
       <fieldset v-if="item.alternatives?.length" class="space-y-2">
-        <legend class="text-sm font-semibold text-highlighted">{{ item.name }}</legend>
+        <legend class="text-sm font-semibold text-highlighted">
+          {{ item.name }} · {{ item.alternatives[equipmentChoices[position]]?.name ?? 'выбери один вариант' }}
+        </legend>
         <div class="grid gap-2 sm:grid-cols-2">
           <button
             v-for="(alternative, index) in item.alternatives"
@@ -161,7 +164,7 @@
             :aria-pressed="equipmentChoices[position] === index"
             class="rounded-lg border p-2 text-left text-sm"
             :class="equipmentChoices[position] === index ? 'border-primary bg-primary/10 text-highlighted' : 'border-default/50'"
-            @click="equipmentChoices = { ...equipmentChoices, [position]: index }"
+            @click="emit('choose', position, index)"
           >
             {{ alternative.name }}{{ (alternative.quantity ?? 1) > 1 ? ' ×' + alternative.quantity : '' }}
           </button>

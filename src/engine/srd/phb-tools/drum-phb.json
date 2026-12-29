@@ -1,0 +1,19 @@
+{
+  "id": "drum-phb",
+  "name": "Барабан",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "6 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Drum",
+  "sourcePage": 154,
+  "toolCategory": "musical",
+  "baseToolType": "drum",
+  "toolProficiencyMode": "auto",
+  "description": "Барабан — музыкальный инструмент. Если ты владеешь этим инструментом, добавляй бонус мастерства к проверкам характеристик при игре на нём. Бард может использовать инструмент как заклинательную фокусировку."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blanket-phb",
+  "name": "Тёплое одеяло",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "5 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Blanket",
+  "sourcePage": 150,
+  "description": "Плотное одеяло для сна и отдыха в дороге."
+}

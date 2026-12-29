@@ -65,7 +65,8 @@
         },
         {
           "name": "Свиток с генеалогическим древом",
-          "quantity": 1
+          "quantity": 1,
+          "url": "family-tree-phb"
         },
         {
           "name": "Поясной кошель",

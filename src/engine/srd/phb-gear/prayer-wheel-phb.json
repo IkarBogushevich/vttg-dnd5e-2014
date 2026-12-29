@@ -1,0 +1,15 @@
+{
+  "id": "prayer-wheel-phb",
+  "name": "Молитвенный барабан",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Ритуальная принадлежность Прислужника с текстами молитв.",
+  "sourcePage": 127
+}

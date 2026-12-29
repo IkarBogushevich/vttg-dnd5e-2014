@@ -1,0 +1,19 @@
+{
+  "id": "viol-phb",
+  "name": "Виола",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "30 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Viol",
+  "sourcePage": 154,
+  "toolCategory": "musical",
+  "baseToolType": "viol",
+  "toolProficiencyMode": "auto",
+  "description": "Виола — музыкальный инструмент. Если ты владеешь этим инструментом, добавляй бонус мастерства к проверкам характеристик при игре на нём. Бард может использовать инструмент как заклинательную фокусировку."
+}

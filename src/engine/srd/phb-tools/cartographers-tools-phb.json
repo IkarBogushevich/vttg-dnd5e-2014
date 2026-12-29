@@ -1,0 +1,19 @@
+{
+  "id": "cartographers-tools-phb",
+  "name": "Инструменты картографа",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "15 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Cartographer's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "cartographers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для составления и копирования карт. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

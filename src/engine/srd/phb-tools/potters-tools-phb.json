@@ -1,0 +1,19 @@
+{
+  "id": "potters-tools-phb",
+  "name": "Инструменты гончара",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Potter's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "potters-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для формовки и украшения керамики. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

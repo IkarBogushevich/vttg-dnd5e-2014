@@ -1,0 +1,15 @@
+{
+  "id": "family-tree-phb",
+  "name": "Свиток с генеалогическим древом",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Запись о происхождении и родственных связях дворянина.",
+  "sourcePage": 135
+}

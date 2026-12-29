@@ -1,0 +1,15 @@
+{
+  "id": "lucky-token-phb",
+  "name": "Безделушка на выбор",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Выбери талисман и придумай, почему Моряк бережёт его в плавании.",
+  "sourcePage": 139
+}

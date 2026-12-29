@@ -1,0 +1,19 @@
+{
+  "id": "brewers-supplies-phb",
+  "name": "Инструменты пивовара",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 9,
+  "cost": "20 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Brewer's Supplies",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "brewers-supplies",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для варки и брожения напитков. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

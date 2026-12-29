@@ -1,0 +1,15 @@
+{
+  "id": "incense-stick-phb",
+  "name": "Палочка благовоний",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "При поджигании тлеет и даёт ароматный дым. В начальном наборе Прислужника пять палочек.",
+  "sourcePage": 127
+}

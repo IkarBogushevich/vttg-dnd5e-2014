@@ -1,0 +1,15 @@
+{
+  "id": "loaded-dice-phb",
+  "name": "Шулерские кости",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Игровые кости с изменённым балансом для нечестной игры.",
+  "sourcePage": 128
+}

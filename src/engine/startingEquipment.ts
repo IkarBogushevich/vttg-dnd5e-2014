@@ -11,6 +11,7 @@
  * @module system/dnd/startingEquipment
  */
 
+import type { DnDGameItem } from './dndEntities.js';
 import type { DnDCurrency } from './types.js';
 
 /**
@@ -88,6 +89,85 @@ export function chooseStartingEquipment(
     resolved.push(choice);
   }
   return resolved;
+}
+
+/** Вариант уже выданной группы или однозначное совпадение с владением.
+ * Номера вариантов определяем по ссылкам, а не по порядку в справочнике. */
+export function suggestKitChoices(
+  items: StartingEquipmentItem[],
+  tools: readonly string[],
+  inventory: readonly DnDGameItem[] = [],
+): Record<number, number> {
+  const result: Record<number, number> = {};
+  for (const [pos, item] of items.entries()) {
+    const options = item.alternatives;
+    if (!options?.length) continue;
+    const held = options.findIndex(opt => inventory.some(i => matchesKitItem(i, opt)));
+    if (held !== -1) {
+      result[pos] = held;
+      continue;
+    }
+    const matches = options.filter(opt => opt.url && tools.includes(opt.url.replace(/-phb$/, '')));
+    if (matches.length === 1) result[pos] = options.indexOf(matches[0]);
+  }
+  return result;
+}
+
+function matchesKitItem(held: DnDGameItem, item: StartingEquipmentItem): boolean {
+  if (held.name === item.name || held.name === item.url) return true;
+  if (item.url === 'club-phb' && held.name === 'Дубинка') return true;
+  return !!held.baseToolType && item.url === held.baseToolType + '-phb';
+}
+
+/** Повторная выдача только недостающих позиций. Не изменяет исходные записи.
+ * Любой уже полученный вариант закрывает всю свою группу выбора. */
+export function missingKitItems(
+  items: StartingEquipmentItem[],
+  choices: Record<number, number>,
+  inventory: readonly DnDGameItem[],
+): StartingEquipmentItem[] | null {
+  const resolved = chooseStartingEquipment(items, choices);
+  if (!resolved) return null;
+  const missing: StartingEquipmentItem[] = [];
+  const available = inventory.map(i => i.quantity ?? 1);
+  for (const [pos, selected] of resolved.entries()) {
+    let needed = startingEquipmentQuantity(selected);
+    const options = items[pos].alternatives;
+    const candidates = options?.length ? options : [selected];
+    for (const [index, held] of inventory.entries()) {
+      if (!candidates.some(candidate => matchesKitItem(held, candidate))) continue;
+      const taken = Math.min(needed, Math.max(0, available[index]));
+      available[index] -= taken;
+      needed -= taken;
+      if (!needed) break;
+    }
+    if (needed) missing.push({ ...selected, quantity: needed });
+  }
+  return missing;
+}
+
+/** До 0.1.12 при отсутствии карточки создавался простой пустой предмет.
+ * Обновляем только такие заглушки этой предыстории по запросу игрока.
+ * Уникальный id, количество, состояние и дополнительные поля остаются на листе. */
+export function restoreKitDetails(
+  inventory: readonly DnDGameItem[],
+  backgroundKey: string,
+  items: StartingEquipmentItem[],
+  index: ReadonlyMap<string, DnDGameItem>,
+): DnDGameItem[] {
+  const options = items.flatMap(item => item.alternatives?.length ? item.alternatives : [item]);
+  return inventory.map(held => {
+    if (held.grantedBy?.kind !== 'background' || held.grantedBy.key !== backgroundKey
+      || held.type !== 'equipment' || held.rarity !== 'none' || held.description !== ''
+      || held.weight !== 0 || held.cost !== '' || held.isReadOnly) return held;
+    const opt = options.find(item => held.name === item.name || held.name === item.url);
+    const record = opt?.url ? index.get(opt.url.toLowerCase()) : undefined;
+    if (!opt || !record?.description || record.isMagical) return held;
+    return {
+      ...record, ...held, name: opt.name, type: record.type, description: record.description,
+      cost: record.cost, rarity: record.rarity, weight: record.weight, isReadOnly: false,
+    };
+  });
 }
 
 /** Количество позиции с поправкой на незаполненное поле. */

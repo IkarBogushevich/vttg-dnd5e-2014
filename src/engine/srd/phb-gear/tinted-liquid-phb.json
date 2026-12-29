@@ -1,0 +1,15 @@
+{
+  "id": "tinted-liquid-phb",
+  "name": "Запечатанная бутыль с подкрашенной жидкостью",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Реквизит Шарлатана с жидкостью, которую можно выдать за редкое снадобье. В наборе десять бутылей.",
+  "sourcePage": 128
+}

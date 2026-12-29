@@ -7,5 +7,7 @@
   "publicationStatus": "bundled-compendium",
   "systemId": "dnd5e-2014-ikarushka",
   "licenseEvidence": "https://github.com/TTG-Club/vttg-system-dnd5e-2014/blob/v0.1.11/LICENSE",
-  "bundledEntries": 1565
+  "bundledEntries": 1641,
+  "aiCoauthor": "Codex (OpenAI)",
+  "aiContribution": "Код, подготовка игровых данных и тестирование"
 }

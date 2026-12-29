@@ -1,0 +1,16 @@
+{
+  "id": "clothes-costume-phb",
+  "name": "Костюм",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 4,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Clothes, costume",
+  "sourcePage": 150,
+  "description": "Сценический костюм для выступлений Артиста. Выбери образ и опиши его в заметках персонажа."
+}

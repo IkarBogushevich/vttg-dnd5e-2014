@@ -1,0 +1,15 @@
+{
+  "id": "small-knife-phb",
+  "name": "Маленький нож",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Карманный нож Беспризорника для бытовых задач.",
+  "sourcePage": 141
+}

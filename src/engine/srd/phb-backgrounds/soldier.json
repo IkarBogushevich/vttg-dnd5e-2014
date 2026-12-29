@@ -49,7 +49,8 @@
       "items": [
         {
           "name": "Знак отличия",
-          "quantity": 1
+          "quantity": 1,
+          "url": "rank-insignia-phb"
         },
         {
           "name": "Трофей с убитого врага",
@@ -61,11 +62,13 @@
             },
             {
               "name": "Сломанный клинок",
-              "quantity": 1
+              "quantity": 1,
+              "url": "broken-blade-phb"
             },
             {
               "name": "Кусок знамени",
-              "quantity": 1
+              "quantity": 1,
+              "url": "banner-fragment-phb"
             }
           ]
         },

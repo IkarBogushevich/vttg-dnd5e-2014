@@ -1,0 +1,19 @@
+{
+  "id": "leatherworkers-tools-phb",
+  "name": "Инструменты кожевника",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Leatherworker's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "leatherworkers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для выделки кожи и пошива кожаных изделий. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

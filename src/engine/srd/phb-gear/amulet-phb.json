@@ -1,0 +1,16 @@
+{
+  "id": "amulet-phb",
+  "name": "Амулет",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Amulet",
+  "sourcePage": 150,
+  "description": "Священный символ в виде подвески. Жрец или паладин может использовать его как фокусировку, если держит в руке или носит на виду."
+}

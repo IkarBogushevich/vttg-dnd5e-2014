@@ -1,0 +1,15 @@
+{
+  "id": "city-map-phb",
+  "name": "Карта родного города",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Карта города, в котором вырос Беспризорник. Отметь знакомые переулки и укрытия.",
+  "sourcePage": 141
+}

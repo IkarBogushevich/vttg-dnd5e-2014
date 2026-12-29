@@ -1,0 +1,19 @@
+{
+  "id": "herbalism-kit-phb",
+  "name": "Набор травника",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 3,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Herbalism Kit",
+  "sourcePage": 154,
+  "toolCategory": "other",
+  "baseToolType": "herbalism-kit",
+  "toolProficiencyMode": "auto",
+  "description": "Ножницы, ступка, пестик и ёмкости для работы с растениями. Владение позволяет применять бонус мастерства при распознавании и использовании трав и необходимо для изготовления противоядия и зелий лечения."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "unanswered-letter-phb",
+  "name": "Письмо от мёртвого коллеги с вопросом",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Коллега Мудреца оставил вопрос, на который ещё предстоит найти ответ.",
+  "sourcePage": 137
+}

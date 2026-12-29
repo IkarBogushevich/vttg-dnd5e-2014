@@ -1,9 +1,9 @@
 {
   "name": "vttg-system-dnd5e-2014-ikarushka",
   "type": "module",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "private": true,
-  "description": "Адаптация Ikarushka для Virtual TTG на основе TTG Club. Встроенный компендиум 2014 — 1 565 игровых записей с частичной автоматизацией.",
+  "description": "Адаптация Ikarushka для Virtual TTG на основе TTG Club. Встроенный компендиум 2014 — 1 641 игровых записей с частичной автоматизацией.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
@@ -37,6 +37,9 @@
   "contributors": [
     {
       "name": "TTG Club"
+    },
+    {
+      "name": "Codex (OpenAI) — ИИ-соавтор"
     }
   ],
   "license": "SEE LICENSE IN LICENSE-ADAPTATION.md",

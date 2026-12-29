@@ -1,0 +1,15 @@
+{
+  "id": "keepsake-phb",
+  "name": "Безделушка в память о родителях",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Уцелевшая вещь, которая напоминает Беспризорнику о семье.",
+  "sourcePage": 141
+}

@@ -1,0 +1,19 @@
+{
+  "id": "masons-tools-phb",
+  "name": "Инструменты каменщика",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 8,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Mason's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "masons-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для обработки камня и кладки стен. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

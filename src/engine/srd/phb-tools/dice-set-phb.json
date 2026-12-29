@@ -1,0 +1,19 @@
+{
+  "id": "dice-set-phb",
+  "name": "Игровые кости",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "1 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Dice Set",
+  "sourcePage": 154,
+  "toolCategory": "gaming",
+  "baseToolType": "dice-set",
+  "toolProficiencyMode": "auto",
+  "description": "Владение этим игровым набором позволяет прибавлять бонус мастерства к проверкам характеристик при игре с ним."
+}

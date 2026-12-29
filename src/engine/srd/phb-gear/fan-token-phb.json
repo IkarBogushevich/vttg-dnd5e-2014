@@ -1,0 +1,15 @@
+{
+  "id": "fan-token-phb",
+  "name": "Безделушка",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Маленький подарок от поклонницы или поклонника. Выбери его вид и историю.",
+  "sourcePage": 130
+}

@@ -1,0 +1,15 @@
+{
+  "id": "banner-fragment-phb",
+  "name": "Кусок знамени",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Фрагмент знамени противника, сохранённый Солдатом после боя.",
+  "sourcePage": 140
+}

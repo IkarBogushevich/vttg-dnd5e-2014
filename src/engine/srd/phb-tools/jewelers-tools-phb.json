@@ -1,0 +1,19 @@
+{
+  "id": "jewelers-tools-phb",
+  "name": "Инструменты ювелира",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 2,
+  "cost": "25 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Jeweler's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "jewelers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для огранки камней и изготовления украшений. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "glassblowers-tools-phb",
+  "name": "Инструменты стеклодува",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "30 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Glassblower's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "glassblowers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для выдувания и обработки стекла. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

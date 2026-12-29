@@ -1,0 +1,16 @@
+{
+  "id": "ink-pen-phb",
+  "name": "Писчее перо",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "2 мм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Ink pen",
+  "sourcePage": 150,
+  "description": "Перо для письма. Чтобы сделать запись, понадобятся чернила и подходящая поверхность."
+}

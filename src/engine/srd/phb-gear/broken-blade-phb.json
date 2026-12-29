@@ -1,0 +1,15 @@
+{
+  "id": "broken-blade-phb",
+  "name": "Сломанный клинок",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Трофей Солдата, оставшийся от поверженного врага.",
+  "sourcePage": 140
+}

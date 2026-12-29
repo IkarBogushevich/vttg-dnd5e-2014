@@ -1,0 +1,16 @@
+{
+  "id": "shovel-phb",
+  "name": "Лопата",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Shovel",
+  "sourcePage": 150,
+  "description": "Лопата для земляных работ, выкапывания ям и расчистки грунта."
+}

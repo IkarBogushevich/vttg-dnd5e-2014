@@ -1,0 +1,15 @@
+{
+  "id": "prayer-book-phb",
+  "name": "Молитвенник",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "description": "Небольшая книга с молитвами, которой Прислужник пользуется во время обрядов.",
+  "sourcePage": 127
+}

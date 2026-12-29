@@ -13,7 +13,7 @@ assert.equal(project.systemId, system.id);
 assert.equal(system.version, load('package.json').version);
 assert.equal(pack.id, 'ikarushka-2014');
 assert.equal(pack.readOnly, true);
-const counts = { phb: 497, dmg: 1068 };
+const counts = { phb: 573, dmg: 1068 };
 const entries = [];
 const files = new Set(['manifest.json']);
 const ids = new Set();
@@ -95,7 +95,24 @@ for (const file of allFiles) {
   if (process.argv[2]) assert.deepEqual(load(file), load(join('src/engine/srd',name)),name);
 }
 assert.equal(files.size, allFiles.length);
-assert.equal(sections.size,30);
+assert.equal(sections.size,32);
+const gear = new Map(entries.filter(e => ['weapon','tool','equipment'].includes(e.type) && e.sourceKey === 'phb').map(e => [e.id,e]));
+const linked = new Set();
+for (const bg of entries.filter(e => e.type === 'background')) {
+  for (const option of bg.equipmentOptions) {
+    for (const item of option.items.flatMap(i => i.alternatives ?? [i])) {
+      const actual = gear.get(item.url);
+      assert(actual?.description && !actual.isMagical, bg.key + ' / ' + item.name);
+      const alias = { 'club-phb': 'Дубинка', 'clothes-common-phb': 'Обычная одежда' };
+      assert.equal(actual.name, alias[item.url] ?? item.name);
+      if (actual.type === 'tool') assert.equal(actual.baseToolType + '-phb', item.url);
+      linked.add(item.url);
+    }
+  }
+}
+assert.equal(linked.size,78);
+assert.equal(gear.get('lute-phb').cost,'35 зм');
+assert.equal(gear.get('lute-phb').weight,2);
 assert.equal(entries.length,project.bundledEntries);
 const spells = entries.filter(e => e.type === 'spell');
 assert.equal(spells.length,361);
@@ -103,4 +120,5 @@ assert.equal(spells.filter(e => e.level === 0).length,27);
 assert.equal(entries.flatMap(e => e.subclasses || []).length,40);
 assert.equal(entries.filter(e => e.type === 'glossary').length,175);
 assert(ranges > 30 && tables >= 127);
+await import('./check-background-kits.mjs');
 console.log({entries:entries.length,sections:sections.size,tables,ranges,files:files.size});

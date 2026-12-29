@@ -1,0 +1,19 @@
+{
+  "id": "carpenters-tools-phb",
+  "name": "Инструменты плотника",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 6,
+  "cost": "8 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Carpenter's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "carpenters-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для изготовления и ремонта деревянных конструкций. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

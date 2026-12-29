@@ -1,0 +1,19 @@
+{
+  "id": "alchemists-supplies-phb",
+  "name": "Инструменты алхимика",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 8,
+  "cost": "50 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Alchemist's Supplies",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "alchemists-supplies",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для приготовления химических смесей. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

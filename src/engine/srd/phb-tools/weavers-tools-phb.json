@@ -1,0 +1,19 @@
+{
+  "id": "weavers-tools-phb",
+  "name": "Инструменты ткача",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "1 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Weaver's Tools",
+  "sourcePage": 154,
+  "toolCategory": "artisan",
+  "baseToolType": "weavers-tools",
+  "toolProficiencyMode": "auto",
+  "description": "Набор для изготовления и починки ткани. Владение этим набором позволяет прибавлять бонус мастерства к соответствующим проверкам характеристик."
+}

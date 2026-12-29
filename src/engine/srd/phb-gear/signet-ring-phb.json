@@ -1,0 +1,16 @@
+{
+  "id": "signet-ring-phb",
+  "name": "Кольцо-печатка",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "5 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Signet ring",
+  "sourcePage": 150,
+  "description": "Кольцо с личным знаком или гербом. Оттиском на воске можно скрепить письмо."
+}

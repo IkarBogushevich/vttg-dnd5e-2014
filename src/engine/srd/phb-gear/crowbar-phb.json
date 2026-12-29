@@ -1,0 +1,16 @@
+{
+  "id": "crowbar-phb",
+  "name": "Ломик",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Crowbar",
+  "sourcePage": 150,
+  "description": "Когда ломик можно применить как рычаг, проверка Силы совершается с преимуществом."
+}

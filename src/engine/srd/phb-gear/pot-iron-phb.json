@@ -1,0 +1,16 @@
+{
+  "id": "pot-iron-phb",
+  "name": "Железный горшок",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 10,
+  "cost": "2 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Pot, iron",
+  "sourcePage": 150,
+  "description": "Железный горшок для приготовления пищи. Вместимость 1 галлон."
+}

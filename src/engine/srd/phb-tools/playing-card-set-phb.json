@@ -1,0 +1,19 @@
+{
+  "id": "playing-card-set-phb",
+  "name": "Колода карт",
+  "type": "tool",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 0,
+  "cost": "5 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Playing Card Set",
+  "sourcePage": 154,
+  "toolCategory": "gaming",
+  "baseToolType": "playing-card-set",
+  "toolProficiencyMode": "auto",
+  "description": "Владение этим игровым набором позволяет прибавлять бонус мастерства к проверкам характеристик при игре с ним."
+}

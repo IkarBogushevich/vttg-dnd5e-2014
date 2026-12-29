@@ -1,0 +1,16 @@
+{
+  "id": "pouch-phb",
+  "name": "Поясной кошель",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 1,
+  "cost": "5 см",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Pouch",
+  "sourcePage": 150,
+  "description": "Небольшой мешочек на поясе. Вмещает до 6 фунтов или 1/5 кубического фута. Монеты стартового комплекта учитываются в кошельке листа."
+}

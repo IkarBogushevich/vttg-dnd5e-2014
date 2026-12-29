@@ -1,0 +1,16 @@
+{
+  "id": "rope-silk-phb",
+  "name": "Шёлковая верёвка, 50 футов",
+  "type": "equipment",
+  "sourceKey": "phb",
+  "quantity": 1,
+  "weight": 5,
+  "cost": "10 зм",
+  "rarity": "common",
+  "equipped": false,
+  "isReadOnly": true,
+  "isMagical": false,
+  "nameEn": "Rope, silk (50 feet)",
+  "sourcePage": 150,
+  "description": "Моток шёлковой верёвки длиной 50 футов. У верёвки 2 хита. Для разрыва нужна успешная проверка Силы Сл 17."
+}
