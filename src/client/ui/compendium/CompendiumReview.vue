@@ -18,6 +18,7 @@
   import ReviewFrame from './ReviewFrame.vue';
   import { reviewGeometry } from './reviewGeometry';
   import { checkLocalRules } from './checkLocalRules';
+  import { checkDmgItems } from './checkDmgItems';
 
   const props = defineProps<{ socket: TypedWebSocketClient }>();
   defineEmits<{ close: [] }>();
@@ -229,6 +230,7 @@
       }
       try {
         checks.value = checkLocalRules(all.filter(c => c.book === 'phb-2014').map(c => c.entry), useBundle);
+        if (useBundle) checks.value.push(checkDmgItems(all.filter(c => c.book === 'dmg-2014').map(c => c.entry)));
       } catch (e) { errors.value.push('Механики — ' + String(e).slice(0,150)); }
       for (const book of books) {
         if (!all.some(c => c.book === book)) errors.value.push('Не найдена книга ' + book);

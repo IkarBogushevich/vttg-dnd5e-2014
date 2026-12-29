@@ -134,4 +134,5 @@ await import('./check-dmg-chases-siege.mjs');
 await import('./check-dmg-diseases-poisons.mjs');
 await import('./check-dmg-madness-xp.mjs');
 await import('./check-dmg-scrolls.mjs');
+await import('./check-dmg-items.mjs');
 console.log({entries:entries.length,sections:sections.size,tables,ranges,files:files.size});
