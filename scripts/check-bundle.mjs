@@ -121,4 +121,7 @@ assert.equal(entries.flatMap(e => e.subclasses || []).length,40);
 assert.equal(entries.filter(e => e.type === 'glossary').length,175);
 assert(ranges > 30 && tables >= 127);
 await import('./check-background-kits.mjs');
+await import('./check-review-geometry.mjs');
+await import('./check-dmg-diseases-poisons.mjs');
+await import('./check-dmg-madness-xp.mjs');
 console.log({entries:entries.length,sections:sections.size,tables,ranges,files:files.size});

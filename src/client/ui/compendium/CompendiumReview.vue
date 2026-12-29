@@ -16,6 +16,7 @@
   import WeaponDetailModal from '../actor/WeaponDetailModal.vue';
   import { cardReviewFrame } from './cardReview';
   import ReviewFrame from './ReviewFrame.vue';
+  import { reviewGeometry } from './reviewGeometry';
   import { checkLocalRules } from './checkLocalRules';
 
   const props = defineProps<{ socket: TypedWebSocketClient }>();
@@ -35,7 +36,7 @@
   type Row = {
     book: string; kind: string; id: string; name: string; issues: string[];
     tables: number; expectedTables: number; length: number; paragraphs: number;
-    sourceLength: number; width: number; overflow: number;
+    sourceLength: number; width: number; availableWidth: number; frameWidth: number; overflow: number;
     subclasses: {key:string; tables:number; expected:number}[];
   };
   function card(book: string, kind: string, entry: Entry): Card {
@@ -123,12 +124,11 @@
     const { entry, kind, book } = c;
     const id = entry.id || entry.key || '';
     const issues: string[] = [];
-    const body = node?.querySelector<HTMLElement>('[data-review-body]');
+    const { body, width, availableWidth, frameWidth, overflow } = reviewGeometry(node);
     const title = node?.querySelector('[data-review-name]')?.textContent ?? '';
     const text = body?.textContent ?? '';
     const clean = plain(text);
     const tables = body?.querySelectorAll('table') ?? [];
-    const overflow = body ? Math.max(0, body.scrollWidth - body.clientWidth) : 0;
     const fragments = [entry.description, entry.higherLevelDescription, entry.featGrant?.featureDescription];
     if (kind === 'class' || kind === 'species') {
       fragments.push(...(entry.features ?? []).map(f => f.description));
@@ -153,7 +153,7 @@
       subclasses.push({key:sub.key, tables:count, expected});
     }
     const expectedTables = (source.match(/^\s*\|\s*:?-{3,}/gm) ?? []).length;
-    if (!node || !body?.clientWidth || !clean || !body.scrollHeight) issues.push('Пустое окно');
+    if (!availableWidth || !frameWidth || !width || !clean || !body?.scrollHeight) issues.push('Пустое окно');
     if (renderingError) issues.push('Ошибка компонента');
     if (!id || !entry.name || plain(title) !== plain(entry.name)) issues.push('Заголовок');
     if (!entry.description?.trim()) issues.push('Нет описания');
@@ -176,7 +176,7 @@
     }
     return { book, kind, id, name: entry.name, issues, subclasses, length: text.length, sourceLength: source.length,
       tables: tables.length, expectedTables, paragraphs: body?.querySelectorAll('p').length ?? 0,
-      width: body?.clientWidth ?? 0, overflow };
+      width, availableWidth, frameWidth, overflow };
   }
   async function run() {
     if (running.value) return;
@@ -274,7 +274,7 @@
     const item = lookup.get(key);
     selected.value = key === selected.value ? '' : key;
     current.value = selected.value && item ? [item] : [];
-    if (host.value) host.value.scrollTop = 0;
+    if (host.value) host.value.scrollTo(0, 0);
   }
   function save() {
     const payload = JSON.stringify({ at: new Date().toISOString(), status: status.value,
@@ -288,7 +288,7 @@
 </script>
 
 <template>
-  <div class="flex min-h-0 flex-1 flex-col gap-2 p-3">
+  <div class="flex min-h-0 min-w-0 flex-1 flex-col gap-2 p-3">
     <div class="flex flex-wrap items-center gap-2">
       <strong>Проверка карточек · 2014</strong>
       <UButton v-if="!running" size="sm" @click="run">Проверить карточки</UButton>
@@ -304,9 +304,9 @@
       Здесь можно проверить содержимое карточек и вкладок без переноса записей на лист.
       Сверку правил и проверку действий проводи отдельно.
     </div>
-    <div v-show="current.length" ref="host" class="min-h-0 flex-1 overflow-auto"
+    <div v-show="current.length" ref="host" class="min-h-0 min-w-0 flex-1 overflow-auto"
       :inert="running" :aria-hidden="running">
-      <div v-for="c in current" :key="c.book + '/' + c.kind + '/' + (c.entry.id || c.entry.key)">
+      <div v-for="c in current" :key="c.book + '/' + c.kind + '/' + (c.entry.id || c.entry.key)" class="w-full min-w-0">
         <component :is="c.view" v-bind="c.args" :open="true" :z-index="1" />
       </div>
     </div>
