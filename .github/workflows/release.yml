@@ -9,16 +9,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - name: Check release branch and manifest
+        id: channel
+        run: node scripts/stamp-manifest.mjs "$GITHUB_REF_NAME" "$GITHUB_REPOSITORY" --check-release
       - run: npm ci
-      - run: node scripts/stamp-manifest.mjs "${{ github.ref_name }}" "${{ github.repository }}"
       - run: npm run build
       - run: node scripts/check-bundle.mjs dist/data/srd
       - name: Include authorship and terms
-        run: cp README.md PUBLISHING.md UPSTREAM.md CHANGELOG.md ATTRIBUTION.md LICENSE LICENSE-UPSTREAM LICENSE-ADAPTATION.md dist/
+        run: cp README.md CONTRIBUTING.md PUBLISHING.md UPSTREAM.md CHANGELOG.md ATTRIBUTION.md LICENSE LICENSE-UPSTREAM LICENSE-ADAPTATION.md dist/
       - name: Package
         run: |
           test -f dist/system.json
@@ -33,11 +37,13 @@ jobs:
       - name: Publish
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANNEL: ${{ steps.channel.outputs.channel }}
         run: |
-          if [ "$GITHUB_REF_NAME" = "v0.1.14" ]; then
-            gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "v0.1.14 — Нестабильный" --notes-file CHANGELOG.md --prerelease --latest=false
-          elif [ "$GITHUB_REF_NAME" = "v0.1.14-stable" ]; then
-            gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "v0.1.14 — Стабильный" --notes-file CHANGELOG.md --latest --verify-tag
+          if [ "$CHANNEL" = "preview" ]; then
+            gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "${GITHUB_REF_NAME%-preview} — Нестабильный" --notes-file CHANGELOG.md --prerelease --latest=false --verify-tag
+          elif [ "$CHANNEL" = "stable" ]; then
+            gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "${GITHUB_REF_NAME%-stable} — Стабильный" --notes-file CHANGELOG.md --latest --verify-tag
           else
-            gh release create "$GITHUB_REF_NAME" "$ARCHIVE" dist/system.json --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md
+            echo "Отсутствует результат проверки выпуска" >&2
+            exit 1
           fi

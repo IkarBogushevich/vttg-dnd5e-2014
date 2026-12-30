@@ -13,14 +13,15 @@
  *
  * Использование: node scripts/stamp-manifest.mjs <tag> <owner/repo>
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const MANIFEST_PATH = path.join(ROOT, 'system.json');
 
-const [tag, repository] = process.argv.slice(2);
+const [tag, repository, mode] = process.argv.slice(2);
 
 if (!tag || !repository) {
   console.error(
@@ -33,7 +34,8 @@ if (!tag || !repository) {
 // Тег вида `v1.2.3` → версия `1.2.3` (VTTG сравнивает версии по числам).
 // У раннего выпуска v0.1.14 уже есть свой архив. Стабильный тег нужен
 // только для GitHub, в приложении обе сборки имеют числовую версию.
-const version = tag.replace(/^v/, '').replace(/-stable$/, '');
+const version = tag.replace(/^v/, '').replace(/-(stable|preview)$/, '');
+const preview = tag === 'v0.1.14' || tag.endsWith('-preview');
 
 if (!/^\d+(?:\.\d+)*$/.test(version)) {
   console.error(
@@ -45,9 +47,27 @@ if (!/^\d+(?:\.\d+)*$/.test(version)) {
 }
 
 const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf-8'));
-if (tag.endsWith('-stable') && (version !== manifest.version ||
+if ((mode === '--check-release' || tag.endsWith('-stable')) && (version !== manifest.version ||
   version !== JSON.parse(readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version)) {
-  throw new Error('Версия стабильного тега расходится с system.json или package.json');
+  throw new Error('Версия тега расходится с system.json или package.json');
+}
+if (mode === '--check-release') {
+  const lock = JSON.parse(readFileSync(path.join(ROOT, 'package-lock.json'), 'utf8'));
+  if (lock.version !== version || lock.packages[''].version !== version) {
+    throw new Error('Версия тега расходится с package-lock.json');
+  }
+  // checkout@v4 switches to the tag's commit. The whole history is needed
+  // for --is-ancestor when main has moved on since tagging.
+  if (!preview) {
+    try {
+      execFileSync('git', ['merge-base', '--is-ancestor', 'HEAD', 'refs/remotes/origin/main'], { cwd: ROOT });
+    } catch (error) {
+      throw new Error('Стабильный выпуск должен входить в origin/main. Проверь историю и ветку.', { cause: error });
+    }
+  }
+  const channel = preview ? 'preview' : 'stable';
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `channel=${channel}\n`);
+  console.log(`[stamp-manifest] ${tag} → ${channel}`);
 }
 const releaseBase = `https://github.com/${repository}/releases`;
 const archiveName = `${manifest.id}.zip`;
