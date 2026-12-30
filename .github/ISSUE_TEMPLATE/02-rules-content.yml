@@ -1,0 +1,84 @@
+name: "📚 Ошибка в правилах или компендиуме"
+description: "Неточное правило редакции 2014, пропуск или неверная карточка."
+title: "[Правила]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Эта форма для сверки с редакцией 2014. Для поломки интерфейса или механики используйте форму «Ошибка в работе системы».
+        Достаточно указать источник и пересказать правило своими словами — не прикладывайте целые книги.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: Я проверил README и существующие Issues.
+          required: true
+        - label: Я проверил, что описанное правило относится к редакции 2014.
+          required: true
+        - label: Я указал источник или явно отметил, что источник пока не нашёл.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия системы
+      placeholder: "0.1.15"
+    validations:
+      required: true
+  - type: dropdown
+    id: book
+    attributes:
+      label: Источник
+      options:
+        - Книга игрока (PHB 2014)
+        - Руководство Мастера (DMG 2014)
+        - Открытые правила SRD 5.1
+        - Другое или источник не уверен
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Название карточки или правила
+      placeholder: "Например, Распад — спасбросок"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Страница, раздел или ссылка на разрешённый источник
+      placeholder: "Глава 10, стр. ...; либо «пока не нашёл»"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Тип расхождения
+      options:
+        - Правило редакции 2024 вместо 2014
+        - Ошибка чисел, формулы или таблицы
+        - Неправильный эффект или условия применения
+        - Пропущенная карточка или раздел
+        - Дублирование
+        - Перевод, терминология или описание
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Как устроено сейчас?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Как должно быть по правилам 2014?
+      description: Кратко своими словами, с числами и условиями при необходимости.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Пример игрового случая или скриншот
+      description: Поможет проверить исправление в тестовом мире.

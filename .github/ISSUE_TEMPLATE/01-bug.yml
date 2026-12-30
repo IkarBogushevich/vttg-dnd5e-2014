@@ -1,0 +1,112 @@
+name: "🐛 Ошибка в работе системы"
+description: "Баг интерфейса, механики, бросков, установки или сохранений."
+title: "[Баг]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что помогаете тестировать D&D 5e (2014)!
+        Укажите одну проблему на один issue. Скриншоты и логи полезны, но не публикуйте токены, пароли и личные данные.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: Я прочитал README и проверил, нет ли такой же проблемы в Issues.
+          required: true
+        - label: Я описываю ошибку адаптации 2014, а не официальной системы 2024.
+          required: true
+        - label: В приложенных логах и скриншотах нет приватных данных.
+          required: true
+        - label: Я попробовал воспроизвести ошибку в чистом тестовом мире без дополнительных модулей.
+          required: false
+  - type: input
+    id: system-version
+    attributes:
+      label: Версия системы D&D 2014
+      placeholder: "Например, 0.1.15 или 0.2.0-alpha"
+    validations:
+      required: true
+  - type: input
+    id: vttg-version
+    attributes:
+      label: Версия Virtual TTG
+      placeholder: "Например, 1.0.225"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Где возникает проблема?
+      options:
+        - Установка или обновление
+        - Лист персонажа, классы или расы
+        - Бой, атаки и урон
+        - Броски или серверная синхронизация
+        - Заклинания, эффекты или ресурсы
+        - Компендиум, предметы или таблицы
+        - Сохранения и миграция
+        - Визуал или интерфейс
+        - Другое
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Насколько мешает ошибка?
+      options:
+        - Критическая — потеря данных или невозможно продолжить игру
+        - Серьёзная — мешает основной механике
+        - Средняя — есть обходной путь
+        - Незначительная — визуальная или редкая ошибка
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Роль
+      options:
+        - Мастер
+        - Игрок
+        - Оба
+        - Не относится к роли
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: ОС, версия браузера или приложения
+      placeholder: "Windows 11; приложение VTTG или браузер"
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло?
+      description: Опишите фактическое поведение и частоту проблемы.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести?
+      placeholder: |
+        1. Открыть...
+        2. Нажать...
+        3. Получить ошибку...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что должно было произойти?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Скриншоты, видео и фрагменты лога
+      description: Приложите по возможности. Не добавляйте ключи, пароли, данные игроков или полный мир.
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Что уже пробовали?
+      description: Известный обходной путь, дополнительные модули, особенности мира.

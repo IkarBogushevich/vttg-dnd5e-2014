@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Информация о системе и инструкция по установке"
+    url: https://github.com/IkarBogushevich/vttg-dnd5e-2014/blob/main/README.md
+    about: "Перед созданием issue проверьте инструкцию и актуальную версию."

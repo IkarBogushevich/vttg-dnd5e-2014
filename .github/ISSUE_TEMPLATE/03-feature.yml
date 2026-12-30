@@ -1,0 +1,47 @@
+name: "💡 Предложение или улучшение"
+description: "Идея для интерфейса, автоматизации, удобства или будущих дополнений."
+title: "[Идея]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Приоритет ранних альфа-версий — стабильная работа основных механик PHB и DMG 2014. Дополнения и улучшения собираем отдельно.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: Я проверил существующие предложения и README.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Область улучшения
+      options:
+        - Интерфейс и удобство
+        - Автоматизация правил 2014
+        - Компендиум и поиск
+        - Новые материалы или дополнения
+        - Документация
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую проблему решаем?
+      description: Опишите игровой или пользовательский сценарий.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Что предлагаете?
+      description: Как должен выглядеть результат?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы и примеры
+      description: Необязательно. Скриншот, пример из другого инструмента или ссылка.
