@@ -5,7 +5,21 @@
   "sourcePage": 231,
   "type": "feat",
   "featData": {
-    "type": "feat"
+    "type": "feat",
+    "counters": [
+      {
+        "key": "dar-boevoy-udali",
+        "name": "Дар боевой удали",
+        "max": "1",
+        "recovery": "short",
+        "shortRest": {
+          "mode": "all"
+        },
+        "longRest": {
+          "mode": "none"
+        }
+      }
+    ]
   },
   "quantity": 1,
   "weight": 0,
@@ -14,6 +28,6 @@
   "isReadOnly": true,
   "equipped": false,
   "isAttuned": false,
-  "automationStatus": "manual",
-  "description": "Если промахнулся рукопашной атакой оружием, можешь заменить промах попаданием. Возможность возвращается после короткого или продолжительного отдыха."
+  "automationStatus": "partial",
+  "description": "При промахе рукопашной атакой оружием можешь объявить, что попал. Повторное применение доступно после короткого отдыха."
 }

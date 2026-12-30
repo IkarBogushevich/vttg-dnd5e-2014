@@ -5,7 +5,15 @@
   "sourcePage": 232,
   "type": "feat",
   "featData": {
-    "type": "feat"
+    "type": "feat",
+    "counters": [
+      {
+        "key": "dar-vosstanovleniya-zaklinaniy",
+        "name": "Дар восстановления заклинаний",
+        "max": "1",
+        "recovery": "long"
+      }
+    ]
   },
   "quantity": 1,
   "weight": 0,
@@ -14,6 +22,6 @@
   "isReadOnly": true,
   "equipped": false,
   "isAttuned": false,
-  "automationStatus": "manual",
-  "description": "При применении любого известного или подготовленного заклинания можно сохранить ячейку. Восстанови эту возможность продолжительным отдыхом."
+  "automationStatus": "partial",
+  "description": "Можешь наложить известное или подготовленное тобой заклинание без расхода ячейки. Повторное применение доступно после продолжительного отдыха."
 }

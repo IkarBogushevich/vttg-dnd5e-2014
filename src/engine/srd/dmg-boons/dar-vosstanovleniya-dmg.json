@@ -5,7 +5,15 @@
   "sourcePage": 232,
   "type": "feat",
   "featData": {
-    "type": "feat"
+    "type": "feat",
+    "counters": [
+      {
+        "key": "dar-vosstanovleniya",
+        "name": "Дар восстановления",
+        "max": "1",
+        "recovery": "long"
+      }
+    ]
   },
   "quantity": 1,
   "weight": 0,
@@ -14,6 +22,6 @@
   "isReadOnly": true,
   "equipped": false,
   "isAttuned": false,
-  "automationStatus": "manual",
-  "description": "Бонусным действием восстанови половину максимума хитов. Следующее применение доступно после продолжительного отдыха."
+  "automationStatus": "partial",
+  "description": "Бонусным действием восстанови хиты в количестве, равном половине твоего максимума хитов. Повторное применение доступно после продолжительного отдыха."
 }

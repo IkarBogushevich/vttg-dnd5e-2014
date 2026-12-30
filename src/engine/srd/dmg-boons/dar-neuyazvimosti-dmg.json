@@ -5,7 +5,21 @@
   "sourcePage": 232,
   "type": "feat",
   "featData": {
-    "type": "feat"
+    "type": "feat",
+    "counters": [
+      {
+        "key": "dar-neuyazvimosti",
+        "name": "Дар неуязвимости",
+        "max": "1",
+        "recovery": "short",
+        "shortRest": {
+          "mode": "all"
+        },
+        "longRest": {
+          "mode": "none"
+        }
+      }
+    ]
   },
   "quantity": 1,
   "weight": 0,
@@ -14,6 +28,6 @@
   "isReadOnly": true,
   "equipped": false,
   "isAttuned": false,
-  "automationStatus": "manual",
-  "description": "Когда должен получить урон, можешь уменьшить его до нуля. Повторное применение доступно после короткого или продолжительного отдыха."
+  "automationStatus": "partial",
+  "description": "Получая урон из любого источника, можешь уменьшить его до 0. Повторное применение доступно после короткого отдыха."
 }

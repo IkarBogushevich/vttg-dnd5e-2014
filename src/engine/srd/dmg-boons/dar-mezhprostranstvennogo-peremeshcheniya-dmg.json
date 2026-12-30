@@ -5,7 +5,21 @@
   "sourcePage": 232,
   "type": "feat",
   "featData": {
-    "type": "feat"
+    "type": "feat",
+    "counters": [
+      {
+        "key": "dar-mezhprostranstvennogo-peremeshcheniya",
+        "name": "Дар межпространственного перемещения",
+        "max": "1",
+        "recovery": "short",
+        "shortRest": {
+          "mode": "all"
+        },
+        "longRest": {
+          "mode": "none"
+        }
+      }
+    ]
   },
   "quantity": 1,
   "weight": 0,
@@ -14,6 +28,6 @@
   "isReadOnly": true,
   "equipped": false,
   "isAttuned": false,
-  "automationStatus": "manual",
-  "description": "Действием можешь применить «Туманный шаг» без ячейки и компонентов. Нужен короткий или продолжительный отдых для следующего применения."
+  "automationStatus": "partial",
+  "description": "Действием наложи «Туманный шаг» без ячейки и компонентов. Повторное применение доступно после короткого отдыха."
 }

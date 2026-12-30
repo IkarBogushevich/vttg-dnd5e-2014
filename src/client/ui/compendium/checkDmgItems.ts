@@ -5,6 +5,7 @@ import {
   calculateWeaponAttackModifier, calculateWeaponDamageModifier, getEntityArmorClass,
 } from '@vtt/shared/system/dnd.js';
 import type { DnDActor, DnDGameItem } from '@vtt/shared/system/dnd.js';
+import { checkDmgBoons } from './checkDmgBoons';
 
 export function checkDmgItems(entries: { id: string }[]): string {
   const expect = (ok: boolean, reason: string) => { if (!ok) throw Error(reason); };
@@ -25,6 +26,28 @@ export function checkDmgItems(entries: { id: string }[]): string {
     getEntityActiveFlags(bearer(item, equipped, attuned));
   const save = (set: ReadonlySet<string>, magic: boolean, spell: boolean) =>
     resolveSavingThrowRollMode({ flags: set, ability: 'wisdom', againstMagic: magic, againstSpell: spell });
+  const resistances = {
+    zvuk: 'thunder', izluchenie: 'radiant', kislota: 'acid', 'nekroticheskaya-energiya': 'necrotic',
+    ogon: 'fire', 'psikhicheskaya-energiya': 'psychic', 'silovoe-pole': 'force', kholod: 'cold',
+    elektrichestvo: 'lightning', yad: 'poison',
+  } as const;
+  for (const [suffix, type] of Object.entries(resistances)) {
+    const armor = entries.filter(e => e.id.startsWith('dospekh-soprotivleniya-') && e.id.endsWith('-' + suffix + '-dmg'));
+    const bases = new Set<string>();
+    for (const source of armor) {
+      const item = lookup(source.id.slice(0, -4));
+      bases.add(item.baseType ?? '');
+      const active = [...flags(item, true, true)].filter(key => key.startsWith('resistance.'));
+      const flag = 'resistance.' + type;
+      expect(active.length === 1 && active[0] === flag && !flags(item, true, false).has(flag)
+        && !flags(item, false, true).has(flag), item.name + ' / настройка и сопротивление');
+      const target = bearer(item, true, true);
+      const control = type === 'fire' ? 'cold' : 'fire';
+      expect(applyDamagePartsToCopy(target, [{ formula: '11', type }]).dealt === 5
+        && applyDamagePartsToCopy(target, [{ formula: '11', type: control }]).dealt === 11, item.name + ' / урон');
+    }
+    expect(armor.length === 12 && bases.size === 12 && !bases.has(''), 'Доспехи сопротивления / ' + type);
+  }
   const dragons = {
     belyy: 'cold', serebryanyy: 'cold', bronzovyy: 'lightning', siniy: 'lightning',
     zelyonyy: 'poison', zolotoy: 'fire', krasnyy: 'fire', latunnyy: 'fire',
@@ -78,5 +101,5 @@ export function checkDmgItems(entries: { id: string }[]): string {
   const damage = (actor: DnDActor) => getWeaponDamageParts(actor.equipment[0]).map(part => part.formula).join('/');
   expect(damage(inactive) === '1к6@dmg.bludgeoning'
     && damage(heldWand) === '1к6@dmg.bludgeoning/2к12@dmg.necrotic', wand.name + ' / урон при настройке');
-  return 'DMG — 10 сопротивлений, 5 мечей, скарабей, Палочка Оркуса';
+  return 'DMG — 120 доспехов сопротивления, 10 драконьих доспехов, 5 мечей, скарабей, Палочка Оркуса. ' + checkDmgBoons(entries);
 }

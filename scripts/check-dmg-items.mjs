@@ -7,14 +7,44 @@ import { build } from 'esbuild';
 const dir = process.argv[2] || 'src/engine/srd';
 const read = folder => readdirSync(join(dir, folder)).filter(f => f !== 'section.json')
   .map(f => JSON.parse(readFileSync(join(dir, folder, f), 'utf8')));
-const data = ['dmg-armor','dmg-weapons','dmg-wonders','dmg-artifact-weapons','dmg-magic-rules'].flatMap(read);
+const data = ['dmg-armor','dmg-weapons','dmg-wonders','dmg-artifact-weapons','dmg-magic-rules',
+  'dmg-boons','dmg-running-game','dmg-variants-armor'].flatMap(read);
 const byName = name => data.find(i => i.name === name);
+const boons = read('dmg-boons');
+assert.equal(boons.length,26);
+assert.equal(boons.filter(b => b.featData.counters?.length).length,10);
+assert.equal(boons.filter(b => b.description.includes('после короткого отдыха')).length,8);
+assert.equal(boons.filter(b => b.description.includes('после продолжительного отдыха')).length,2);
+assert.match(byName('Дар судьбы').description, /другое.*60 футов.*к10.*бонус.*штраф/);
+assert.match(byName('Дар неуязвимости').description, /любого источника.*до 0/);
+assert.match(byName('Чудовища и критические попадания').description, /5 \+ 1к6.*2к6 \+ 2/);
+assert.match(byName('Булава кары').description, /конструкта.*\+3.*\n\n.*7 дробящего.*14.*25 хитов/);
+const defenders = data.filter(x => x.id.startsWith('zashchitnik-'));
+assert.equal(defenders.length, 5);
+for (const sword of defenders) {
+  assert.equal(sword.magicBonus,3);
+  assert.match(sword.description,/первой атаке.*часть бонуса.*все 3 единицы.*следующего хода.*держишь меч/);
+}
 const tableRows = (entry, heading) => {
   const block = entry.description.split('\n\n').find(s => s.startsWith('| ') && s.split('\n')[0].includes(heading));
   assert(block, entry.name + ' / ' + heading);
   return block.split('\n').slice(2).map(row => row.slice(1,-1).split('|').map(s => s.trim()));
 };
 const artifacts = byName('Артефакты');
+const resistanceTypes = ['Звук','Излучение','Кислота','Некротическая энергия','Огонь',
+  'Психическая энергия','Силовое поле','Холод','Электричество','Яд'];
+assert.deepEqual(tableRows(byName('Магические предметы А–Я'), 'Вид урона'),
+  resistanceTypes.map((name,i) => [String(i+1),name]));
+for (const kind of resistanceTypes) {
+  const variants = data.filter(x => x.id.startsWith('dospekh-soprotivleniya-')
+    && x.name.endsWith(', ' + kind.toLowerCase()));
+  assert.equal(variants.length,12,kind);
+  for (const entry of variants) {
+    assert.equal(entry.magicAttunement, 'required');
+    assert.equal(entry.rarity, 'rare');
+    assert(entry.description.includes('(' + kind.toLowerCase() + ')'));
+  }
+}
 for (const [heading, expected] of [
   ['Малое положительное',9], ['Основное положительное',9],
   ['Малое отрицательное',18], ['Основное отрицательное',19],
@@ -83,6 +113,19 @@ async function checkEngine(shared) {
   const {outputFiles} = await build({
     entryPoints: ['src/client/ui/compendium/checkDmgItems.ts'],
     alias: { '@vtt/shared/system/dnd.js': resolve('src/engine/index.ts') },
+    // Вне клиента нет сокета и генератора ID оболочки. Выдачу/откат выполняет сам featApply.
+    plugins: [{
+      name: 'offline-feat-host',
+      setup(b) {
+        b.onResolve({filter:/^(?:@\/core\/entityUtils|.*\/grantedSpellPacks)$/},
+          ({path}) => ({path, namespace:'offline-host'}));
+        b.onLoad({filter:/.*/, namespace:'offline-host'}, ({path}) => ({
+          contents: path.endsWith('entityUtils')
+            ? 'export { generateId as generateEntityId } from "@vtt/shared"'
+            : 'export function resolveSpellGrantsForActor() { throw Error("Unexpected spell lookup") }',
+        }));
+      },
+    }],
     external: ['@vtt/shared'], bundle: true, platform: 'node', format: 'esm', write: false,
   });
   const source = outputFiles[0].text.replaceAll('from "@vtt/shared"', 'from "' + pathToFileURL(resolve(shared)).href + '"');

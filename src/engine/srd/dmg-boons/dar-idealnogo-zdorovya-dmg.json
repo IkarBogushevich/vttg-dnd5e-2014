@@ -14,6 +14,7 @@
   "isReadOnly": true,
   "equipped": false,
   "isAttuned": false,
-  "automationStatus": "manual",
+  "automationStatus": "partial",
+  "activeEffects": [{"id": "dar-idealnogo-zdorovya-dmg-fx1", "name": "Дар идеального здоровья", "origin": "feature", "disabled": false, "transfer": false, "duration": {"type": "permanent"}, "changes": [], "flags": ["immunity.poison", "save.advantage.constitution"], "conditionImmunities": ["poisoned"]}],
   "description": "Иммунитет к болезням и ядам. Все спасброски Телосложения совершаются с преимуществом."
 }
