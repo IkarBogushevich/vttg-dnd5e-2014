@@ -1,7 +1,7 @@
 {
   "name": "vttg-system-dnd5e-2014-ikarushka",
   "type": "module",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "private": true,
   "description": "Адаптация Ikarushka для Virtual TTG на основе TTG Club. Встроенный компендиум 2014 — 1 641 игровая запись с частичной автоматизацией.",
   "scripts": {
