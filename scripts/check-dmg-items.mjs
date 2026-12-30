@@ -7,8 +7,8 @@ import { build } from 'esbuild';
 const dir = process.argv[2] || 'src/engine/srd';
 const read = folder => readdirSync(join(dir, folder)).filter(f => f !== 'section.json')
   .map(f => JSON.parse(readFileSync(join(dir, folder, f), 'utf8')));
-const data = ['dmg-armor','dmg-weapons','dmg-wonders','dmg-artifact-weapons','dmg-magic-rules',
-  'dmg-boons','dmg-running-game','dmg-variants-armor'].flatMap(read);
+const pack = JSON.parse(readFileSync(join(dir,'manifest.json'), 'utf8'));
+const data = pack.sections.find(s => s.id === 'dmg').children.flatMap(read);
 const byName = name => data.find(i => i.name === name);
 const boons = read('dmg-boons');
 assert.equal(boons.length,26);
@@ -68,6 +68,53 @@ assert.match(wand.description, /Сл спасброска 18/);
 assert.match(wand.description, /300 футов.*500 хитов/);
 const costs = tableRows(wand, 'Заклинание');
 const spells = new Map(read('phb-spells').map(s => [s.name, s]));
+const mirror = byName('Зеркало похищения жизни');
+assert.equal(mirror.weight, 50);
+assert.match(mirror.description,/КД 11, 10 хитов.*дробящему/);
+assert.match(mirror.description,/30 футов.*Харизмы Сл 15.*преимуществом.*Конструкт преуспевает автоматически.*12 ячеек/);
+const instruments = [
+  ['Арфа Анструт','very-rare','Власть над погодой, лечение ран (5-й уровень), терновая стена'],
+  ['Арфа Оллава','legendary','Власть над погодой, смятение, огненная буря'],
+  ['Бандура Фоклучан','uncommon','Дубинка, огонь фей, опутывание, разговор с животными'],
+  ['Лира Кли','rare','Изменение формы камня, огненная стена, стена ветров'],
+  ['Цитра Мак-Фуирмид','uncommon','Дубовая кора, лечение ран, туманное облако'],
+  ['Лютня Досс','uncommon','Дружба с животными, защита от яда и защита от энергии (только огонь)'],
+  ['Мандолина Канаит','rare','Лечение ран (3-й уровень), рассеивание магии, защита от энергии (только электричество)'],
+];
+const common = 'Защита от добра и зла, левитация, невидимость, полёт';
+const spellNames = new Set([...spells.keys()].map(n => n.toLowerCase()));
+for (const [name,rarity,extra] of instruments) {
+  const instrument = byName('Инструмент бардов — ' + name);
+  assert.equal(instrument.rarity,rarity,name);
+  assert.equal(instrument.magicAttunement,'required',name);
+  assert.match(instrument.description,/настройка бардом.*Мудрости Сл 15.*2к4 психического/);
+  assert.match(instrument.description,/помехой.*фокусировки/);
+  assert(instrument.description.includes(extra) && instrument.description.includes(common), name);
+  for (const spell of (common + ', ' + extra).replace(/ \([^)]+\)/g,'').split(/, | и (?=защита от энергии)/)) {
+    assert(spellNames.has(spell.toLowerCase()), name + ' / ' + spell);
+  }
+}
+const stones = data.filter(x => x.id.startsWith('kamen-youn-'));
+assert.equal(stones.length,14);
+for (const item of stones) {
+  assert.equal(item.magicAttunement,'required');
+  assert.match(item.description,/1к3 футах/);
+  assert.match(item.description,/КД 24, 10 хитов.*всем видам урона.*Акробатика.*Сл 24/);
+}
+for (const [type, level, max] of [['Поглощение',4,20],['Большое поглощение',8,50]]) {
+  const item = byName('Камень Йоун — ' + type);
+  assert(item.description.includes('не выше ' + level + '-го уровня'));
+  assert.deepEqual(item.uses,{max,current:max,recovery:'manual',cost:1});
+}
+const ram = byName('Кольцо тарана');
+assert.match(ram.description,/бонусом \+7/);
+assert.deepEqual(tableRows(ram, 'Толчок'), [
+  ['1','2к10','5 футов','+5'],['2','4к10','10 футов','+10'],['3','6к10','15 футов','+15'],
+]);
+assert.equal(ram.uses.formula,'1к3');
+const boots = byName('Крылатые сапоги');
+assert.equal(boots.uses.max,240);
+assert.match(boots.description,/12 часов.*2 часа.*120 минут/);
 assert.deepEqual(costs.map(row => row[0]), [
   'Восставший труп', 'Круг смерти', 'Перст смерти', 'Разговор с мёртвыми', 'Слово силы: смерть', 'Усыхание',
 ]);

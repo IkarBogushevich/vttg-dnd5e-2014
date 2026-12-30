@@ -3,6 +3,7 @@ import {
   DEFAULT_ACTOR, getEntityActiveFlags, getWeaponDamageParts, applyTargetTypeConditionals,
   resolveSavingThrowRollMode, applyDamagePartsToCopy,
   calculateWeaponAttackModifier, calculateWeaponDamageModifier, getEntityArmorClass,
+  resolveActorStats, setItemUsesCurrent, applyActorRest,
 } from '@vtt/shared/system/dnd.js';
 import type { DnDActor, DnDGameItem } from '@vtt/shared/system/dnd.js';
 import { checkDmgBoons } from './checkDmgBoons';
@@ -88,6 +89,40 @@ export function checkDmgItems(entries: { id: string }[]): string {
   expect(save(held, true, true) === 'advantage' && save(held, true, false) === 'normal'
     && save(flags(scarab, false, false), true, true) === 'normal', scarab.name + ' / спасбросок');
   const wand = lookup('palochka-orkusa');
+  const stones = {
+    sila: 'strength', provorstvo: 'dexterity', stoykost: 'constitution',
+    rassudok: 'intelligence', pronitsatelnost: 'wisdom', liderstvo: 'charisma',
+  } as const;
+  for (const [name, ability] of Object.entries(stones)) {
+    const stone = lookup('kamen-youn-' + name);
+    for (const base of [10, 18, 19, 20, 22]) {
+      const owner = bearer(stone, true, true);
+      owner.system.abilities[ability] = base;
+      const actual = resolveActorStats(owner).abilities[ability];
+      expect(actual === Math.max(base, Math.min(20, base + 2)), stone.name + ' / ' + base + ' → ' + actual);
+      owner.equipment[0].equipped = false;
+      expect(resolveActorStats(owner).abilities[ability] === base, stone.name + ' / снятие');
+      owner.equipment[0].equipped = true;
+      owner.equipment[0].isAttuned = false;
+      expect(resolveActorStats(owner).abilities[ability] === base, stone.name + ' / без настройки');
+    }
+  }
+  const mastery = lookup('kamen-youn-masterstvo');
+  const defense = lookup('kamen-youn-zashchita');
+  expect(resolveActorStats(bearer(mastery, true, true)).proficiencyBonus
+    === resolveActorStats(bearer(mastery, false, true)).proficiencyBonus + 1, mastery.name);
+  expect(getEntityArmorClass(bearer(defense, true, true)) === getEntityArmorClass(bearer(defense, true, false)) + 1,
+    defense.name);
+  for (const [type, max] of [['pogloshchenie', 20], ['bolshoe-pogloshchenie', 50]] as const) {
+    const stone = lookup('kamen-youn-' + type);
+    const used = setItemUsesCurrent(stone, max - 3);
+    const owner = bearer(used, true, true);
+    for (const rest of ['short', 'long'] as const) {
+      const equipped = applyActorRest(owner, rest).equipment ?? owner.equipment;
+      expect(equipped[0].uses?.current === max - 3 && stone.uses?.current === max,
+        stone.name + ' / невозобновляемый запас');
+    }
+  }
   const inactive = bearer(wand, true, false);
   const heldWand = bearer(wand, true, true);
   const baseAC = getEntityArmorClass(inactive);
@@ -101,5 +136,5 @@ export function checkDmgItems(entries: { id: string }[]): string {
   const damage = (actor: DnDActor) => getWeaponDamageParts(actor.equipment[0]).map(part => part.formula).join('/');
   expect(damage(inactive) === '1к6@dmg.bludgeoning'
     && damage(heldWand) === '1к6@dmg.bludgeoning/2к12@dmg.necrotic', wand.name + ' / урон при настройке');
-  return 'DMG — 120 доспехов сопротивления, 10 драконьих доспехов, 5 мечей, скарабей, Палочка Оркуса. ' + checkDmgBoons(entries);
+  return 'DMG — 120 доспехов сопротивления, 10 драконьих доспехов, 5 мечей, скарабей, 10 камней Йоун, Палочка Оркуса. ' + checkDmgBoons(entries);
 }
