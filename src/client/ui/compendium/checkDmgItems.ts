@@ -3,7 +3,7 @@ import {
   DEFAULT_ACTOR, getEntityActiveFlags, getWeaponDamageParts, applyTargetTypeConditionals,
   resolveSavingThrowRollMode, applyDamagePartsToCopy,
   calculateWeaponAttackModifier, calculateWeaponDamageModifier, getEntityArmorClass,
-  resolveActorStats, setItemUsesCurrent, applyActorRest,
+  resolveActorStats, setItemUsesCurrent, applyActorRest, resolveInitiativeRollMode,
 } from '@vtt/shared/system/dnd.js';
 import type { DnDActor, DnDGameItem } from '@vtt/shared/system/dnd.js';
 import { checkDmgBoons } from './checkDmgBoons';
@@ -25,6 +25,15 @@ export function checkDmgItems(entries: { id: string }[]): string {
   }
   const flags = (item: DnDGameItem, equipped: boolean, attuned: boolean) =>
     getEntityActiveFlags(bearer(item, equipped, attuned));
+  const warning = entries.filter(entry => entry.id.startsWith('oruzhie-preduprezhdeniya-'));
+  expect(warning.length === 37, 'Оружие предупреждения / число вариантов');
+  for (const source of warning) {
+    const weapon = lookup(source.id.slice(0, -4));
+    for (const equipped of [true, false]) {
+      expect(resolveInitiativeRollMode(flags(weapon, equipped, true)) === 'advantage'
+        && resolveInitiativeRollMode(flags(weapon, equipped, false)) === 'normal', weapon.name + ' / инициатива');
+    }
+  }
   const save = (set: ReadonlySet<string>, magic: boolean, spell: boolean) =>
     resolveSavingThrowRollMode({ flags: set, ability: 'wisdom', againstMagic: magic, againstSpell: spell });
   const resistances = {
@@ -136,5 +145,6 @@ export function checkDmgItems(entries: { id: string }[]): string {
   const damage = (actor: DnDActor) => getWeaponDamageParts(actor.equipment[0]).map(part => part.formula).join('/');
   expect(damage(inactive) === '1к6@dmg.bludgeoning'
     && damage(heldWand) === '1к6@dmg.bludgeoning/2к12@dmg.necrotic', wand.name + ' / урон при настройке');
-  return 'DMG — 120 доспехов сопротивления, 10 драконьих доспехов, 5 мечей, скарабей, 10 камней Йоун, Палочка Оркуса. ' + checkDmgBoons(entries);
+  return 'DMG — 120 доспехов сопротивления, 10 драконьих доспехов, 37 вариантов оружия предупреждения, '
+    + '5 мечей, скарабей, 10 камней Йоун, Палочка Оркуса. ' + checkDmgBoons(entries);
 }
