@@ -2,6 +2,7 @@
 import {
   DEFAULT_ACTOR, getEntityActiveFlags, getWeaponDamageParts, applyTargetTypeConditionals,
   resolveSavingThrowRollMode, applyDamagePartsToCopy,
+  calculateWeaponAttackModifier, calculateWeaponDamageModifier, getEntityArmorClass,
 } from '@vtt/shared/system/dnd.js';
 import type { DnDActor, DnDGameItem } from '@vtt/shared/system/dnd.js';
 
@@ -63,5 +64,19 @@ export function checkDmgItems(entries: { id: string }[]): string {
   const held = flags(scarab, false, true);
   expect(save(held, true, true) === 'advantage' && save(held, true, false) === 'normal'
     && save(flags(scarab, false, false), true, true) === 'normal', scarab.name + ' / спасбросок');
-  return 'DMG — 10 сопротивлений, 5 мечей, скарабей';
+  const wand = lookup('palochka-orkusa');
+  const inactive = bearer(wand, true, false);
+  const heldWand = bearer(wand, true, true);
+  const baseAC = getEntityArmorClass(inactive);
+  expect(getEntityArmorClass(heldWand) === baseAC + 3
+    && getEntityArmorClass(bearer(wand, false, true)) === baseAC
+    && getEntityArmorClass(bearer(wand, false, false)) === baseAC, wand.name + ' / КД');
+  for (const modifier of [calculateWeaponAttackModifier, calculateWeaponDamageModifier]) {
+    expect(modifier(heldWand, heldWand.equipment[0]) === modifier(inactive, inactive.equipment[0]) + 3,
+      wand.name + ' / бонус к атаке и урону');
+  }
+  const damage = (actor: DnDActor) => getWeaponDamageParts(actor.equipment[0]).map(part => part.formula).join('/');
+  expect(damage(inactive) === '1к6@dmg.bludgeoning'
+    && damage(heldWand) === '1к6@dmg.bludgeoning/2к12@dmg.necrotic', wand.name + ' / урон при настройке');
+  return 'DMG — 10 сопротивлений, 5 мечей, скарабей, Палочка Оркуса';
 }

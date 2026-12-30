@@ -7,8 +7,45 @@ import { build } from 'esbuild';
 const dir = process.argv[2] || 'src/engine/srd';
 const read = folder => readdirSync(join(dir, folder)).filter(f => f !== 'section.json')
   .map(f => JSON.parse(readFileSync(join(dir, folder, f), 'utf8')));
-const data = ['dmg-armor','dmg-weapons','dmg-wonders'].flatMap(read);
+const data = ['dmg-armor','dmg-weapons','dmg-wonders','dmg-artifact-weapons','dmg-magic-rules'].flatMap(read);
 const byName = name => data.find(i => i.name === name);
+const tableRows = (entry, heading) => {
+  const block = entry.description.split('\n\n').find(s => s.startsWith('| ') && s.split('\n')[0].includes(heading));
+  assert(block, entry.name + ' / ' + heading);
+  return block.split('\n').slice(2).map(row => row.slice(1,-1).split('|').map(s => s.trim()));
+};
+const artifacts = byName('Артефакты');
+for (const [heading, expected] of [
+  ['Малое положительное',9], ['Основное положительное',9],
+  ['Малое отрицательное',18], ['Основное отрицательное',19],
+]) {
+  assert.equal(tableRows(artifacts, heading).length, expected, heading);
+}
+const major = Object.fromEntries(tableRows(artifacts, 'Основное отрицательное'));
+const minor = Object.fromEntries(tableRows(artifacts, 'Малое отрицательное'));
+assert.match(minor['36–40'], /проверки и спасброски Силы и Телосложения/);
+assert.match(minor['71–80'], /300 футов.*короткого.*продолжительного/);
+assert.match(minor['81–85'], /1к6 некротического.*растениям.*не являются существами/);
+assert.match(major['61–65'], /4к10 психического/);
+assert.match(major['66–70'], /8к10 психического/);
+assert.match(major['81–85'], /3к10.*Телосложения Сл 10.*умертвие/);
+const wand = byName('Палочка Оркуса');
+assert.equal(wand.magicAttunement, 'required');
+assert.equal(wand.magicBonus, 3);
+assert.deepEqual(wand.uses, { max:7, current:7, recovery:'dawn', cost:1, formula:'1к4+3' });
+assert.match(wand.description, /Телосложения Сл 17.*10к6 некротического.*умирает.*зомби/);
+assert.match(wand.description, /Сл спасброска 18/);
+assert.match(wand.description, /300 футов.*500 хитов/);
+const costs = tableRows(wand, 'Заклинание');
+const spells = new Map(read('phb-spells').map(s => [s.name, s]));
+assert.deepEqual(costs.map(row => row[0]), [
+  'Восставший труп', 'Круг смерти', 'Перст смерти', 'Разговор с мёртвыми', 'Слово силы: смерть', 'Усыхание',
+]);
+assert.deepEqual(costs.map(row => Number(row[1])), [1,3,3,1,4,2]);
+for (const [name, cost, discounted] of costs) {
+  assert(spells.has(name), name);
+  assert.equal(discounted, String(Math.max(0, Number(cost) - 2)), name);
+}
 for (const [material, range, n, rarity, proficiency] of [
   ['серебряный','01–40',2,'rare','Владение не требуется'],
   ['латунный','41–75',3,'rare','всем простым оружием'],
